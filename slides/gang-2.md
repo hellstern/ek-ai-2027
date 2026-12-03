@@ -19,20 +19,70 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 2
 
 | Tid | Indhold |
 |---|---|
-| 09:15 | Machine learning uden matematik |
-| 09:45 | Teachable Machine og ML på et datasæt |
-| 11:30 | Problemklinik |
-| 12:30 | RPA og intelligent automation |
-| 14:00 | Pitch, godkendelse og GitHub |
+| 09:15 | Hvor ligger værdien? Regn på din tidsrøver |
+| 09:50 | Sådan lærer en maskine, og demo med Byens Cykler |
+| 10:55 | Hvilken slags løsning? Teachable Machine |
+| 12:30 | Samme opgave, to slags AI |
+| 13:15 | RPA og intelligent automation |
+| 14:15 | Problemklinik, pitch og GitHub |
 
 ---
 
-## *En ML-model* lærer mønstre fra data
+## *Værdien* sidder i de små, gentagne opgaver
 
-- Data ind, mønstre ud
-- Træn på én del, test på en anden
-- Skæve data giver skæve svar
-- Mål træfsikkerheden, før du stoler på den
+- Minutter × gange × personer × uger × timepris
+- 6 min × 30 om dagen × 2 personer × 220 dage
+- Regn brutto, og regn realistisk
+- Find én værdi, der ikke er tid
+
+---
+
+<!-- _class: tal -->
+
+## 1.320 timer
+
+Om året ved 6 minutter, 30 gange om dagen, 2 personer og 220 dage
+
+Kilde: regneeksempel, 6 × 30 × 2 × 220 / 60
+
+---
+
+## *En model* er kun så god som testen
+
+1. **Data:** eksempler med det rigtige svar
+2. **Træning:** modellen finder mønstre
+3. **Test:** på data, den aldrig har set
+4. **Evaluering:** slår den den simple regel?
+
+---
+
+## *Perfekt* på kendte data er ikke nok
+
+- Model A ser perfekt ud på træningsdata
+- Model B er lidt dårligere, men bedre på nye data
+- Det hedder overfitting
+- Spørg altid: er den testet på nye data?
+
+---
+
+## *Fire typer* opgaver
+
+| Type | Spørgsmål |
+|---|---|
+| Regression | Hvor meget? |
+| Klassifikation | Hvilken kategori? |
+| Clustering | Hvilke grupper findes? |
+| Anomali | Hvad er usædvanligt? |
+
+---
+
+## *To slags AI* på samme opgave
+
+| Løsning | Kræver |
+|---|---|
+| Fast regel | En person, der skriver reglerne |
+| Trænet model | Hundredvis af mærkede eksempler |
+| Sprogmodel | En god prompt og kategorierne |
 
 ---
 
@@ -56,20 +106,11 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 2
 
 ---
 
-## *User stories* er din backlog
-
-- Som **bruger** vil jeg **handling**, så **værdi**
-- Én user story pr. issue på GitHub
-- Skriv acceptkriterier
-- Start med 5
-
----
-
 <!-- _class: forside -->
 
 # *Til* næste gang
 
-- Installér Ollama og hent en lille model
-- Find 3-5 dokumenter til RAG-øvelsen
+- Tjek din RAM, og installér Ollama eller LM Studio
 - Skriv acceptkriterier til dine user stories
-- Læs om ML og RAG
+- Find 3-5 dokumenter til RAG
+- Læs guiden om open source-modeller

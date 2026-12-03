@@ -75,6 +75,23 @@ nav:
       - AI-mulighedskort: projekt/ai-mulighedskort.md
       - Casekatalog: projekt/casekatalog.md
       - GitHub-guide: projekt/github-guide.md
+  - Guider:
+      - guider/index.md
+      - Teknisk grundforståelse: guider/teknisk-grundforstaaelse.md
+      - Præsentationer med AI: guider/praesentationer-med-ai.md
+      - Nye artifacts i Claude: guider/claude-artifacts.md
+      - Open source-modeller og Ollama: guider/open-source-modeller.md
+      - Lokale modeller uden GPU: guider/lokale-modeller-uden-gpu.md
+      - Avancerede skills: guider/avancerede-skills.md
+      - Vibe coding: guider/vibe-coding.md
+      - Claude Code via API-nøgle: guider/claude-code-api-noegle.md
+      - Obsidian-noter med AI: guider/obsidian-og-ai.md
+  - Materialer:
+      - materialer/index.md
+      - Ravnsø Boligservice: materialer/ravnsoe.md
+      - Driftens regler: materialer/ravnsoe-driftens-regler.md
+      - Beboerhåndbog: materialer/ravnsoe-beboerhaandbog.md
+      - Sådan bruger Ravnsø AI: materialer/ravnsoe-ai-status.md
   - Værktøjer: vaerktoejer.md
   - Studieordning:
       - Modulbeskrivelse: studieordning/modulbeskrivelse.md

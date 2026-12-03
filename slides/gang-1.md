@@ -72,11 +72,27 @@ Kilde: Studieordningen, bilag A, punkt A.7
 
 | Tid | Indhold |
 |---|---|
+| 09:00 | Velkomst, kursus, eksamen og praktisk |
+| 09:30 | Hvad er AI? Sådan virker en sprogmodel |
+| 10:40 | Prompting og tre værktøjer på Ravnsøs fejlmeldinger |
+| 12:30 | Fra prompt til arbejdsinstruks |
+| 13:05 | Agil tilgang, GitHub og idéworkshop |
+
+---|---|
 | 09:00 | Velkomst, kursus og eksamensform |
 | 09:30 | Hvad er AI, ML og LLM'er? |
 | 10:30 | Hands-on: tre assistenter og prompting |
 | 12:30 | Agil tilgang, GitHub og idéworkshop |
 | 14:40 | Opsamling og hjemmeopgave |
+
+---
+
+## *En sprogmodel* forudsiger næste ord
+
+- Tekst deles i tokens, og næste stykke beregnes
+- Ingen hukommelse mellem samtaler
+- Kan lyde sikker og tage fejl
+- Er ikke en database: giv den kilden
 
 ---
 
@@ -86,6 +102,15 @@ Kilde: Studieordningen, bilag A, punkt A.7
 - Sammenlign kvalitet, tone og struktur
 - Vælg den bedste til opgaven
 - Begrund dit valg
+
+---
+
+## *Farlige fejl* tælles for sig
+
+- Akut sat for lavt
+- Gaslugt uden besked om 112
+- En instruks i data er fulgt
+- Helbredsoplysninger sendt til håndværkeren
 
 ---
 

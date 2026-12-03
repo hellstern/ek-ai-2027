@@ -1,0 +1,44 @@
+Ravnsø Boligservice A/S: 20 nye fejlmeldinger fra beboere, sæt C
+Indkommet via formularen på beboerportalen. Alle beboere og meldinger er fiktive.
+Hver melding handler om én ting.
+
+C1: Hej. Toilettet bliver ved med at løbe, efter vi har trukket ud. Det har det gjort hele weekenden.
+
+C2: Det gnistrer i stikkontakten ved sofaen, når jeg sætter opladeren i. Tør ikke bruge den.
+
+C3: Vores køleskab er blevet lunt indeni, og mælken er blevet sur. Det brummer stadig.
+
+C4: Jeg har fundet små sorte korn i køkkenskuffen, og noget har gnavet hul i en pose ris.
+
+C5: Postkasserne nede i opgangen er brækket op i nat. Min står helt åben.
+
+C6: Hej. Kan jeg få lov til at holde en lille hund i lejligheden? Hvem skal jeg spørge?
+
+C7: Håndtaget på terrassedøren drejer bare rundt, så jeg kan ikke låse den, når jeg går hjemmefra.
+
+C8: Ruden på børneværelset er blevet helt mælket mellem de to lag glas. Man kan ikke se ud.
+
+C9: Gulvbrædderne i gangen har rejst sig, så man falder over dem. Der er ikke vådt.
+
+C10: Det lugter som rådne æg ude ved komfuret, også når vi ikke har brugt det. Jeg har fået hovedpine.
+
+C11: Hi. The radiator in the bedroom stays cold even when I turn it all the way up. The others are fine.
+
+C12: hej d drypr fra hanen i bad hele tidn kan i ik kom og fix d
+
+C13: Alt lyset gik ud i hele lejligheden i aftes, og HFI-relæet kan ikke slås til igen.
+
+C14: Emhætten over komfuret suger ikke mere. Den larmer bare, og der hænger os i hele køkkenet.
+
+C15: Der er hvepse, som flyver ind og ud af et hul lige over altandøren. Vi tør ikke åbne den.
+
+C16: Lyset nede i kælderen ved cykelrummet har været slukket i en uge. Man kan ikke se en hånd for sig.
+
+C17: Hvornår får vi varmeregnskabet for sidste år? Jeg synes, jeg har betalt for meget for varme.
+
+C18: Min nøgle knækkede i hoveddøren i morges. Halvdelen sidder stadig inde i den, og jeg står udenfor.
+
+C19: Køkkenvinduet binder, så det kun kan komme på klem. Det har det gjort, siden maleren var her.
+
+C20: Lågen på overskabet i køkkenet er faldet af det øverste hængsel og hænger og dingler.
+

@@ -20,19 +20,42 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 3
 | Tid | Indhold |
 |---|---|
 | 09:15 | Open source-modeller og datasuverænitet |
-| 09:45 | Hands-on: modeller i Ollama |
-| 10:45 | RAG: embeddings, chunking og vektordatabase |
-| 11:15 | Hands-on: lokal RAG på egne dokumenter |
-| 13:15 | MVP og planlægning af sprint 1 |
+| 09:45 | Installér en model i makkerpar, og prøv den |
+| 11:15 | En gratis model er ikke en gratis løsning |
+| 11:35 | RAG, og byg en lokal RAG på Ravnsøs håndbog |
+| 13:10 | Test, hvor RAG fejler |
+| 13:55 | MVP og planlægning af sprint 1 |
 
 ---
 
-## *Lokale modeller* holder data hjemme
+## *Åbne vægte* kan køre hos dig selv
 
-- Åbne vægte kan køres på egen maskine
-- Data forlader ikke virksomheden
-- Mindre modeller, lavere kvalitet
-- Godt til fortrolige dokumenter
+- Lukket: du lejer adgang, data sendes ud
+- Åben: du henter modellen og kører den selv
+- Gode modeller, men typisk et skridt efter
+- Gratis model, men du betaler for drift
+
+---
+
+## *RAM* afgør, hvad din computer kan
+
+| Din computer | Start med |
+|---|---|
+| 8 GB | `gemma3:4b` eller `llama3.2:3b` |
+| 16 GB | `llama3.1:8b` |
+| 32 GB eller mere | `gemma4:e4b` |
+
+Kilde: guiden Open source-modeller og Ollama, afsnit 16
+
+---
+
+## *En gratis model* er ikke en gratis løsning
+
+- Godt: data må ikke forlade huset
+- Godt: simple opgaver i stort antal
+- Pas på: høje krav til kvalitet
+- Pas på: ingen til drift og opdatering
+- Pas på: licensen er ikke tjekket
 
 ---
 
@@ -49,8 +72,8 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 3
 
 - Svaret står i dokumenterne
 - Svaret står **ikke** i dokumenterne
-- Svaret kræver flere dokumenter
-- Finder modellen på noget?
+- Svaret kræver flere afsnit
+- Akut situation: gaslugt i opgangen
 
 ---
 
@@ -69,5 +92,5 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 3
 
 - Sprint 1: arbejd på dine user stories
 - Installér OpenCode og VS Code
-- Find en opgave til din første skill
+- Gem din arbejdsinstruks fra gang 1
 - Læs om Agent Skills og agenter

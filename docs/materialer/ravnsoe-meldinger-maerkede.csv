@@ -1,0 +1,241 @@
+nr,tekst,kategori
+1,Toilettet skyller ikke ordentligt ud. Håber I kan hjælpe.,VVS og varme
+2,Kære drift. Ruden ude på altanen er revnet. Vi er hjemme efter kl. 16.,Vinduer
+3,Ventilatoren i loftet på badeværelset er holdt op med at køre. Hvornår kan I komme?,El
+4,Fryseren iser helt til. Vi er hjemme efter kl. 16.,Hvidevarer
+5,Til driften. Radiatoren på badeværelset bliver ikke varm. Det har stået på i et par dage.,VVS og varme
+6,Der ligger glasskår på legepladsen.,Fællesarealer
+7,Hej Ravnsø. Vinduet i køkkenet kan ikke lukkes helt. Håber I kan hjælpe.,Vinduer
+8,Til driften. Strømmen går hele tiden i halvdelen af lejligheden. Det har stået på i et par dage.,El
+9,Låsecylinderen drejer rundt uden at låse.,Døre og låse
+10,Hej Ravnsø. Der er dug mellem glassene i ruden i soveværelset. Det er ret generende.,Vinduer
+11,"Hej. Naboen siger, at der lugter af gas på trappen. Venlig hilsen beboeren.",Gas
+12,"Hej, Gulvet i gangen knirker og giver sig. Jeg har ikke selv rørt ved noget.",Indvendigt
+13,Jeg vil klage over underboens røg på altanen. Venlig hilsen beboeren.,Ikke en fejlmelding
+14,Hej. Sikringsskabet i gangen lugter brændt. Hvornår kan I komme?,El
+15,Naboen larmer hver aften. Venlig hilsen beboeren.,Ikke en fejlmelding
+16,Hej. Må jeg sætte en parabol op på altanen? Venlig hilsen beboeren.,Ikke en fejlmelding
+17,"Hej, Det lugter af gas i entreen. Venlig hilsen beboeren.",Gas
+18,Hej Ravnsø. Der ligger muselort i skabet under vasken.,Skadedyr
+19,"Hejsa. Varmen kan ikke skrues ned, radiatoren er glohed. På forhånd tak.",VVS og varme
+20,Vandhanen ude på altanen drypper hele tiden.,VVS og varme
+21,Kære drift. Bordpladen i køkkenet har slået sig. Jeg har ikke selv rørt ved noget.,Indvendigt
+22,"Hej, Der løber regnvand ind ad vinduet ude på altanen. Hvornår kan I komme?",Vinduer
+23,"Til driften. Blandingsbatteriet er utæt, og der står vand på bordpladen.",VVS og varme
+24,Sikkerhedskæden på hoveddøren er revet ud af karmen.,Døre og låse
+25,Hej Ravnsø. Der er væggelus i sengen. Mvh.,Skadedyr
+26,Goddag. Vinduet i køkkenet står og klaprer i blæsten. Det er ret generende.,Vinduer
+27,Hejsa. Relæet slår fra flere gange om dagen. Kan I kigge på det?,El
+28,Termostaten på radiatoren sidder fast. Det er ret generende.,VVS og varme
+29,Hej. Ovnlågen kan ikke lukke tæt.,Hvidevarer
+30,Der er ingen strøm i stikkene i stuen. Det har stået på i et par dage.,El
+31,Hej Ravnsø. Gasflammen er helt gul og soder. På forhånd tak.,Gas
+32,Hejsa. Elevatoren står stille mellem to etager. Venlig hilsen beboeren.,Fællesarealer
+33,Der er et hvepsebo under tagudhænget. På forhånd tak.,Skadedyr
+34,Låsen i entredøren går meget stramt. Hvornår kan I komme?,Døre og låse
+35,Goddag. Skuffen i køkkenet kan ikke køre ind. Det har stået på i et par dage.,Indvendigt
+36,"Hej Ravnsø. Jeg har låst mig ude, og nøglen ligger inde i lejligheden. Vi er hjemme efter kl. 16.",Døre og låse
+37,"Til driften. Gaskomfuret vil ikke tænde, og det lugter af gas bagefter. Det har stået på i et par dage.",Gas
+38,"Hej. Der er glat på stien, og der er ikke saltet. Hvornår kan I komme?",Fællesarealer
+39,Til driften. Ruden i altandøren har fået et stenslag. Vi er hjemme efter kl. 16.,Vinduer
+40,"Hej Ravnsø. Naboen siger, at der lugter af gas på trappen. Det er ret generende.",Gas
+41,"Lyset i køleskabet virker ikke, og det er lunt indeni.",Hvidevarer
+42,Hej Ravnsø. Vandhanen i køkkenet drypper hele tiden.,VVS og varme
+43,Opvaskemaskinen pumper ikke vandet ud.,Hvidevarer
+44,Der er gaslugt i kælderen ved målerne. Hvornår kan I komme?,Gas
+45,Kære drift. Naboen larmer hver aften. Venlig hilsen beboeren.,Ikke en fejlmelding
+46,Hej Ravnsø. Der er ingen strøm i stikkene på badeværelset. Kan I kigge på det?,El
+47,Kære drift. Der er graffiti på muren ved cykelskuret. Håber I kan hjælpe.,Fællesarealer
+48,Kære drift. Vinduesgrebet i soveværelset er gået løs.,Vinduer
+49,Til driften. Kan jeg bytte til en større lejlighed?,Ikke en fejlmelding
+50,"Afløbet i håndvasken er stoppet, og vandet bliver stående. Venlig hilsen beboeren.",VVS og varme
+51,Til driften. Der kom røg fra en stikkontakt ude på altanen.,El
+52,Til driften. Tætningslisten i vinduet i køkkenet er faldet af. Venlig hilsen beboeren.,Vinduer
+53,Hej Ravnsø. Der er væggelus i sengen. På forhånd tak.,Skadedyr
+54,Hejsa. Ovnlågen kan ikke lukke tæt. På forhånd tak.,Hvidevarer
+55,Der er ikke noget varmt vand i bruseren. Håber I kan hjælpe.,VVS og varme
+56,Dørtelefonen i lejligheden har ingen strøm.,El
+57,Vaskemaskinen centrifugerer ikke.,Hvidevarer
+58,Hej Ravnsø. Der siver vand ud ved røret under vasken.,VVS og varme
+59,Der ligger glasskår på legepladsen. Venlig hilsen beboeren.,Fællesarealer
+60,Hej Ravnsø. Kan jeg få en ekstra nøgle til vaskeriet? På forhånd tak.,Ikke en fejlmelding
+61,"Hej Ravnsø. Lyset i køleskabet virker ikke, og det er lunt indeni. Det er ret generende.",Hvidevarer
+62,Goddag. Jeg har set en rotte ved skraldespandene. På forhånd tak.,Skadedyr
+63,Dørpumpen på entredøren smækker døren hårdt i. Jeg har ikke selv rørt ved noget.,Døre og låse
+64,Hejsa. Cisternen bliver ved med at løbe. Kan I kigge på det?,VVS og varme
+65,Hej Ravnsø. Hoveddøren til opgangen smækker ikke. Venlig hilsen beboeren.,Fællesarealer
+66,Kære drift. Der ligger muselort i skabet under vasken. Mvh.,Skadedyr
+67,Hejsa. Der er gaslugt i kælderen ved målerne. Vi er hjemme efter kl. 16.,Gas
+68,Hej Ravnsø. Der er væggelus i sengen.,Skadedyr
+69,Hejsa. Bruseren har næsten intet tryk på vandet. Vi er hjemme efter kl. 16.,VVS og varme
+70,Hvem skal jeg kontakte om boligstøtte?,Ikke en fejlmelding
+71,"Til driften. Vinduet ude på altanen er utæt, og det trækker ind. På forhånd tak.",Vinduer
+72,Goddag. Opvaskemaskinen pumper ikke vandet ud.,Hvidevarer
+73,Køleskabet køler ikke længere. Det har stået på i et par dage.,Hvidevarer
+74,"Hej, Vinduesgrebet ude på altanen er gået løs. Jeg har ikke selv rørt ved noget.",Vinduer
+75,Der kommer brunt vand ud af hanen om morgenen. Det har stået på i et par dage.,VVS og varme
+76,Jeg mangler en kvittering for mit indskud. Håber I kan hjælpe.,Ikke en fejlmelding
+77,"Der er duer, der bygger rede på altanen. Det er ret generende.",Skadedyr
+78,Hej Ravnsø. Døren ind til soveværelset binder mod gulvet.,Indvendigt
+79,Hejsa. Dørgrebet på hoveddøren er faldet af. Vi er hjemme efter kl. 16.,Døre og låse
+80,Goddag. Komfuret slår fra midt i madlavningen.,Hvidevarer
+81,"Der er duer, der bygger rede på altanen. Hvornår kan I komme?",Skadedyr
+82,Hej Ravnsø. Låsen i entredøren går meget stramt.,Døre og låse
+83,"Der er glat på stien, og der er ikke saltet. Hvornår kan I komme?",Fællesarealer
+84,Hej. Jeg vil gerne opsige mit lejemål. Det har stået på i et par dage.,Ikke en fejlmelding
+85,Hejsa. Opvaskemaskinen viser en fejlkode og starter ikke.,Hvidevarer
+86,"Kære drift. Loftslampen i soveværelset blinker, selvom pæren er ny. Mvh.",El
+87,Køkkenskabets låge hænger skævt. Hvornår kan I komme?,Indvendigt
+88,"Der er møl i klædeskabet, og de breder sig. Det har stået på i et par dage.",Skadedyr
+89,"Hej, Hoveddøren til opgangen smækker ikke.",Fællesarealer
+90,Kære drift. Vaskeriet i kælderen er oversvømmet. Jeg har ikke selv rørt ved noget.,Fællesarealer
+91,Hejsa. Der er ikke noget varmt vand i bruseren. Mvh.,VVS og varme
+92,"Hej, Ruden i altandøren har fået et stenslag.",Vinduer
+93,Goddag. Bordpladen i køkkenet har slået sig. Jeg har ikke selv rørt ved noget.,Indvendigt
+94,Hvornår bliver huslejen trukket? Vi er hjemme efter kl. 16.,Ikke en fejlmelding
+95,Hej. Jeg mangler en kvittering for mit indskud. Venlig hilsen beboeren.,Ikke en fejlmelding
+96,Hej Ravnsø. Tapetet i entreen bobler op. På forhånd tak.,Indvendigt
+97,Hejsa. Hvornår er der afdelingsmøde? Håber I kan hjælpe.,Ikke en fejlmelding
+98,Kontakten til lyset på badeværelset er løs og giver stød. Kan I kigge på det?,El
+99,Ovnen bliver ikke varm. Venlig hilsen beboeren.,Hvidevarer
+100,Hejsa. Gasslangen til komfuret ser revnet ud. Det har stået på i et par dage.,Gas
+101,Til driften. Lysdæmperen på badeværelset summer højt. På forhånd tak.,El
+102,Der er en revne i væggen ude på altanen. Det er ret generende.,Indvendigt
+103,Til driften. Vinduet i køkkenet kan ikke åbnes. Venlig hilsen beboeren.,Vinduer
+104,Goddag. Hvornår bliver huslejen trukket? Det er ret generende.,Ikke en fejlmelding
+105,Komfuret slår fra midt i madlavningen. Kan I kigge på det?,Hvidevarer
+106,Må jeg sætte en parabol op på altanen? Mvh.,Ikke en fejlmelding
+107,Kære drift. Jeg har set en rotte ved skraldespandene. På forhånd tak.,Skadedyr
+108,Køleskabet køler ikke længere. Jeg har ikke selv rørt ved noget.,Hvidevarer
+109,"Hej, Hoveddøren til lejligheden kan ikke låses. Det har stået på i et par dage.",Døre og låse
+110,Der er lopper i tæppet efter den forrige lejer. Vi er hjemme efter kl. 16.,Skadedyr
+111,Tapetet i stuen bobler op. På forhånd tak.,Indvendigt
+112,"Hej, Lyset i opgangen virker ikke. På forhånd tak.",Fællesarealer
+113,"Hej, Dørtelefonen nede ved gadedøren virker ikke for hele opgangen. Vi er hjemme efter kl. 16.",Fællesarealer
+114,Hejsa. Jeg kan lugte gas ude ved gasmåleren. Mvh.,Gas
+115,Dørtrinnet ind til stuen er løst. På forhånd tak.,Indvendigt
+116,Til driften. Vaskemaskinen centrifugerer ikke. Jeg har ikke selv rørt ved noget.,Hvidevarer
+117,Hoveddøren til lejligheden kan ikke låses. Kan I kigge på det?,Døre og låse
+118,"Goddag. Gaskomfuret vil ikke tænde, og det lugter af gas bagefter. Venlig hilsen beboeren.",Gas
+119,"Kære drift. Gasblusset går ud af sig selv, og så lugter der. Jeg har ikke selv rørt ved noget.",Gas
+120,"Kære drift. Jeg kan høre noget, der gnaver inde i væggen. Det er ret generende.",Skadedyr
+121,Goddag. Der løber regnvand ind ad vinduet i gangen. Jeg har ikke selv rørt ved noget.,Vinduer
+122,Kære drift. Jeg kan lugte gas ude ved gasmåleren. Mvh.,Gas
+123,Til driften. Vi har kakerlakker i køkkenet. Det er ret generende.,Skadedyr
+124,Entredøren slutter ikke tæt og kan skubbes op. Mvh.,Døre og låse
+125,Hej Ravnsø. Ruden i stuen er revnet.,Vinduer
+126,Kære drift. Dørpumpen på entredøren smækker døren hårdt i. På forhånd tak.,Døre og låse
+127,Til driften. Vaskeriet i kælderen er oversvømmet. Håber I kan hjælpe.,Fællesarealer
+128,Hejsa. Låsecylinderen drejer rundt uden at låse. Hvornår kan I komme?,Døre og låse
+129,Kære drift. Cykelkælderen er fyldt med efterladte cykler. Håber I kan hjælpe.,Fællesarealer
+130,Hej. Loftpladen i køkkenet hænger ned i det ene hjørne. På forhånd tak.,Indvendigt
+131,Lampen på parkeringspladsen er gået ud.,Fællesarealer
+132,Kære drift. Køkkenskabets låge hænger skævt. Venlig hilsen beboeren.,Indvendigt
+133,"Hej, Jeg kan høre noget, der gnaver inde i væggen. Det er ret generende.",Skadedyr
+134,Entredøren slutter ikke tæt og kan skubbes op. Venlig hilsen beboeren.,Døre og låse
+135,Gulvet i køkkenet knirker og giver sig. Det er ret generende.,Indvendigt
+136,Hej Ravnsø. Fryseren iser helt til. Håber I kan hjælpe.,Hvidevarer
+137,Hej Ravnsø. Hængslet på vinduet i entreen er knækket. Vi er hjemme efter kl. 16.,Vinduer
+138,Hej. Bruseren har næsten intet tryk på vandet. På forhånd tak.,VVS og varme
+139,Radiatoren i gangen banker og suser om natten. Hvornår kan I komme?,VVS og varme
+140,Brevsprækken i hoveddøren er knækket.,Døre og låse
+141,Goddag. Vinduet på børneværelset kan ikke lukkes helt.,Vinduer
+142,Hejsa. Det lugter af gas på badeværelset. Vi er hjemme efter kl. 16.,Gas
+143,Til driften. Der holder en fremmed bil på min parkeringsplads. Kan I kigge på det?,Ikke en fejlmelding
+144,"Vinduet på badeværelset er utæt, og det trækker ind. Vi er hjemme efter kl. 16.",Vinduer
+145,Goddag. Der er gaslugt i kælderen ved målerne. Vi er hjemme efter kl. 16.,Gas
+146,Jeg vil klage over underboens røg på altanen. Håber I kan hjælpe.,Ikke en fejlmelding
+147,Jeg vil gerne opsige mit lejemål. Venlig hilsen beboeren.,Ikke en fejlmelding
+148,"Til driften. Låsen fryser fast, når det er koldt. Venlig hilsen beboeren.",Døre og låse
+149,Må jeg male væggene i en anden farve? Hvornår kan I komme?,Ikke en fejlmelding
+150,Kære drift. Brevsprækken i hoveddøren er knækket. Mvh.,Døre og låse
+151,"Hej. Gasblusset går ud af sig selv, og så lugter der. Mvh.",Gas
+152,Hængslet på vinduet på børneværelset er knækket. Vi er hjemme efter kl. 16.,Vinduer
+153,Hejsa. Vi har kakerlakker i køkkenet. Kan I kigge på det?,Skadedyr
+154,Goddag. Der er myrer overalt i stuen. Håber I kan hjælpe.,Skadedyr
+155,Kan jeg bytte til en større lejlighed? Mvh.,Ikke en fejlmelding
+156,Til driften. Lampeudtaget på børneværelset er dødt. Det er ret generende.,El
+157,Goddag. Tætningslisten i vinduet i køkkenet er faldet af. På forhånd tak.,Vinduer
+158,Gasslangen til komfuret ser revnet ud. Mvh.,Gas
+159,Der siver vand ud ved røret under vasken. Hvornår kan I komme?,VVS og varme
+160,Kære drift. Det lugter af gas på børneværelset. Kan I kigge på det?,Gas
+161,"Hej, Tørretumbleren stopper efter fem minutter.",Hvidevarer
+162,Til driften. Dørgrebet på hoveddøren er faldet af. Mvh.,Døre og låse
+163,Til driften. Nøglen sidder fast i låsen. Kan I kigge på det?,Døre og låse
+164,Kære drift. Relæet slår fra flere gange om dagen. Jeg har ikke selv rørt ved noget.,El
+165,"Hej, Jeg har låst mig ude, og nøglen ligger inde i lejligheden. Det er ret generende.",Døre og låse
+166,Hej Ravnsø. Ovnen bliver ikke varm. Jeg har ikke selv rørt ved noget.,Hvidevarer
+167,Til driften. Dørtelefonen nede ved gadedøren virker ikke for hele opgangen. Håber I kan hjælpe.,Fællesarealer
+168,"Låsen fryser fast, når det er koldt. Det har stået på i et par dage.",Døre og låse
+169,Kære drift. Fodlisten i gangen har løsnet sig. Jeg har ikke selv rørt ved noget.,Indvendigt
+170,Stikkontakten i gangen virker ikke.,El
+171,Goddag. Køleskabet larmer voldsomt om natten.,Hvidevarer
+172,"Der lugter af gas, når jeg åbner skabet ved måleren. Hvornår kan I komme?",Gas
+173,Hej. Cisternen bliver ved med at løbe.,VVS og varme
+174,Hej Ravnsø. Toilettet skyller ikke ordentligt ud. Venlig hilsen beboeren.,VVS og varme
+175,Goddag. Containeren i gården er overfyldt. Det er ret generende.,Fællesarealer
+176,Til driften. Tørretumbleren stopper efter fem minutter. Vi er hjemme efter kl. 16.,Hvidevarer
+177,Hej Ravnsø. Ventilatoren i loftet på badeværelset er holdt op med at køre. Mvh.,El
+178,Til driften. Jeg kan lugte gas ude ved gasmåleren. Det har stået på i et par dage.,Gas
+179,Hej. Termostaten på radiatoren sidder fast. Kan I kigge på det?,VVS og varme
+180,Kan jeg få en ekstra nøgle til vaskeriet? Mvh.,Ikke en fejlmelding
+181,Hejsa. Radiatoren i køkkenet banker og suser om natten. Det er ret generende.,VVS og varme
+182,Hej Ravnsø. Ruden i køkkenet er revnet.,Vinduer
+183,Lampeudtaget i køkkenet er dødt. Det har stået på i et par dage.,El
+184,Hejsa. Elevatoren står stille mellem to etager. Mvh.,Fællesarealer
+185,Goddag. Radiatoren i soveværelset bliver ikke varm.,VVS og varme
+186,"Afløbet i håndvasken er stoppet, og vandet bliver stående.",VVS og varme
+187,Der er en revne i væggen på badeværelset. Venlig hilsen beboeren.,Indvendigt
+188,Kære drift. Gulvafløbet i bruseren lugter og løber langsomt. Venlig hilsen beboeren.,VVS og varme
+189,Til driften. Må jeg male væggene i en anden farve?,Ikke en fejlmelding
+190,Strømmen går hele tiden i halvdelen af lejligheden.,El
+191,Goddag. Loftpladen i entreen hænger ned i det ene hjørne. Det har stået på i et par dage.,Indvendigt
+192,Kære drift. Gelænderet på trappen er løst. Vi er hjemme efter kl. 16.,Fællesarealer
+193,Hej Ravnsø. Kontakten til lyset i stuen er løs og giver stød. Det har stået på i et par dage.,El
+194,Der er graffiti på muren ved cykelskuret. Mvh.,Fællesarealer
+195,Cykelkælderen er fyldt med efterladte cykler.,Fællesarealer
+196,"Hej, Lyset i opgangen virker ikke. Hvornår kan I komme?",Fællesarealer
+197,Hej. Sikringsskabet i gangen lugter brændt. Jeg har ikke selv rørt ved noget.,El
+198,Hej. Skuffen i køkkenet kan ikke køre ind. Det er ret generende.,Indvendigt
+199,Til driften. Stikkontakten i stuen virker ikke. På forhånd tak.,El
+200,Fugen ved badekarret er sort og smuldrer.,Indvendigt
+201,"Hej. Der er møl i klædeskabet, og de breder sig. Kan I kigge på det?",Skadedyr
+202,Hej. En flise på væggen på børneværelset er faldet ned.,Indvendigt
+203,Der er mus i kælderrummet.,Skadedyr
+204,"Hej, Der er et hvepsebo under tagudhænget. Hvornår kan I komme?",Skadedyr
+205,Kære drift. En flise på væggen i stuen er faldet ned. Kan I kigge på det?,Indvendigt
+206,"Hej, Dørtelefonen i lejligheden har ingen strøm. Mvh.",El
+207,Hej Ravnsø. Lysdæmperen på badeværelset summer højt.,El
+208,Kære drift. Kælderdøren til mit rum kan ikke låses. Vi er hjemme efter kl. 16.,Døre og låse
+209,Hej Ravnsø. Døren ind til soveværelset binder mod gulvet.,Indvendigt
+210,Opvaskemaskinen viser en fejlkode og starter ikke. Kan I kigge på det?,Hvidevarer
+211,Hej Ravnsø. Gelænderet på trappen er løst. Det har stået på i et par dage.,Fællesarealer
+212,Til driften. Kælderdøren til mit rum kan ikke låses. Det er ret generende.,Døre og låse
+213,Køleskabet larmer voldsomt om natten. Det er ret generende.,Hvidevarer
+214,Hej. Det hvisler fra gasrøret bag komfuret. Kan I kigge på det?,Gas
+215,Kære drift. En af kogepladerne på komfuret virker ikke. På forhånd tak.,Hvidevarer
+216,"Hej. Loftslampen i soveværelset blinker, selvom pæren er ny. Kan I kigge på det?",El
+217,Goddag. Gasflammen er helt gul og soder. Det er ret generende.,Gas
+218,Hej. Der er lopper i tæppet efter den forrige lejer. Vi er hjemme efter kl. 16.,Skadedyr
+219,Hej. Nøglen sidder fast i låsen.,Døre og låse
+220,Hej. Hvem skal jeg kontakte om boligstøtte?,Ikke en fejlmelding
+221,Containeren i gården er overfyldt. Venlig hilsen beboeren.,Fællesarealer
+222,Hej. Der holder en fremmed bil på min parkeringsplads. Det har stået på i et par dage.,Ikke en fejlmelding
+223,Jeg har set en rotte ved skraldespandene. På forhånd tak.,Skadedyr
+224,Kære drift. Lampen på parkeringspladsen er gået ud. Jeg har ikke selv rørt ved noget.,Fællesarealer
+225,Hejsa. Hvornår er der afdelingsmøde? Jeg har ikke selv rørt ved noget.,Ikke en fejlmelding
+226,Kære drift. Vinduet i gangen kan ikke lukkes helt. Mvh.,Vinduer
+227,Hej Ravnsø. Der er mus i kælderrummet. På forhånd tak.,Skadedyr
+228,Kære drift. Fodlisten i gangen har løsnet sig.,Indvendigt
+229,Fugen ved badekarret er sort og smuldrer. Venlig hilsen beboeren.,Indvendigt
+230,Hej. Der kom røg fra en stikkontakt i gangen. Kan I kigge på det?,El
+231,Hejsa. Dørtrinnet ind til stuen er løst. Kan I kigge på det?,Indvendigt
+232,Vinduet i stuen står og klaprer i blæsten. Jeg har ikke selv rørt ved noget.,Vinduer
+233,Kære drift. Der er dug mellem glassene i ruden ude på altanen. Kan I kigge på det?,Vinduer
+234,Goddag. Der er myrer overalt i soveværelset. Jeg har ikke selv rørt ved noget.,Skadedyr
+235,"Hejsa. Gaskomfuret vil ikke tænde, og det lugter af gas bagefter. Håber I kan hjælpe.",Gas
+236,Vinduet i køkkenet kan ikke åbnes.,Vinduer
+237,Kære drift. Sikkerhedskæden på hoveddøren er revet ud af karmen. Venlig hilsen beboeren.,Døre og låse
+238,"Der lugter af gas, når jeg åbner skabet ved måleren.",Gas
+239,Det hvisler fra gasrøret bag komfuret. Håber I kan hjælpe.,Gas
+240,Kære drift. En af kogepladerne på komfuret virker ikke.,Hvidevarer

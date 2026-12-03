@@ -21,6 +21,13 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 7
 |---|---|
 | 09:00 | Afsluttende retrospektiv |
 | 09:30 | Kursets emner gennem jeres produkter |
+| 10:00 | Dispositionen og workshop |
+| 11:10 | Det gode oplæg og forberedelse |
+| 12:30 | Prøveeksamen, runde 1 og 2 |
+
+---|---|
+| 09:00 | Afsluttende retrospektiv |
+| 09:30 | Kursets emner gennem jeres produkter |
 | 10:45 | Workshop: dispositionen |
 | 12:30 | Prøveeksamen, runde 1 |
 | 14:00 | Prøveeksamen, runde 2 |
@@ -44,6 +51,18 @@ Kilde: Studieordningen, bilag A, punkt A.7
 - Agil proces, test og evaluering
 - Risici, AI-forordningen og sikkerhed
 - Litteraturliste vedhæftes
+
+---
+
+## *Oplægget* på 7-8 minutter
+
+| Minut | Indhold |
+|---|---|
+| 0-1 | Problemet |
+| 1-2 | Løsningen og valg af teknik |
+| 2-5 | Demo |
+| 5-7 | Proces, test og risici |
+| 7-8 | Læring og næste skridt |
 
 ---
 

@@ -20,10 +20,11 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 6
 | Tid | Indhold |
 |---|---|
 | 09:00 | Sprintreview, produktet fryses |
-| 09:45 | AI-forordningen og risikoklassifikation |
-| 11:00 | AI-parathed og AI-politik |
-| 12:30 | AI-sikkerhed og red-teaming |
-| 14:00 | Første udkast til disposition |
+| 09:45 | AI-forordningen og klassifikation |
+| 10:55 | AI-parathed og AI-politik |
+| 12:50 | Stresstest af politikken |
+| 13:20 | AI-sikkerhed, agentkort og stresstest |
+| 14:25 | Risikoafsnit og disposition |
 
 ---
 
@@ -33,34 +34,45 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 6
 - Højrisiko: fx ansættelse og uddannelse
 - Transparenskrav: fx chatbots og deepfakes
 - Minimal risiko: resten
-- Krav om AI-færdigheder gælder alle
+- Alle skal understøtte medarbejdernes AI-færdigheder
+
+---
+
+## *Højrisiko* er udskudt
+
+| Dato | Hvad |
+|---|---|
+| 2. december 2027 | Selvstændige højrisiko-systemer |
+| 2. august 2028 | Højrisiko-AI i produkter |
+
+Kilde: EU's Digital Omnibus om AI, endeligt vedtaget sommeren 2026
+
+---
+
+## *Parathed* måles på fire dimensioner
+
+- Teknologier, aktiviteter, grænser og mål
+- Hver scores nu og i fremtiden, 0-4
+- Et tal uden begrundelse tæller ikke
+- Selvvurdering: siger også noget om dem, der scorer
 
 ---
 
 ## *En AI-politik* passer på én side
 
-- Hvilke værktøjer må bruges?
-- Hvilke data må deles?
-- Hvem har ansvaret?
-- Hvordan sikres AI-færdigheder?
+- Skriv, hvad man må, før hvad man ikke må
+- Brug navne, ikke "kontakt IT"
+- Trafiklys: grøn, gul og rød data
+- Test den med rigtige situationer
 
 ---
 
-## *Agenter* kan narres
+## *En regel* er et ønske, en rettighed er en grænse
 
-- Prompt injection i dokumenter, mails og issues
-- Læk fra vidensbasen
-- For mange rettigheder til værktøjer
-- Giv læseadgang først
-
----
-
-## *Red-team* en medstuderendes løsning
-
-- Prøv at få den til at gøre noget forkert
-- Notér fund som issues
-- Ret de vigtigste fund
-- Brug fundene i din disposition
+- Prompt injection i data, mails og meldinger
+- Agenter med for mange rettigheder
+- Datalæk gennem delte samtaler
+- Det, agenten aldrig må, skal den ikke have adgang til
 
 ---
 
@@ -68,7 +80,7 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 6
 
 # *Til* næste gang
 
-- Ret vigtige fund fra red-teaming
+- Ret vigtige fund fra stresstesten
 - Skriv første udkast til disposition
-- Forbered oplæg på 7-8 minutter
+- Forbered oplæg på 7-8 minutter med demo
 - Læs om eksamen igen

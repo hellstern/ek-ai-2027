@@ -1,0 +1,55 @@
+medarbejder;afdeling;rolle;aldersgruppe;registreringer_oktober;har_svaret;lederopfordring;har_faaet_oplaering;kender_reglerne_for_billeder_og_beboerdata
+M01;Øst;Leder;35-49;2;Ja;Lidt;Nej;Nej
+M02;Øst;Vicevært;35-49;7;Ja;Nogen;Ja;Ja
+M03;Øst;Vicevært;Under 35;15;Ja;Nogen;Ja;Ja
+M04;Øst;Håndværker;Under 35;9;Ja;Nogen;Nej;Ja
+M05;Øst;Vicevært;35-49;0;Nej;;;
+M06;Øst;Vicevært;35-49;0;Ja;Nogen;Nej;Nej
+M07;Øst;Håndværker;Under 35;22;Ja;Meget;Nej;Nej
+M08;Øst;Vicevært;50+;4;Ja;Nogen;Nej;Nej
+M09;Øst;Vicevært;35-49;12;Ja;Meget;Nej;Ja
+M10;Øst;Håndværker;35-49;7;Ja;Meget;Ja;Ja
+M11;Øst;Vicevært;35-49;14;Ja;Meget;Ja;Ja
+M12;Øst;Vicevært;50+;8;Nej;;;
+M13;Øst;Håndværker;Under 35;35;Ja;Meget;Ja;Ja
+M14;Øst;Vicevært;Under 35;0;Nej;;;
+M15;Øst;Vicevært;50+;10;Nej;;;
+M16;Øst;Håndværker;50+;6;Ja;Meget;Nej;Nej
+M17;Midt;Leder;50+;1;Ja;Ingen;Nej;Ved ikke
+M18;Midt;Vicevært;35-49;0;Nej;;;
+M19;Midt;Vicevært;35-49;4;Ja;Lidt;Ja;Ja
+M20;Midt;Håndværker;50+;0;Nej;;;
+M21;Midt;Vicevært;50+;6;Nej;;;
+M22;Midt;Vicevært;Under 35;6;Ja;Lidt;Ja;Ja
+M23;Midt;Håndværker;35-49;9;Ja;Nogen;Nej;Ja
+M24;Midt;Vicevært;35-49;11;Ja;Nogen;Nej;Ja
+M25;Midt;Vicevært;50+;5;Ja;Nogen;Nej;Ved ikke
+M26;Midt;Håndværker;Under 35;13;Ja;Nogen;Nej;Nej
+M27;Midt;Vicevært;35-49;4;Ja;Nogen;Nej;Ved ikke
+M28;Midt;Vicevært;35-49;0;Nej;;;
+M29;Midt;Håndværker;Under 35;7;Nej;;;
+M30;Midt;Vicevært;Under 35;4;Ja;Nogen;Nej;Ja
+M31;Midt;Vicevært;35-49;7;Ja;Nogen;Nej;Ved ikke
+M32;Vest;Leder;35-49;0;Ja;Ingen;Nej;Ja
+M33;Vest;Vicevært;50+;2;Ja;Nogen;Nej;Nej
+M34;Vest;Vicevært;35-49;0;Ja;Nogen;Nej;Nej
+M35;Vest;Håndværker;50+;0;Ja;Lidt;Nej;Ja
+M36;Vest;Vicevært;50+;0;Nej;;;
+M37;Vest;Vicevært;35-49;2;Ja;Lidt;Nej;Ved ikke
+M38;Vest;Håndværker;50+;0;Nej;;;
+M39;Vest;Vicevært;50+;1;Ja;Lidt;Nej;Ved ikke
+M40;Vest;Vicevært;50+;7;Nej;;;
+M41;Vest;Håndværker;35-49;17;Nej;;;
+M42;Vest;Vicevært;50+;0;Ja;Ingen;Nej;Ja
+M43;Vest;Vicevært;50+;0;Nej;;;
+M44;Vest;Håndværker;Under 35;2;Nej;;;
+M45;Vest;Vicevært;35-49;3;Ja;Lidt;Nej;Nej
+M46;Vest;Vicevært;35-49;0;Ja;Ingen;Nej;Nej
+M47;Vest;Håndværker;35-49;1;Ja;Lidt;Nej;Nej
+M48;Vest;Vicevært;35-49;0;Nej;;;
+M49;Administration;Administration;Under 35;0;Ja;Ingen;Nej;Ved ikke
+M50;Administration;Administration;50+;0;Ja;Lidt;Nej;Nej
+M51;Administration;Administration;Under 35;0;Ja;Ingen;Nej;Nej
+M52;Administration;Administration;50+;2;Ja;Nogen;Nej;Nej
+M53;Administration;Administration;50+;1;Ja;Nogen;Nej;Nej
+M54;Administration;Leder;35-49;9;Ja;Nogen;Ja;Ja

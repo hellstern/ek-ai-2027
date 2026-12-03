@@ -4,13 +4,17 @@
 
 | Gang | Emne | Hands-on | Projekt og agilt |
 |---|---|---|---|
-| [1](gange/gang-1.md) | AI-grundforståelse og prompting | Samme opgave i ChatGPT, Claude og Le Chat | Idéworkshop med AI-mulighedskortet |
-| [2](gange/gang-2.md) | AI og automatisering: ML og RPA | Teachable Machine og en RPA-automatisering | Problem vælges og godkendes, user stories som issues |
-| [3](gange/gang-3.md) | Open source-modeller og RAG | Ollama og lokal RAG på egne dokumenter | Problemformulering, MVP og planlægning af sprint 1 |
-| [4](gange/gang-4.md) | Agenter og SKILL-filer | Skriv og test en SKILL.md | Review af sprint 1, planlægning af sprint 2 |
-| [5](gange/gang-5.md) | Vibe coding og MCP | Byg en app i OpenCode og kobl en MCP-server på | Review af sprint 2, planlægning af sprint 3 |
-| [6](gange/gang-6.md) | AI Act, AI-parathed, AI-politik og sikkerhed | Risikoklassifikation, AI-politik og red-teaming | Review af sprint 3, produktet fryses |
-| [7](gange/gang-7.md) | Opsamling, projekt og eksamen | Prøveeksamen | Afsluttende retrospektiv og disposition |
+| [1](gange/gang-1.md) | AI-grundforståelse og prompting | Tre værktøjer på Ravnsøs fejlmeldinger målt mod facit. Arbejdsinstruks | Idéworkshop med AI-mulighedskortet |
+| [2](gange/gang-2.md) | AI og automatisering: ML og RPA | Værdiberegning, trænet model mod sprogmodel, Teachable Machine og RPA | Problem vælges og godkendes, user stories som issues |
+| [3](gange/gang-3.md) | Open source-modeller og RAG | Ollama eller LM Studio og lokal RAG på Ravnsøs beboerhåndbog | Problemformulering, MVP og planlægning af sprint 1 |
+| [4](gange/gang-4.md) | Agenter og SKILL-filer | Arbejdsinstruks til skill, agentteam i OpenCode, rettigheder og workflow eller agent | Review af sprint 1, planlægning af sprint 2 |
+| [5](gange/gang-5.md) | Vibe coding og MCP | Flyttesyn-app med test før bygning, og en MCP-server koblet på | Review af sprint 2, planlægning af sprint 3 |
+| [6](gange/gang-6.md) | AI Act, AI-parathed, AI-politik og sikkerhed | Klassifikation, parathedsskema, AI-politik med stresstest og agentkort | Review af sprint 3, produktet fryses |
+| [7](gange/gang-7.md) | Opsamling, projekt og eksamen | Disposition, oplæg og prøveeksamen | Afsluttende retrospektiv og disposition |
+
+## *Gennemgående* case
+
+Øvelserne bygger på den fiktive kunde [Ravnsø Boligservice A/S](materialer/ravnsoe.md), som går igen fra gang 1 til 6. Ved at arbejde med samme kunde ser du, hvordan forskellige AI-teknikker løser forskellige dele af samme virksomheds problemer. Dit eget projekt kører sideløbende.
 
 ## *Den* agile ramme
 

@@ -11,7 +11,7 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 
 # *Gang 4:* Agenter og SKILL-filer
 
-## Fra chatbot til agent
+## Fra prompt til skill, fra chat til agent
 
 ---
 
@@ -20,10 +20,10 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 | Tid | Indhold |
 |---|---|
 | 09:00 | Sprintreview og retrospektiv |
-| 09:45 | Fra chatbot til agent |
-| 10:45 | SKILL-filer og Agent Skills |
-| 11:15 | Hands-on: skriv og test en skill |
-| 14:00 | Projektværksted: sprint 2 |
+| 09:45 | SKILL-filer: arbejdsinstruks til skill |
+| 11:20 | Fra chat til agent |
+| 12:30 | OpenCode og et agentteam |
+| 13:50 | Rettigheder, faktatjekker og fire ønsker |
 
 ---
 
@@ -36,32 +36,42 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 
 ---
 
-## *En agent* arbejder i et loop
+## *En skill* læses i tre lag
 
-| Byggesten | Spørgsmål |
+1. **Navn og beskrivelse:** læses altid
+2. **Instruktionerne:** når opgaven passer
+3. **Filerne:** når instruktionerne henviser til dem
+
+Beskrivelsen afgør, om skillen bliver brugt
+
+---
+
+## *Vælg* det enkleste niveau
+
+| Niveau | Hvem bestemmer trinene? |
 |---|---|
-| Model | Er den god nok? |
-| Værktøjer | Hvad må den gøre? |
-| Loop | Hvornår er den færdig? |
-| Menneske | Hvor skal nogen godkende? |
+| LLM-kald | Ét trin, et menneske gør resten |
+| Workflow | Mennesker bestemmer faste trin |
+| Agent | Modellen vælger selv |
 
 ---
 
-## *En skill* er en mappe med en SKILL.md
+## *Autonomitrappen*
 
-- Navn og beskrivelse i toppen
-- Instruktioner til én type opgave
-- Scripts, skabeloner og referencer kan følge med
-- Åben standard, virker i flere værktøjer
+1. Foreslår
+2. Udarbejder et udkast
+3. Handler efter godkendelse
+4. Handler og giver besked
+5. Handler selv
 
 ---
 
-## *Gode skills* testes i runder
+## *Rettigheder* er en del af designet
 
-- Beskrivelsen afgør, hvornår skillen bruges
-- Lad scripts regne, ikke modellen
-- Test med 3 forskellige input
-- Commit hver forbedring på GitHub
+- En agent er tekst: hvad den skal, og hvad den må
+- Hvert værktøj er en ny mulighed og en ny risiko
+- Henter websider og skriver filer: pas på
+- Et svar med kilder er ikke tjekket, før nogen åbner kilderne
 
 ---
 
@@ -70,6 +80,6 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 # *Til* næste gang
 
 - Sprint 2: arbejd på dine user stories
-- Installér GitHub Desktop og klon dit repository
+- Installér GitHub Desktop, og opret konto på Lovable
 - Kortlæg data og systemer i din løsning
-- Læs om MCP og OWASP Top 10 for LLM
+- Læs guiden om vibe coding og om MCP

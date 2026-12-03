@@ -1,0 +1,36 @@
+# *Ravnsø* Boligservice A/S
+
+**Fiktiv kunde · Kursets gennemgående case**
+
+Ravnsø Boligservice A/S administrerer almene boliger og har 54 medarbejdere i fire afdelinger: Øst, Midt, Vest og Administration. Beboerne melder fejl via en app og en formular på beboerportalen, og driften sorterer ca. 900 fejlmeldinger om måneden i hånden. IT er én medarbejder, Jonas, og en ekstern leverandør.
+
+Virksomheden, medarbejderne, beboerne og alle meldinger er opdigtede.
+
+## *Personerne*
+
+| Person | Rolle | Hvad de vil |
+|---|---|---|
+| **Hanne Ravn** | Direktør | Regler, folk kan huske, og at vide, hvor klar Ravnsø er til AI |
+| **Ali Sørensen** | Driftsleder | Have AI til at sortere fejlmeldinger og helst også booke håndværkere |
+| **Jonas** | IT-medarbejder | Har ikke tid til at undersøge nye værktøjer |
+
+## *Ravnsø* gennem kurset
+
+| Gang | Opgaven fra Ravnsø | Teknik |
+|---|---|---|
+| 1 | Kan AI sortere vores fejlmeldinger? | Prompting, tre værktøjer, arbejdsinstruks |
+| 2 | Hvilken slags AI skal vi bruge til sorteringen? | Machine learning mod sprogmodel |
+| 3 | Kan det køre hos os selv? Kan beboerne spørge en bot om husordenen? | Lokale modeller og RAG |
+| 4 | Sorteringen skal gøres ens hver gang | SKILL-fil og agenter |
+| 5 | Varmemestrene vil have en app til flyttesyn | Vibe coding |
+| 6 | Hvad må vi, og hvor klar er vi? | AI-forordningen, parathed, AI-politik og sikkerhed |
+
+## *Fakta* om driften
+
+- Ca. 900 fejlmeldinger om måneden
+- Rammeaftaler med tre håndværkerfirmaer: VVS, el og tømrer
+- Elevatorer og vaskerier har egne serviceaftaler
+- En varmemester har nøgle til alle lejligheder, men må kun låse sig ind efter aftale med beboeren
+- Tilkald uden for kl. 07-16 koster cirka det dobbelte
+
+Se også [driftens regler](ravnsoe-driftens-regler.md) og [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md).

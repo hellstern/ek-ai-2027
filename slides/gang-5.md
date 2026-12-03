@@ -11,7 +11,7 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 5
 
 # *Gang 5:* Vibe coding og MCP
 
-## Byg små værktøjer og kobl AI til data
+## Byg små værktøjer, og kobl AI til data
 
 ---
 
@@ -20,37 +20,50 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 5
 | Tid | Indhold |
 |---|---|
 | 09:00 | Sprintreview og retrospektiv |
-| 09:45 | Vibe coding med OpenCode |
-| 10:15 | Hands-on: byg en lille app |
-| 12:30 | MCP: AI med adgang til værktøjer |
-| 13:00 | Hands-on: kobl en MCP-server på |
+| 09:45 | Vibe coding, og skriv testene først |
+| 10:20 | Byg flyttesynet, byt, og test |
+| 11:30 | Svaret til kunden |
+| 12:30 | MCP og en server koblet på |
+| 14:20 | Projektværksted |
 
 ---
 
-## *Vibe coding:* byg i små skridt
+## *Ali* vil have en app på en eftermiddag
 
-1. Beskriv appen som 3 user stories
-2. Byg én user story ad gangen
-3. Test i browseren
-4. Commit, hver gang noget virker
+- Flyttesyn på papir i dag
+- Fem rum, fire punkter, tre vurderinger
+- Opsummering, der kan sættes i en mail
+- Skal virke på en telefon
 
 ---
 
-## *Du skal* kunne forklare din kode
+## *Testen* skrives før appen
 
-- Koden virker, men forstår du den?
-- Bed agenten om at forklare koden
-- Skriv test, før du stoler på den
-- Til eksamen spørges der ind
+1. Skriv forventet resultat for test 1-4
+2. Byg med en prompt, og ret én ting ad gangen
+3. Byt app med et andet par
+4. Den, der har bygget, er den dårligste til at teste
+
+---
+
+## *En prototype* er ikke en løsning
+
+- Login og adgang
+- Rigtige data og GDPR
+- Drift, backup og fejlretning
+- En ejer, når konsulenten er gået
 
 ---
 
 ## *MCP* er stikkontakten mellem AI og systemer
 
-- Åben standard for værktøjer og data
-- Færdige servere: filer, databaser, GitHub
-- Egen server: få, veldefinerede værktøjer
-- Start altid med læseadgang
+| Begreb | Eksempel |
+|---|---|
+| Host | Claude Desktop, OpenCode |
+| Server | Filsystem, GitHub, database |
+| Værktøjer | `opret_issue`, `læs_fil` |
+
+Start altid med læseadgang
 
 ---
 
