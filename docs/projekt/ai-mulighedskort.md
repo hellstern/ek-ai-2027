@@ -1,8 +1,13 @@
 # AI-mulighedskort: Find dit projekt
 
-**Kursus:** Anvendelse af kunstig intelligens (Vf26)
-**Bruges:** Gang 1 (idéworkshop, ca. 45 min) og som hjemmeopgave frem til gang 2
+**Kursus:** Anvendelse af kunstig intelligens (Vf26)  
+**Bruges:** Gang 1 (idéworkshop, ca. 45 min) og som hjemmeopgave frem til gang 2  
 **Mål:** Hver studerende kommer til gang 2 med 3 kandidater til et projekt
+
+[Hent udfyldbart arbejdsark (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
+
+!!! tip "Udfyldbare PDF'er"
+    Arbejdsarket kan udfyldes direkte i Adobe Acrobat Reader, macOS Preview eller browseren. Husk at gemme filen, når du er færdig.
 
 ## Overblik over forløbet
 

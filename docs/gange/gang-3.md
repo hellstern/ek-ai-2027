@@ -1,6 +1,10 @@
 # *Gang 3:* Open source-modeller og RAG
 
-[Åbn slides](../slides/gang-3.html){ .md-button .md-button--primary }
+[Åbn slides](../slides/gang-3.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-3-arbejdsark.pdf){ .md-button }
+
+!!! tip "Udfyldbare PDF'er"
+    Arbejdsarket kan udfyldes direkte i Adobe Acrobat Reader, macOS Preview eller browseren. Husk at gemme filen, når du er færdig.
+
 
 ## *Mål* for dagen
 

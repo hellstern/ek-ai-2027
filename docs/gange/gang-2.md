@@ -1,6 +1,10 @@
 # *Gang 2:* AI og automatisering, ML og RPA
 
-[Åbn slides](../slides/gang-2.html){ .md-button .md-button--primary }
+[Åbn slides](../slides/gang-2.html){ .md-button .md-button--primary } [Hent AI-mulighedskort (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
+
+!!! tip "Udfyldbare PDF'er"
+    Arbejdsarket kan udfyldes direkte i Adobe Acrobat Reader, macOS Preview eller browseren. Husk at gemme filen, når du er færdig.
+
 
 ## *Mål* for dagen
 

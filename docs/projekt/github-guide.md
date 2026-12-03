@@ -1,7 +1,7 @@
 # GitHub-guide: Grundspor
 
-**Kursus:** Anvendelse af kunstig intelligens (Vf26)
-**Målgruppe:** Studerende uden erfaring med GitHub
+**Kursus:** Anvendelse af kunstig intelligens (Vf26)  
+**Målgruppe:** Studerende uden erfaring med GitHub  
 **Bruges:** Fra gang 2 og resten af forløbet
 
 Guiden holder sig til GitHubs webflade og GitHub Desktop. Du skal ikke bruge kommandolinjen. Branches, pull requests og Git i terminalen hører til det udvidede spor.

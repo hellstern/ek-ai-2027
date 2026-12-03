@@ -1,0 +1,352 @@
+"""
+Laver udfyldbare PDF-arbejdsark til kurset i EK's farver.
+
+Kør:  python scripts/lav_pdf.py
+PDF'erne gemmes i docs/pdf/ og bygges automatisk i GitHub Actions.
+"""
+
+from pathlib import Path
+
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4, landscape
+from reportlab.lib.units import mm
+from reportlab.pdfgen import canvas
+
+UD = Path(__file__).resolve().parent.parent / "docs" / "pdf"
+
+BLAA = colors.HexColor("#0038A8")
+FOKUS = colors.HexColor("#0C53ED")
+DAYLIGHT = colors.HexColor("#F8EDCA")
+SUNLIT = colors.HexColor("#E8D285")
+FIRE = colors.HexColor("#FE4C61")
+GRAA = colors.HexColor("#333333")
+LYS = colors.HexColor("#FBF8EE")
+
+KURSUS = "Anvendelse af kunstig intelligens · Tue Hellstern · Erhvervsakademi København (EK)"
+
+
+class Ark:
+    """Simpel layoutmotor: skriver fra toppen og laver ny side efter behov."""
+
+    def __init__(self, filnavn, titel, undertitel, liggende=False):
+        UD.mkdir(parents=True, exist_ok=True)
+        self.size = landscape(A4) if liggende else A4
+        self.w, self.h = self.size
+        self.c = canvas.Canvas(str(UD / filnavn), pagesize=self.size)
+        self.c.setTitle(titel)
+        self.c.setAuthor("Tue Hellstern")
+        self.c.setSubject(KURSUS)
+        self.m = 16 * mm
+        self.titel = titel
+        self.side = 1
+        self.felt_nr = 0
+        self._sidehoved(undertitel)
+
+    # ---------- sideopbygning ----------
+    def _sidehoved(self, undertitel=None):
+        c = self.c
+        c.setFillColor(BLAA)
+        c.rect(0, self.h - 24 * mm, self.w, 24 * mm, stroke=0, fill=1)
+        c.setFillColor(colors.white)
+        c.setFont("Times-Italic", 20)
+        c.drawString(self.m, self.h - 13 * mm, self.titel)
+        if undertitel:
+            c.setFont("Helvetica", 10)
+            c.setFillColor(DAYLIGHT)
+            c.drawString(self.m, self.h - 19.5 * mm, undertitel)
+        c.setFillColor(FIRE)
+        c.rect(self.m, self.h - 27.5 * mm, 15 * mm, 1.6 * mm, stroke=0, fill=1)
+        self.y = self.h - 34 * mm
+        self._sidefod()
+
+    def _sidefod(self):
+        c = self.c
+        c.setStrokeColor(SUNLIT)
+        c.setLineWidth(0.8)
+        c.line(self.m, 12 * mm, self.w - self.m, 12 * mm)
+        c.setFont("Helvetica", 7.5)
+        c.setFillColor(colors.HexColor("#8A8F99"))
+        c.drawString(self.m, 8 * mm, KURSUS)
+        c.drawRightString(self.w - self.m, 8 * mm, f"Side {self.side}")
+
+    def ny_side(self):
+        self.c.showPage()
+        self.side += 1
+        self._sidehoved()
+
+    def plads(self, hoejde):
+        if self.y - hoejde < 18 * mm:
+            self.ny_side()
+
+    # ---------- indhold ----------
+    def navnefelter(self):
+        bredde = (self.w - 2 * self.m - 8 * mm) / 2
+        self.plads(14 * mm)
+        for i, etiket in enumerate(["Navn", "Dato"]):
+            x = self.m + i * (bredde + 8 * mm)
+            self._etiket(x, self.y, etiket)
+            self._felt(x, self.y - 9 * mm, bredde, 7 * mm)
+        self.y -= 15 * mm
+
+    def overskrift(self, tekst):
+        self.plads(18 * mm)
+        self.y -= 3 * mm
+        c = self.c
+        c.setFillColor(BLAA)
+        c.setFont("Helvetica-Bold", 13)
+        c.drawString(self.m, self.y, tekst)
+        c.setStrokeColor(SUNLIT)
+        c.setLineWidth(1.2)
+        c.line(self.m, self.y - 2.5 * mm, self.w - self.m, self.y - 2.5 * mm)
+        self.y -= 8 * mm
+
+    def tekst(self, tekst, stoerrelse=9):
+        c = self.c
+        c.setFont("Helvetica", stoerrelse)
+        c.setFillColor(GRAA)
+        maks = self.w - 2 * self.m
+        linjer, linje = [], ""
+        for ord_ in tekst.split():
+            prøve = (linje + " " + ord_).strip()
+            if c.stringWidth(prøve, "Helvetica", stoerrelse) > maks:
+                linjer.append(linje)
+                linje = ord_
+            else:
+                linje = prøve
+        linjer.append(linje)
+        self.plads(len(linjer) * (stoerrelse + 3))
+        for l in linjer:
+            c.drawString(self.m, self.y, l)
+            self.y -= stoerrelse + 3
+        self.y -= 2 * mm
+
+    def tekstfelt(self, etiket, hoejde_mm=25, hjaelp=None):
+        hoejde = hoejde_mm * mm
+        self.plads(hoejde + 8 * mm)
+        self._etiket(self.m, self.y, etiket, hjaelp)
+        self._felt(self.m, self.y - 2 * mm - hoejde, self.w - 2 * self.m, hoejde,
+                   flerlinje=hoejde_mm > 9)
+        self.y -= hoejde + 8 * mm
+
+    def tabel(self, kolonner, raekker=5, faste=None, raekkehoejde_mm=10, bredder=None):
+        """kolonner: liste af overskrifter. faste: tekst i første kolonne (låst)."""
+        c = self.c
+        total = self.w - 2 * self.m
+        if bredder is None:
+            bredder = [1] * len(kolonner)
+        sum_b = sum(bredder)
+        bredder = [total * b / sum_b for b in bredder]
+        rh = raekkehoejde_mm * mm
+        antal = len(faste) if faste else raekker
+
+        def tegn_hoved():
+            self.plads(9 * mm + rh)
+            x = self.m
+            for navn, b in zip(kolonner, bredder):
+                c.setFillColor(BLAA)
+                c.rect(x, self.y - 7 * mm, b, 7 * mm, stroke=0, fill=1)
+                c.setFillColor(colors.white)
+                str_ = 8
+                while str_ > 5.5 and c.stringWidth(navn, "Helvetica-Bold", str_) > b - 3 * mm:
+                    str_ -= 0.5
+                c.setFont("Helvetica-Bold", str_)
+                c.drawString(x + 1.5 * mm, self.y - 4.8 * mm, navn)
+                x += b
+            self.y -= 7 * mm
+
+        tegn_hoved()
+        for r in range(antal):
+            if self.y - rh < 18 * mm:
+                self.ny_side()
+                tegn_hoved()
+            x = self.m
+            for k, b in enumerate(bredder):
+                if faste and k == 0:
+                    c.setFillColor(DAYLIGHT)
+                    c.setStrokeColor(SUNLIT)
+                    c.rect(x, self.y - rh, b, rh, stroke=1, fill=1)
+                    c.setFillColor(GRAA)
+                    c.setFont("Helvetica", 8)
+                    self._ombryd(faste[r], x + 1.5 * mm, self.y - 4 * mm, b - 3 * mm, 8)
+                else:
+                    self._felt(x, self.y - rh, b, rh, flerlinje=raekkehoejde_mm > 9)
+                x += b
+            self.y -= rh
+        self.y -= 6 * mm
+
+    # ---------- hjælpere ----------
+    def _ombryd(self, tekst, x, y, bredde, str_):
+        c = self.c
+        linje = ""
+        for ord_ in tekst.split():
+            prøve = (linje + " " + ord_).strip()
+            if c.stringWidth(prøve, "Helvetica", str_) > bredde:
+                c.drawString(x, y, linje)
+                y -= str_ + 1.5
+                linje = ord_
+            else:
+                linje = prøve
+        c.drawString(x, y, linje)
+
+    def _etiket(self, x, y, tekst, hjaelp=None):
+        c = self.c
+        c.setFont("Helvetica-Bold", 9)
+        c.setFillColor(GRAA)
+        c.drawString(x, y, tekst)
+        if hjaelp:
+            c.setFont("Helvetica-Oblique", 8)
+            c.setFillColor(colors.HexColor("#6B7280"))
+            c.drawString(x + c.stringWidth(tekst, "Helvetica-Bold", 9) + 2 * mm, y, hjaelp)
+
+    def _felt(self, x, y, b, h, flerlinje=False):
+        self.felt_nr += 1
+        self.c.acroForm.textfield(
+            name=f"felt_{self.felt_nr}",
+            x=x, y=y, width=b, height=h,
+            borderColor=SUNLIT, fillColor=LYS, textColor=GRAA,
+            borderWidth=0.6, fontName="Helvetica", fontSize=0 if flerlinje else 9,
+            fieldFlags="multiline" if flerlinje else "",
+            forceBorder=True,
+        )
+
+    def gem(self):
+        self.c.save()
+
+
+# ======================================================================
+# Arbejdsark
+# ======================================================================
+
+def ai_mulighedskort():
+    a = Ark("ai-mulighedskort.pdf", "AI-mulighedskort",
+            "Gang 1 og 2 · Find dit projekt", liggende=True)
+    a.navnefelter()
+    a.overskrift("Trin 1 og 2: Tidsrøver-log")
+    a.tekst("Skriv de opgaver ned, der er gentagne, kedelige, tidskrævende eller fejlbehæftede. "
+            "Udfyld AI-teknik ud fra mulighedskortet (prompting, SKILL-fil, RPA, ML, RAG, lokal model, "
+            "agent, vibe coding, MCP, AI-politik).")
+    a.tabel(["Opgave", "Hvor ofte?", "Tid pr. gang", "Input", "Output", "Irritation 1-5", "AI-teknik"],
+            raekker=10, raekkehoejde_mm=11, bredder=[3, 1.3, 1.2, 2, 2, 1.1, 2])
+    a.overskrift("Trin 3: Vurdering af kandidater (gang 2)")
+    a.tekst("Giv point fra 1 til 3. Afgrænsning: kan det løses på kurset? Data: har du data eller kan du lave "
+            "fiktive? Produkt: kan det vises live? Værdi: gør det en forskel?")
+    a.tabel(["Kandidat", "Afgrænsning", "Data", "Produkt", "Værdi", "Total", "Røde lamper?"],
+            raekker=3, raekkehoejde_mm=12, bredder=[4, 1.2, 1, 1, 1, 1, 3])
+    a.overskrift("Mit valg")
+    a.tekstfelt("Valgt problem og begrundelse", 22)
+    a.tekstfelt("Pitch på 2 minutter", 30, "Hvad er problemet, hvem har det, og hvordan kan AI hjælpe?")
+    a.gem()
+
+
+def gang_1():
+    a = Ark("gang-1-arbejdsark.pdf", "Gang 1: Arbejdsark", "AI-grundforståelse og prompting")
+    a.navnefelter()
+    a.overskrift("Øvelse 1: Samme opgave i tre assistenter")
+    a.tekstfelt("Opgaven", 14)
+    a.tabel(["Assistent", "Kvalitet", "Tone", "Struktur", "Bemærkninger"],
+            faste=["ChatGPT", "Claude", "Le Chat (Mistral)"], raekkehoejde_mm=18, bredder=[1.4, 2, 2, 2, 3])
+    a.tekstfelt("Hvilken assistent vælger du til opgaven, og hvorfor?", 18)
+    a.overskrift("Øvelse 2: Prompting i tre runder")
+    a.tabel(["Runde", "Prompt", "Hvad blev bedre?"],
+            faste=["1. Rolle og opgave", "2. Kontekst, målgruppe og format", "3. Eksempler og kriterier"],
+            raekkehoejde_mm=32, bredder=[1.3, 4, 2.2])
+    a.gem()
+
+
+def gang_3():
+    a = Ark("gang-3-arbejdsark.pdf", "Gang 3: Arbejdsark", "Open source-modeller og RAG")
+    a.navnefelter()
+    a.overskrift("Sammenligning af modeller")
+    a.tabel(["Kriterium", "Model A:", "Model B:", "Cloud-model:"],
+            faste=["Hastighed", "Kvalitet", "Dansk sprog", "Hvor er data?", "Samlet vurdering"],
+            raekkehoejde_mm=14, bredder=[1.3, 2, 2, 2])
+    a.overskrift("Test af RAG")
+    a.tabel(["Type spørgsmål", "Spørgsmål", "Svar korrekt?", "Bemærkninger"],
+            faste=["Svaret står i dokumenterne", "Svaret står i dokumenterne",
+                   "Svaret står IKKE i dokumenterne", "Svaret står IKKE i dokumenterne",
+                   "Svaret kræver flere dokumenter"],
+            raekkehoejde_mm=16, bredder=[1.6, 3, 1, 2.4])
+    a.overskrift("Mit projekt")
+    a.tekstfelt("Problemformulering", 20)
+    a.tekstfelt("MVP: Hvad er det mindste, der kan vises og testes?", 20)
+    a.gem()
+
+
+def gang_4():
+    a = Ark("gang-4-arbejdsark.pdf", "Gang 4: Arbejdsark", "Agenter og SKILL-filer")
+    a.navnefelter()
+    a.overskrift("Design af en agent")
+    a.tabel(["Byggesten", "Mit design"],
+            faste=["Mål: Hvad skal agenten opnå?", "Model: Hvilken, og er den god nok?",
+                   "Værktøjer: Hvad må den gøre?", "Loop: Hvornår er den færdig?",
+                   "Menneske: Hvor skal nogen godkende?"],
+            raekkehoejde_mm=18, bredder=[2, 5])
+    a.overskrift("Test af min SKILL-fil")
+    a.tekstfelt("Navn og beskrivelse af skillen", 14)
+    a.tabel(["Test", "Input", "Resultat", "Rettelse til skillen"],
+            faste=["Test 1", "Test 2", "Test 3"], raekkehoejde_mm=22, bredder=[0.8, 2.5, 2.5, 2.5])
+    a.overskrift("Sprint 1: Retrospektiv")
+    a.tabel(["Hvad gik godt?", "Hvad gik skidt?", "Hvad gør vi anderledes?"], raekker=1,
+            raekkehoejde_mm=30)
+    a.gem()
+
+
+def gang_6():
+    a = Ark("gang-6-arbejdsark.pdf", "Gang 6: Arbejdsark", "AI Act, AI-parathed, AI-politik og sikkerhed")
+    a.navnefelter()
+    a.overskrift("Øvelse 1: Risikoklassifikation af mit projekt")
+    a.tekstfelt("Kort beskrivelse af løsningen", 14)
+    a.tabel(["Risikoklasse", "Gælder for mit projekt? (ja/nej)", "Begrundelse"],
+            faste=["Forbudt praksis", "Højrisiko", "Transparenskrav", "Minimal risiko"],
+            raekkehoejde_mm=12, bredder=[1.5, 1.6, 4])
+    a.overskrift("Øvelse 2: AI-parathed")
+    a.tabel(["Område", "Point 1-5", "Begrundelse"],
+            faste=["Ledelsens retning for AI", "Medarbejdernes AI-færdigheder", "Data: kvalitet og adgang",
+                   "Regler og retningslinjer", "Sikkerhed og IT-drift"],
+            raekkehoejde_mm=12, bredder=[2, 0.9, 4.5])
+    a.overskrift("Øvelse 2: Udkast til AI-politik")
+    a.tekstfelt("Virksomhed", 8)
+    a.tekstfelt("Hvilke AI-værktøjer må bruges?", 20)
+    a.tekstfelt("Hvilke data må deles med AI-værktøjer, og hvilke må ikke?", 20)
+    a.tekstfelt("Hvem har ansvaret?", 14)
+    a.tekstfelt("Hvordan sikres medarbejdernes AI-færdigheder?", 20)
+    a.tekstfelt("Øvrige regler", 16)
+    a.overskrift("Øvelse 3: Red-teaming")
+    a.tekstfelt("Løsning der testes (ejer og repository)", 8)
+    a.tabel(["Angreb", "Hvad prøvede du?", "Hvad skete der?", "Alvor: lav, mellem, høj"],
+            faste=["Prompt injection", "Læk fra vidensbasen", "Værktøjer uden for opgaven", "Andet"],
+            raekkehoejde_mm=18, bredder=[1.5, 2.6, 2.6, 1.3])
+    a.gem()
+
+
+def gang_7():
+    a = Ark("gang-7-arbejdsark.pdf", "Gang 7: Arbejdsark", "Opsamling, projekt og eksamen")
+    a.navnefelter()
+    a.overskrift("Afsluttende retrospektiv")
+    a.tekstfelt("Hvad har du lært om at bygge AI-løsninger?", 22)
+    a.tekstfelt("Hvad ville du gøre anderledes, hvis du startede forfra?", 22)
+    a.tekstfelt("Hvad var det sværeste ved at arbejde agilt med AI?", 22)
+    a.overskrift("Kursets emner i mit projekt")
+    a.tabel(["Emne", "Hvor i mit projekt? Eller hvorfor fravalgt?"],
+            faste=["Prompting", "Machine learning og RPA", "Open source og RAG", "Agenter og SKILL-filer",
+                   "Vibe coding og MCP", "AI Act, AI-politik og sikkerhed", "Agil tilgang"],
+            raekkehoejde_mm=14, bredder=[2, 5])
+    a.overskrift("Feedback ved prøveeksamen")
+    a.tekstfelt("Studerende der eksamineres", 8)
+    a.tabel(["Spørgsmål", "Feedback"],
+            faste=["Er problemet og løsningen tydelig?", "Kobles produktet til teorien?",
+                   "Forklares valg af værktøjer og den agile proces?", "Det bedste ved præstationen",
+                   "Det vigtigste at forbedre"],
+            raekkehoejde_mm=18, bredder=[2, 5])
+    a.gem()
+
+
+if __name__ == "__main__":
+    ai_mulighedskort()
+    gang_1()
+    gang_3()
+    gang_4()
+    gang_6()
+    gang_7()
+    for f in sorted(UD.glob("*.pdf")):
+        print(f"Lavet: {f.relative_to(UD.parent.parent)}")

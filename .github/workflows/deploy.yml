@@ -34,6 +34,9 @@ jobs:
       - name: Installér MkDocs
         run: pip install -r requirements.txt
 
+      - name: Lav udfyldbare PDF-arbejdsark
+        run: python scripts/lav_pdf.py
+
       - name: Byg MkDocs-site
         run: mkdocs build --strict
 

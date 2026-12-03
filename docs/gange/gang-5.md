@@ -32,7 +32,7 @@ Byg en lille webapp eller et script i OpenCode, fx en registrering af udstyr, en
 
 | Spor | Opgave |
 |---|---|
-| **Grundspor** | OpenCode med en cloud-model. Beskriv appen i en prompt og byg den i små skridt |
+| **Grundspor** | OpenCode med en cloud-model, eller [Lovable](https://lovable.dev) i browseren uden installation. Beskriv appen i en prompt og byg den i små skridt |
 | **Udvidet spor** | Brug også en lokal model via Ollama og sammenlign. Skriv test, og bed agenten om at forklare koden |
 
 **Arbejd sådan:**

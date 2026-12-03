@@ -1,9 +1,9 @@
 site_name: Anvendelse af kunstig intelligens
 site_description: Kursusmaterialer til akademimodulet Anvendelse af kunstig intelligens (Vf26) på EK
-site_author: Tue
+site_author: Tue Hellstern
 site_url: https://hellstern.github.io/ek-ai-2027/
 
-copyright: Erhvervsakademi København (EK) · Akademiuddannelsen i informationsteknologi
+copyright: Udarbejdet af Tue Hellstern · Erhvervsakademi København (EK) · Akademiuddannelsen i informationsteknologi
 
 theme:
   name: material

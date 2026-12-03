@@ -18,6 +18,7 @@ Kursusmaterialer til akademimodulet Anvendelse af kunstig intelligens på EK. Si
 ├── slides/                    # Marp-slides (bygges til docs/slides/)
 │   ├── ek-theme.css           # Marp-tema i EK-farver
 │   └── gang-1.md ... gang-7.md
+├── scripts/lav_pdf.py         # Laver udfyldbare PDF-arbejdsark til docs/pdf/
 └── .github/workflows/deploy.yml
 ```
 
@@ -34,6 +35,7 @@ Med en gratis GitHub-konto kræver Pages et offentligt repository.
 
 ```bash
 pip install -r requirements.txt
+python scripts/lav_pdf.py
 npx @marp-team/marp-cli --input-dir slides --output docs/slides --theme-set slides/ek-theme.css --html
 mkdocs serve
 ```

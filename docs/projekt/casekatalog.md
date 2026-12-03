@@ -1,7 +1,7 @@
 # Casekatalog: Projektforslag til eksamensprojektet
 
-**Kursus:** Anvendelse af kunstig intelligens (Vf26)
-**Bruges:** Gang 1 og 2, som sikkerhedsnet for studerende, der ikke selv finder et problem
+**Kursus:** Anvendelse af kunstig intelligens (Vf26)  
+**Bruges:** Gang 1 og 2, som sikkerhedsnet for studerende, der ikke selv finder et problem  
 **Eksamensform:** A.7 Mundtlig prøve kombineret med et praktisk produkt og en disposition
 
 ## Sådan bruges kataloget
@@ -121,7 +121,7 @@ Regler for brug af en case:
 - **Problem:** En afdeling bruger regneark og mails til en proces, der kunne løses med en lille app, fx registrering af udstyr, booking af lokaler eller ferieplanlægning.
 - **Typisk bruger:** Enhver afdeling med en "regneark-proces".
 - **AI-teknik:** Vibe coding med en AI-funktion bygget ind, fx opsummering eller forslag.
-- **Grundspor:** OpenCode eller et browserbaseret vibe coding-værktøj, der bygger en simpel webapp.
+- **Grundspor:** OpenCode eller Lovable (browserbaseret), der bygger en simpel webapp.
 - **Udvidet spor:** App med database, test og en lokal model til AI-funktionen.
 - **MVP:** En fungerende app med 3 user stories implementeret og testet.
 - **Data:** Fiktive registreringer.

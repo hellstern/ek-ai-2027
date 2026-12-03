@@ -1,6 +1,10 @@
 # *Gang 7:* Opsamling, projekt og eksamen
 
-[Åbn slides](../slides/gang-7.html){ .md-button .md-button--primary }
+[Åbn slides](../slides/gang-7.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-7-arbejdsark.pdf){ .md-button }
+
+!!! tip "Udfyldbare PDF'er"
+    Arbejdsarket kan udfyldes direkte i Adobe Acrobat Reader, macOS Preview eller browseren. Husk at gemme filen, når du er færdig.
+
 
 ## *Mål* for dagen
 
