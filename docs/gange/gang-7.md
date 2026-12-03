@@ -2,7 +2,7 @@
 
 [Åbn slides](../slides/gang-7.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-7-arbejdsark.pdf){ .md-button }
 
-Den sidste gang handler om at gøre dig klar til eksamen. Du ser tilbage på forløbet, kobler dit produkt til teorien, gør din disposition færdig og prøver eksamensformatet med feedback fra underviser og medstuderende.
+Den sidste gang handler om at gøre dig klar til eksamen. Du ser tilbage på forløbet, kobler dit produkt til teorien, gør din disposition færdig og prøver eksamensformatet med feedback fra mig og dine medstuderende.
 
 ## *Mål* for dagen
 
@@ -91,7 +91,7 @@ Se guiden [Præsentationer med AI](../guider/praesentationer-med-ai.md).
 | Del | Tid | Hvem |
 |---|---|---|
 | Oplæg med demo | 7-8 min | Den studerende |
-| Eksaminationssamtale | 15 min | Underviser og medstuderende |
+| Eksaminationssamtale | 15 min | Mig og dine medstuderende |
 | Feedback | 7-8 min | Alle |
 
 **Spørgsmål, du kan forvente:**

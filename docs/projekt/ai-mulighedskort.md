@@ -92,7 +92,7 @@ Giv hver af dine 3 kandidater point fra 1 til 3 på kriterierne herunder. Vælg 
 
 ## Røde lamper
 
-Tal med underviseren, før du vælger et projekt, hvis et af disse punkter gælder:
+Tal med mig, før du vælger et projekt, hvis et af disse punkter gælder:
 
 - **Rigtige persondata:** Projektet kræver følsomme eller personhenførbare data. Brug fiktive eller anonymiserede data i stedet.
 - **Højrisikoområde:** Løsningen bruges i ansættelse, uddannelse og bedømmelse, kredit eller adgang til offentlige ydelser. Så skal AI-forordningens krav være en central del af projektet.

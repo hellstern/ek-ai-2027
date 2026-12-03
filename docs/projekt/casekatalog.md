@@ -13,7 +13,7 @@ Regler for brug af en case:
 - Du skal tilpasse casen til en konkret (gerne fiktiv) virksomhed med navn, branche og brugere.
 - Du skal bruge fiktive eller anonymiserede data. Brug aldrig rigtige persondata i projektet.
 - Flere studerende må gerne vælge samme case, men produkterne skal være forskellige.
-- Casen skal godkendes af underviseren i gang 2, ligesom egne problemer.
+- Casen skal godkendes af mig i gang 2, ligesom egne problemer.
 
 ## Oversigt
 
@@ -156,4 +156,4 @@ Regler for brug af en case:
 
 ## Vær opmærksom på højrisikoområder
 
-Nogle idéer lyder oplagte, men falder ind under AI-forordningens højrisikoområder, fx brug af AI i ansættelse og rekruttering, i uddannelse og bedømmelse af elever og studerende eller i adgang til væsentlige ydelser. Sådanne projekter kan godt bruges, men projektet skal så behandle kravene i forordningen som en central del af løsningen. Tal med underviseren, før du vælger et projekt på disse områder.
+Nogle idéer lyder oplagte, men falder ind under AI-forordningens højrisikoområder, fx brug af AI i ansættelse og rekruttering, i uddannelse og bedømmelse af elever og studerende eller i adgang til væsentlige ydelser. Sådanne projekter kan godt bruges, men projektet skal så behandle kravene i forordningen som en central del af løsningen. Tal med mig, før du vælger et projekt på disse områder.

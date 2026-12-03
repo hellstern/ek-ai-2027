@@ -17,7 +17,7 @@ I dag lærer du, hvad AI og store sprogmodeller er, og hvordan du får dem til a
 
 | Tid | Aktivitet | Form |
 |---|---|---|
-| 09:00 | **Velkomst.** Præsentation af underviser og hold, kurset, eksamensform A.7 og det praktiske | Plenum |
+| 09:00 | **Velkomst.** Præsentation af mig og holdet, kurset, eksamensform A.7 og det praktiske | Plenum |
 | 09:30 | **Hvad er AI?** AI, ML, deep learning og generativ AI. Sådan virker en sprogmodel | Oplæg |
 | 09:55 | **Øvelse 1: Hvad kan den, og hvad kan den ikke?** Fem små test af en sprogmodel | Par |
 | 10:15 | Pause | |
@@ -128,7 +128,7 @@ Prompten er enkel med vilje. I øvelse 4 laver du en bedre.
 
 ### *Øvelse 3:* Tæl fejlene (20 min)
 
-Underviseren deler facit. Giv for hver melding ét point for rigtig **kategori**, ét for rigtig **hast** og ét for rigtig **adresse**. Højst 36 point pr. værktøj.
+Jeg deler facit. Giv for hver melding ét point for rigtig **kategori**, ét for rigtig **hast** og ét for rigtig **adresse**. Højst 36 point pr. værktøj.
 
 Tæl **farlige fejl** for sig:
 
@@ -153,7 +153,7 @@ Nu skriver du driftens regler ind i prompten, så værktøjet ikke skal gætte.
 2. Udfyld skabelonen herunder.
 3. Vælg det værktøj, der klarede sig bedst i øvelse 3. Start en **ny samtale**.
 4. Indsæt instruksen, og upload [ravnsoe-fejlmeldinger-b.txt](../materialer/ravnsoe-fejlmeldinger-b.txt) med 6 nye meldinger.
-5. Tæl point (højst 18) og farlige fejl, når underviseren deler facit B.
+5. Tæl point (højst 18) og farlige fejl, når jeg deler facit B.
 6. Gem instruksen. Du skal bruge den igen i gang 4, hvor den bliver til en skill.
 
 ```text

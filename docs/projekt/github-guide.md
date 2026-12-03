@@ -35,7 +35,7 @@ Guiden holder sig til GitHubs webflade og GitHub Desktop. Du skal ikke bruge kom
 
 1. Gå til github.com og opret en gratis konto. Brug gerne din private mail, så kontoen kan bruges efter kurset.
 2. Slå to-faktor-godkendelse til under **Settings > Password and authentication**.
-3. Upload eventuelt et profilbillede og skriv dit navn, så underviseren kan genkende dig.
+3. Upload eventuelt et profilbillede og skriv dit navn, så jeg kan genkende dig.
 
 ## Trin 2: Opret et repository til dit projekt (gang 2)
 
@@ -44,7 +44,7 @@ Guiden holder sig til GitHubs webflade og GitHub Desktop. Du skal ikke bruge kom
 3. Vælg **Private**.
 4. Sæt hak i **Add a README file**.
 5. Klik **Create repository**.
-6. Giv underviseren adgang under **Settings > Collaborators**.
+6. Giv mig adgang under **Settings > Collaborators**.
 
 ### Forslag til mappestruktur
 
@@ -162,7 +162,7 @@ Med MCP-serveren kan en assistent ikke kun læse, men også oprette og ændre is
    - Giv kun adgang til dit projekt-repository.
    - Giv kun de rettigheder, øvelsen kræver, og start med læseadgang.
    - Sæt en udløbsdato, fx 30 dage.
-2. Tilføj GitHub MCP-serveren i Claude Desktop eller OpenCode efter underviserens vejledning.
+2. Tilføj GitHub MCP-serveren i Claude Desktop eller OpenCode efter min vejledning.
 3. Øvelse: Bed assistenten om at oprette tre issues ud fra en mødetekst og lægge dem i Backlog.
 
 ## Sikkerhed (gang 6)

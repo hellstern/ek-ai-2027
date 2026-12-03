@@ -78,7 +78,7 @@ Vælg en tidsrøver fra din log. Brug 400 kr. i timen, hvis du ikke kender timep
 
 ### *Demo:* Se en maskine lære (25 min)
 
-Byens Cykler ApS (fiktiv) vil forudsige, hvor mange cykler de udlejer i morgen. Underviseren lader Claude skrive programmet og kører det i JupyterLab. Du skal ikke kunne programmere. Pointen er, at du kan stille de rigtige spørgsmål til det, AI har bygget.
+Byens Cykler ApS (fiktiv) vil forudsige, hvor mange cykler de udlejer i morgen. Jeg lader Claude skrive programmet og kører det i JupyterLab. Du skal ikke kunne programmere. Pointen er, at du kan stille de rigtige spørgsmål til det, AI har bygget.
 
 - Data: [byens-cykler-udlejning.csv](../materialer/byens-cykler-udlejning.csv), to års udlejning med ugedag, temperatur, regn og helligdag
 - Programmet: [forudsig-cykler.py](../materialer/forudsig-cykler.py), fem trin med danske kommentarer
@@ -134,7 +134,7 @@ Ravnsø har 20 nye fejlmeldinger, som skal have én af ti kategorier. Tre løsni
 | **Trænet model** (scikit-learn) | Hundredvis af meldinger, som et menneske har sat kategori på |
 | **Sprogmodel** | En god prompt og en liste over kategorier |
 
-**Demo (15 min):** Underviseren kører den trænede model med 20, 60 og 240 eksempler. Gæt rækkefølgen, før tallene vises.
+**Demo (15 min):** Jeg kører den trænede model med 20, 60 og 240 eksempler. Gæt rækkefølgen, før tallene vises.
 
 ### *Øvelse 4:* Nu er det sprogmodellens tur (30 min)
 
@@ -143,7 +143,7 @@ Arbejd i par. Den ene bruger Claude, ChatGPT eller Le Chat. Den anden bruger sam
 1. Åbn [ravnsoe-meldinger-nye.txt](../materialer/ravnsoe-meldinger-nye.txt) med meldingerne C1 til C20.
 2. Start en ny samtale. Kopiér prompten ind, og indsæt alle 20 meldinger under den.
 3. Gem svaret. I må ikke rette i det.
-4. Underviseren deler facit. Tæl, hvor mange af de 20 værktøjet ramte.
+4. Jeg deler facit. Tæl, hvor mange af de 20 værktøjet ramte.
 
 ```text
 Du skal sortere fejlmeldinger for Ravnsø Boligservice. Giv hver
@@ -197,7 +197,7 @@ Her er meldingerne:
 
 1. **Vurdér dine 3 kandidater (10 min)** med pointmodellen i [AI-mulighedskortet](../projekt/ai-mulighedskort.md), trin 3.
 2. **Pitch (2 min pr. person)** dit valg for din gruppe. Gruppen giver én styrke og én bekymring.
-3. **Godkendelse:** Underviseren godkender valget eller beder om en justering.
+3. **Godkendelse:** Jeg godkender valget eller beder om en justering.
 4. **Repository:** Opret dit repository og de første 5 user stories som issues ([GitHub-guide, trin 2-4](../projekt/github-guide.md)).
 
 !!! tip "Ingen idé?"

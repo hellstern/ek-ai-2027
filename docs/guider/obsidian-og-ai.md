@@ -51,7 +51,7 @@ Du skal bruge:
 - Python 3.12, 64-bit.
 - Ollama.
 - Claude Desktop og en konto, du kan bruge.
-- Projektet `obsidian-local-rag` som ZIP-fil. Den udleveres af underviseren.
+- Projektet `obsidian-local-rag` som ZIP-fil. Den udleverer jeg.
 - Internet under installationen og ved brug af Claude.
 
 Download programmerne fra deres officielle hjemmesider:
@@ -107,7 +107,7 @@ En vault er selve mappen med dine noter — ikke en enkelt note og ikke undermap
 
 Find notesamlingens mappe i Stifinder. Klik i adresselinjen øverst, og kopier hele stien.
 
-Hvis du er i tvivl, så få underviseren til at hjælpe med netop dette trin.
+Hvis du er i tvivl, så få mig til at hjælpe med netop dette trin.
 
 ---
 
@@ -186,7 +186,7 @@ Kør derefter:
 .\scripts\Install.ps1
 ```
 
-På en arbejds- eller skolecomputer skal du følge organisationens regler. Bed underviseren eller IT om hjælp, hvis indstillingerne er administreret.
+På en arbejds- eller skolecomputer skal du følge organisationens regler. Bed mig eller IT om hjælp, hvis indstillingerne er administreret.
 
 ### Hvis `python` ikke findes
 
@@ -376,7 +376,7 @@ Du kan åbne den med:
 notepad claude_desktop_config.generated.json
 ```
 
-Kontrollér, at stierne peger på din projektmappe. Bed underviseren om hjælp, hvis indholdet er svært at vurdere.
+Kontrollér, at stierne peger på din projektmappe. Bed mig om hjælp, hvis indholdet er svært at vurdere.
 
 Tilføj derefter forbindelsen:
 
@@ -692,7 +692,7 @@ Hvis kontrollen lykkes, kør:
 .\scripts\Configure-Claude.ps1 -Apply
 ```
 
-Luk Claude Desktop helt, og åbn det igen. Hvis det stadig ikke virker, så få underviseren til at hjælpe med Claude-konfigurationen.
+Luk Claude Desktop helt, og åbn det igen. Hvis det stadig ikke virker, så få mig til at hjælpe med Claude-konfigurationen.
 
 ### Skriveværktøjet mangler
 
@@ -712,7 +712,7 @@ Bed Claude læse den igen og vise den foreslåede ændring på ny. Undlad at bed
 
 ### Sådan beder du om hjælp
 
-Send underviseren:
+Send mig:
 
 1. Den kommando, du kørte.
 2. Hele fejlbeskeden.

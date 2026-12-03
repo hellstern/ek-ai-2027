@@ -245,6 +245,6 @@ Vibe Coding er stærkt til prototyper og små interne værktøjer. Systemer med 
 
 ## Hjælp
 
-### Ræk hånden op, eller spørg underviseren
+### Ræk hånden op, eller spørg mig
 
 Løber du tør for credits i Lovable, så fortsæt med samme prompt i Claude eller Bolt.new, eller prøv igen i morgen, når dine credits er nulstillet.

@@ -26,4 +26,4 @@ Datasæt, skabeloner og kundemateriale til øvelserne. Alle virksomheder, person
 Højreklik og vælg **Gem link som**, hvis en fil åbner i browseren i stedet for at blive hentet.
 
 !!! note "Facit"
-    Facit til fejlmeldingerne udleveres af underviseren i timen, så øvelserne kan laves uden at kende svaret på forhånd.
+    Facit til fejlmeldingerne udleverer jeg i timen, så øvelserne kan laves uden at kende svaret på forhånd.

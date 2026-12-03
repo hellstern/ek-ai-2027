@@ -150,6 +150,6 @@ Forslag til brief: "Målgruppe: eksaminator og censor. Formål: at vise, at jeg 
 
 ## Hjælp
 
-### Ræk hånden op, eller spørg underviseren
+### Ræk hånden op, eller spørg mig
 
 Kan du ikke installere VS Code på din computer, så arbejd sammen med sidemanden, og prøv igen derhjemme med denne guide.

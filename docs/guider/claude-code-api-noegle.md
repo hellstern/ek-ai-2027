@@ -25,7 +25,7 @@ Startkreditten bliver lagt ind automatisk. Der er ingen kode, du skal indtaste.
 2. Se at der står en saldo større end 0.
 3. Tilføj **ikke** et betalingskort, medmindre du bevidst vil betale for mere forbrug.
 
-Står saldoen på 0, vil resten af vejledningen ikke virke. Kontakt underviseren.
+Står saldoen på 0, vil resten af vejledningen ikke virke. Kontakt mig på tuhe@ek.dk.
 
 ## Trin 3: Opret din API-nøgle (pas på her)
 
