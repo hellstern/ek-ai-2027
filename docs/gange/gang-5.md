@@ -24,13 +24,13 @@ I dag bygger du et lille værktøj ved at beskrive det. Du skriver testene, før
 | 10:20 | **Øvelse 2: Byg flyttesynet** | Par |
 | 11:00 | Pause | |
 | 11:10 | **Øvelse 3: Byt app, og test den** | To par sammen |
-| 11:30 | **Øvelse 4: Svaret til kunden.** Fra prototype til drift | Par |
-| 11:50 | Fælles: hvad fandt I? | Plenum |
-| 12:00 | Frokost | |
-| 12:30 | **MCP.** Stikkontakten mellem AI og systemer | Oplæg og demo |
-| 12:55 | **Øvelse 5: Kobl en MCP-server på** | Individuelt |
-| 13:35 | Pause | |
-| 13:45 | **Øvelse 6: Byg videre.** Udvidet spor: egen MCP-server. Grundspor: Claude Code eller Obsidian med RAG og MCP | Individuelt |
+| 11:30 | Frokost | |
+| 12:15 | **Øvelse 4: Svaret til kunden.** Fra prototype til drift | Par |
+| 12:35 | Fælles: hvad fandt I? | Plenum |
+| 12:45 | **MCP.** Stikkontakten mellem AI og systemer | Oplæg og demo |
+| 13:05 | **Øvelse 5: Kobl en MCP-server på** | Individuelt |
+| 13:40 | Pause | |
+| 13:50 | **Øvelse 6: Byg videre.** Udvidet spor: egen MCP-server. Grundspor: Claude Code eller Obsidian med RAG og MCP | Individuelt |
 | 14:20 | **Projektværksted:** Kan dit projekt bruge en app eller MCP? | Individuelt |
 | 14:45 | Opsamling og hjemmeopgave | Plenum |
 
@@ -143,7 +143,7 @@ Brug de seks spørgsmål: **data, sikkerhed, ansvar, sammenhæng med andre syste
 
 **Sikkerhed:** Hver MCP-server er en ny dør ind i dine systemer. Giv kun de rettigheder, opgaven kræver, start med læseadgang, og husk, at tekst, som serveren henter, kan indeholde skjulte instrukser.
 
-### *Øvelse 5:* Kobl en MCP-server på (40 min)
+### *Øvelse 5:* Kobl en MCP-server på (35 min)
 
 Vælg én:
 
@@ -163,7 +163,7 @@ Vi skal finde ud af, hvem der ejer appen, når den er i drift.
 
 Bed derefter assistenten om at opsummere status i dit repository ud fra dine issues.
 
-### *Øvelse 6:* Byg videre (35 min)
+### *Øvelse 6:* Byg videre (30 min)
 
 | Spor | Opgave |
 |---|---|

@@ -22,18 +22,17 @@ I dag ser du, hvordan en maskine lærer af data, og du sætter to slags AI op mo
 | 09:30 | **Øvelse 1: Regn på din tidsrøver.** Brutto, realistisk og én værdi, der ikke er tid | Par |
 | 09:50 | **Sådan lærer en maskine.** Data, træning, test, overfitting og de fire typer opgaver | Oplæg |
 | 10:15 | Pause | |
-| 10:30 | **Demo: Se en maskine lære.** Byens Cykler forudsiger udlejning i Python | Demo |
-| 10:55 | **Øvelse 2: Hvilken slags løsning?** Otte opgaver placeres | Grupper |
-| 11:15 | **Øvelse 3: Træn din egen model** i Teachable Machine | Par |
-| 11:50 | Opsamling på formiddagen | Plenum |
-| 12:00 | Frokost | |
-| 12:30 | **Demo og øvelse 4: Samme opgave, to slags AI.** Fast regel, trænet model og sprogmodel på 20 meldinger | Demo og par |
-| 13:15 | **RPA og intelligent automation.** Hvad RPA kan, grænserne, og hvor AI kommer ind | Oplæg og demo |
-| 13:35 | **Øvelse 5: Automatisér en kontoropgave** | Par |
-| 14:05 | Pause | |
-| 14:15 | **Problemklinik og pitch.** Vurdér dine kandidater, pitch dit valg og få det godkendt | Grupper |
-| 14:40 | **Repository og user stories** på GitHub | Individuelt |
-| 14:55 | Opsamling og hjemmeopgave | Plenum |
+| 10:25 | **Demo: Se en maskine lære.** Byens Cykler forudsiger udlejning i Python | Demo |
+| 10:50 | **Øvelse 2: Hvilken slags løsning?** Otte opgaver placeres | Grupper |
+| 11:10 | **Øvelse 3: Træn din egen model** i Teachable Machine | Par |
+| 11:30 | Frokost | |
+| 12:15 | **Demo og øvelse 4: Samme opgave, to slags AI.** Fast regel, trænet model og sprogmodel på 20 meldinger | Demo og par |
+| 13:00 | **RPA og intelligent automation.** Hvad RPA kan, grænserne, og hvor AI kommer ind | Oplæg og demo |
+| 13:20 | **Øvelse 5: Automatisér en kontoropgave** | Par |
+| 13:50 | Pause | |
+| 14:00 | **Problemklinik og pitch.** Vurdér dine kandidater, pitch dit valg og få det godkendt | Grupper |
+| 14:35 | **Repository og user stories** på GitHub | Individuelt |
+| 14:50 | Opsamling og hjemmeopgave | Plenum |
 
 ## *Del 1:* Hvor ligger værdien?
 
@@ -112,7 +111,7 @@ Placér de otte opgaver i grupper af 3-4. Vælg mellem regression, klassifikatio
 | G | Flyt ordrer fra webshoppen til økonomisystemet hver nat | |
 | H | Hold en svær personalesamtale | |
 
-### *Øvelse 3:* Træn din egen model (35 min)
+### *Øvelse 3:* Træn din egen model (20 min)
 
 Åbn [Teachable Machine](https://teachablemachine.withgoogle.com), og vælg **Image Project**.
 
@@ -137,7 +136,7 @@ Ravnsø har 20 nye fejlmeldinger, som skal have én af ti kategorier. Tre løsni
 
 **Demo (15 min):** Underviseren kører den trænede model med 20, 60 og 240 eksempler. Gæt rækkefølgen, før tallene vises.
 
-### *Øvelse 4:* Nu er det sprogmodellens tur (25 min)
+### *Øvelse 4:* Nu er det sprogmodellens tur (30 min)
 
 Arbejd i par. Den ene bruger Claude, ChatGPT eller Le Chat. Den anden bruger samme prompt i et andet værktøj.
 

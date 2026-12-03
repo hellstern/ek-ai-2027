@@ -50,7 +50,7 @@ Du kan skifte spor fra øvelse til øvelse.
 |---|---|
 | 09:00 | Check-in, fra gang 4 sprintreview og retrospektiv |
 | Formiddag | Oplæg, demo og hands-on |
-| 12:00-12:30 | Frokost |
+| 11:30-12:15 | Frokost |
 | Eftermiddag | Hands-on og projektværksted med vejledning |
 | 14:40 | Opsamling, læsning og "prøv selv" til næste gang |
 | 15:00 | Slut |

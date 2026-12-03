@@ -22,15 +22,9 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 7
 | 09:00 | Afsluttende retrospektiv |
 | 09:30 | Kursets emner gennem jeres produkter |
 | 10:00 | Dispositionen og workshop |
-| 11:10 | Det gode oplæg og forberedelse |
-| 12:30 | Prøveeksamen, runde 1 og 2 |
-
----|---|
-| 09:00 | Afsluttende retrospektiv |
-| 09:30 | Kursets emner gennem jeres produkter |
-| 10:45 | Workshop: dispositionen |
-| 12:30 | Prøveeksamen, runde 1 |
-| 14:00 | Prøveeksamen, runde 2 |
+| 11:10 | Det gode oplæg |
+| 11:30 | Frokost |
+| 12:15 | Forberedelse og prøveeksamen, runde 1 og 2 |
 
 ---
 

@@ -21,7 +21,8 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 |---|---|
 | 09:00 | Sprintreview og retrospektiv |
 | 09:45 | SKILL-filer: arbejdsinstruks til skill |
-| 11:20 | Fra chat til agent |
+| 11:15 | Fra chat til agent |
+| 11:30 | Frokost |
 | 12:30 | OpenCode og et agentteam |
 | 13:50 | Rettigheder, faktatjekker og fire ønsker |
 

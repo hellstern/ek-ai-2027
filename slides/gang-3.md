@@ -21,9 +21,10 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 3
 |---|---|
 | 09:15 | Open source-modeller og datasuverænitet |
 | 09:45 | Installér en model i makkerpar, og prøv den |
-| 11:15 | En gratis model er ikke en gratis løsning |
-| 11:35 | RAG, og byg en lokal RAG på Ravnsøs håndbog |
-| 13:10 | Test, hvor RAG fejler |
+| 11:05 | En gratis model er ikke en gratis løsning |
+| 11:30 | Frokost |
+| 12:15 | RAG, og byg en lokal RAG på Ravnsøs håndbog |
+| 13:20 | Test, hvor RAG fejler |
 | 13:55 | MVP og planlægning af sprint 1 |
 
 ---

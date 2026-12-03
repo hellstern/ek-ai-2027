@@ -21,10 +21,11 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 6
 |---|---|
 | 09:00 | Sprintreview, produktet fryses |
 | 09:45 | AI-forordningen og klassifikation |
-| 10:55 | AI-parathed og AI-politik |
-| 12:50 | Stresstest af politikken |
-| 13:20 | AI-sikkerhed, agentkort og stresstest |
-| 14:25 | Risikoafsnit og disposition |
+| 10:55 | AI-parathed |
+| 11:30 | Frokost |
+| 12:15 | AI-politik og stresstest |
+| 13:25 | AI-sikkerhed, agentkort og stresstest |
+| 14:30 | Risikoafsnit og disposition |
 
 ---
 

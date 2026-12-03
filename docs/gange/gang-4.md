@@ -23,14 +23,15 @@ I dag går du fra prompt til skill og fra chat til agent. Du laver din arbejdsin
 | 10:05 | **Øvelse 1: Fra arbejdsinstruks til skill.** Ravnsøs sortering som skill | Individuelt |
 | 10:40 | Pause | |
 | 10:50 | **Øvelse 2: Test og forbedr skillen.** Tre input, en regel ad gangen | Par |
-| 11:20 | **Fra chat til agent.** LLM-kald, workflow og agent. Værktøjer, loop og autonomitrappen | Oplæg |
-| 12:00 | Frokost | |
+| 11:15 | **Fra chat til agent, del 1.** LLM-kald, workflow og agent | Oplæg |
+| 11:30 | Frokost | |
+| 12:15 | **Fra chat til agent, del 2.** Værktøjer, loop og autonomitrappen | Oplæg |
 | 12:30 | **Øvelse 3: Installér OpenCode** og løs din første opgave | Individuelt |
 | 13:00 | **Øvelse 4: Se et agentteam arbejde.** Projektleder, researcher og redaktør | Par |
 | 13:40 | Pause | |
 | 13:50 | **Øvelse 5: Skru på rettighederne** og byg en faktatjekker | Par |
-| 14:25 | **Øvelse 6: Fire ønsker fra fire brancher.** Workflow eller agent? | Grupper |
-| 14:45 | Opsamling: hvor kan en skill eller en agent indgå i dit projekt? | Plenum |
+| 14:20 | **Øvelse 6: Fire ønsker fra fire brancher.** Workflow eller agent? | Grupper |
+| 14:40 | Opsamling: hvor kan en skill eller en agent indgå i dit projekt? | Plenum |
 
 ## *Del 1:* Sprintreview og retrospektiv
 
@@ -72,7 +73,7 @@ description: Brug når fejlmeldinger fra beboere hos Ravnsø Boligservice skal s
 5. **OpenCode:** Læg mappen i `.opencode/skills/` i dit projekt.
 6. Læg skillen i `skills/` i dit GitHub-repository, og commit.
 
-### *Øvelse 2:* Test og forbedr skillen (30 min)
+### *Øvelse 2:* Test og forbedr skillen (25 min)
 
 Test skillen med tre forskellige input, og notér i arbejdsarket.
 
@@ -142,7 +143,7 @@ ikke kunne finde. Brug researcher til fakta og redaktoer til feedback.
 
 Udfyld observationsarket i arbejdsarket: Hvilke agenter blev startet? Hvad bad projektlederen researcher om? Hvad sagde redaktøren? **Tjek to af kilderne selv.** Holder de?
 
-### *Øvelse 5:* Skru på rettighederne og byg en faktatjekker (35 min)
+### *Øvelse 5:* Skru på rettighederne og byg en faktatjekker (30 min)
 
 1. Følg [Skru på rettighederne](https://hellstern.github.io/laer-opencode/arbejdsgange/agentteam/#skru-pa-rettighederne). Skriv dit gæt, før du tester: Hvad sker der, hvis redaktøren får lov til at hente websider? Hvad sker der, hvis projektlederen mister retten til at redigere?
 2. Følg [Byg din egen hjælper: en faktatjekker](https://hellstern.github.io/laer-opencode/arbejdsgange/agentteam/#byg-din-egen-hjlper-en-faktatjekker). Kør opgaven fra øvelse 4 igen.

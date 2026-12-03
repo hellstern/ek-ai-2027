@@ -20,17 +20,16 @@ I dag får du en AI-model til at køre på din egen computer. Du sammenligner de
 | 09:00 | **Check-in.** Status på projektvalg og spørgsmål fra læsningen | Plenum |
 | 09:15 | **Open source-modeller.** Åbne og lukkede modeller, licenser, sikkerhed, og hvad din computer kan | Oplæg |
 | 09:45 | **Øvelse 1: Installér en model** i makkerpar. Ollama eller LM Studio | Par |
-| 10:30 | Pause | |
-| 10:45 | **Øvelse 2: Prøv den.** Tre opgaver i den lokale model og i Claude. Test også uden internet | Par |
-| 11:15 | **En gratis model er ikke en gratis løsning.** Hvornår lokalt, og hvordan du finder den rigtige model | Oplæg |
-| 11:35 | **RAG.** Sådan får en model adgang til dine dokumenter | Oplæg |
-| 12:00 | Frokost | |
-| 12:30 | **Øvelse 3: Byg en lokal RAG** på Ravnsøs beboerhåndbog | Individuelt |
-| 13:10 | **Øvelse 4: Test, hvor RAG fejler** | Par |
-| 13:35 | Fælles: hvad fandt I? RAG eller lang kontekst? | Plenum |
+| 10:25 | Pause | |
+| 10:35 | **Øvelse 2: Prøv den.** Tre opgaver i den lokale model og i Claude. Test også uden internet | Par |
+| 11:05 | **En gratis model er ikke en gratis løsning.** Hvornår lokalt, og hvordan du finder den rigtige model | Oplæg |
+| 11:30 | Frokost | |
+| 12:15 | **RAG.** Sådan får en model adgang til dine dokumenter | Oplæg |
+| 12:40 | **Øvelse 3: Byg en lokal RAG** på Ravnsøs beboerhåndbog | Individuelt |
+| 13:20 | **Øvelse 4: Test, hvor RAG fejler** | Par |
 | 13:45 | Pause | |
-| 13:55 | **Problemformulering, MVP og sprintplanlægning** | Oplæg |
-| 14:10 | **Projektværksted:** Problemformulering i README, Kanban-board og plan for sprint 1 | Individuelt |
+| 13:55 | **Fælles:** RAG eller lang kontekst? Derefter problemformulering, MVP og sprintplanlægning | Plenum og oplæg |
+| 14:15 | **Projektværksted:** Problemformulering i README, Kanban-board og plan for sprint 1 | Individuelt |
 | 14:45 | Opsamling og hjemmeopgave | Plenum |
 
 ## *Del 1:* Open source-modeller
@@ -55,7 +54,7 @@ En sprogmodel består af et program og en stor fil med tal, de såkaldte **vægt
 
 Kilde: guiden [Open source-modeller og Ollama](../guider/open-source-modeller.md), afsnit 16. Udvalget ændrer sig hver måned.
 
-### *Øvelse 1:* Installér en model (45 min, makkerpar)
+### *Øvelse 1:* Installér en model (40 min, makkerpar)
 
 Arbejd i par, hvor mindst én har 16 GB RAM eller en Mac med Apple-chip.
 

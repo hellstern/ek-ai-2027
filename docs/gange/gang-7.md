@@ -21,11 +21,11 @@ Den sidste gang handler om at gøre dig klar til eksamen. Du ser tilbage på for
 | 10:15 | **Workshop: disposition og litteraturliste**, med feedback fra en medstuderende | Par |
 | 11:00 | Pause | |
 | 11:10 | **Det gode oplæg.** Struktur på 7-8 minutter, live demo og backup | Oplæg |
-| 11:25 | **Forberedelse** af oplæg og demo | Individuelt |
-| 12:00 | Frokost | |
-| 12:30 | **Prøveeksamen, runde 1** | Grupper |
+| 11:30 | Frokost | |
+| 12:15 | **Forberedelse** af oplæg og demo | Individuelt |
+| 12:40 | **Prøveeksamen, runde 1** | Grupper |
 | 13:45 | Pause | |
-| 14:00 | **Prøveeksamen, runde 2** | Grupper |
+| 13:55 | **Prøveeksamen, runde 2** | Grupper |
 | 14:40 | **Praktisk om eksamen** og evaluering af kurset | Plenum |
 
 ## *Del 1:* Afsluttende retrospektiv

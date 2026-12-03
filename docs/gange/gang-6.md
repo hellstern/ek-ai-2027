@@ -24,22 +24,15 @@ I dag hjælper du Ravnsøs direktør, der vil have styr på AI uden at forbyde d
 | 10:45 | Pause | |
 | 10:55 | **AI-parathed.** Holmströms framework og dets begrænsninger | Oplæg |
 | 11:10 | **Øvelse 2: Hvor klar er Ravnsø?** | Grupper |
-| 11:35 | **AI-politik.** Tre regler og trafiklyset for data | Oplæg |
-| 11:45 | **Øvelse 3: AI-politik på én side**, del 1 | Grupper |
-| 12:00 | Frokost | |
-| 12:30 | **Øvelse 3: AI-politik på én side**, del 2 | Grupper |
-| 12:50 | **Øvelse 4: Stresstest politikken** med scenariekort | Grupper |
-| 13:20 | **AI-sikkerhed.** Prompt injection, datalæk og agenter med for mange rettigheder | Oplæg |
-| 13:40 | Pause | |
-| 13:50 | **Øvelse 5: Agentkort og stresstest** af en agent for Ravnsøs drift | Grupper |
-| 14:25 | **Projektværksted:** risikoafsnit og første udkast til disposition | Individuelt |
+| 11:30 | Frokost | |
+| 12:15 | **AI-politik.** Tre regler og trafiklyset for data | Oplæg |
+| 12:25 | **Øvelse 3: AI-politik på én side** | Grupper |
+| 13:00 | **Øvelse 4: Stresstest politikken** med scenariekort | Grupper |
+| 13:25 | **AI-sikkerhed.** Prompt injection, datalæk og agenter med for mange rettigheder | Oplæg |
+| 13:45 | Pause | |
+| 13:55 | **Øvelse 5: Agentkort og stresstest** af en agent for Ravnsøs drift | Grupper |
+| 14:30 | **Projektværksted:** risikoafsnit og første udkast til disposition | Individuelt |
 | 14:50 | Opsamling | Plenum |
-
-!!! note "Kundens ønske"
-    "Jeg vil ikke forbyde AI. Folk bruger det jo allerede, og noget af det er godt. Men bestyrelsen spørger mig, hvad der sker med beboernes data, og jeg kan ikke svare. Jeg vil have regler, folk kan huske, og jeg vil vide, hvor klar vi egentlig er."
-    **Hanne Ravn, direktør, Ravnsø Boligservice (fiktiv)**
-
-Læs [Sådan bruger Ravnsø AI i dag](../materialer/ravnsoe-ai-status.md), før du går i gang.
 
 ## *Del 1:* AI-forordningen (AI Act)
 
@@ -88,7 +81,7 @@ Holmströms framework måler AI-parathed på fire dimensioner. Hver dimension sc
 
 Kilde: Holmström, J. (2022). From AI to digital transformation: The AI readiness framework. *Business Horizons*, 65(3), 329-339.
 
-### *Øvelse 2:* Hvor klar er Ravnsø? (25 min)
+### *Øvelse 2:* Hvor klar er Ravnsø? (20 min)
 
 Udfyld parathedsskemaet i arbejdsarket. Bliv enige om en score for hvert af de otte udsagn, og skriv den oplysning, scoren bygger på. Et tal uden begrundelse tæller ikke. Skriv til sidst det spørgsmål, I mangler svar på.
 
@@ -123,7 +116,7 @@ Skriv Ravnsøs AI-politik i skabelonen i arbejdsarket. Felterne er:
 7. Hvis noget går galt
 8. Træning og spørgsmål
 
-### *Øvelse 4:* Stresstest politikken (30 min)
+### *Øvelse 4:* Stresstest politikken (25 min)
 
 Byt politik med en anden gruppe. Læs kortene højt ét ad gangen, og slå op i politikken. Giv karakteren **svar**, **halvt svar** eller **intet svar**, og skriv én linje om, hvad der mangler.
 

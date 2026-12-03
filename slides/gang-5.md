@@ -22,8 +22,9 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 5
 | 09:00 | Sprintreview og retrospektiv |
 | 09:45 | Vibe coding, og skriv testene først |
 | 10:20 | Byg flyttesynet, byt, og test |
-| 11:30 | Svaret til kunden |
-| 12:30 | MCP og en server koblet på |
+| 11:30 | Frokost |
+| 12:15 | Svaret til kunden |
+| 12:45 | MCP og en server koblet på |
 | 14:20 | Projektværksted |
 
 ---

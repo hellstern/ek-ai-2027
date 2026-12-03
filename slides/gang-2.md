@@ -21,10 +21,11 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 2
 |---|---|
 | 09:15 | Hvor ligger værdien? Regn på din tidsrøver |
 | 09:50 | Sådan lærer en maskine, og demo med Byens Cykler |
-| 10:55 | Hvilken slags løsning? Teachable Machine |
-| 12:30 | Samme opgave, to slags AI |
-| 13:15 | RPA og intelligent automation |
-| 14:15 | Problemklinik, pitch og GitHub |
+| 10:50 | Hvilken slags løsning? Teachable Machine |
+| 11:30 | Frokost |
+| 12:15 | Samme opgave, to slags AI |
+| 13:00 | RPA og intelligent automation |
+| 14:00 | Problemklinik, pitch og GitHub |
 
 ---
 
