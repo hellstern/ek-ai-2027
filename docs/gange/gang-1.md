@@ -23,7 +23,7 @@
 | 10:30 | Hands-on: Samme opgave i tre assistenter |
 | 11:15 | Hands-on: Best practice for prompting i tre runder |
 | 12:00 | Frokost |
-| 12:30 | Kort oplæg: Hvorfor AI-projekter skal køres agilt |
+| 12:30 | Kort oplæg: Agil tilgang og GitHub. Hvorfor og hvordan |
 | 13:00 | Idéworkshop: AI-mulighedskortet, trin 1 og 2 |
 | 13:45 | Pause |
 | 14:00 | Idéer deles i grupper med feedback |
