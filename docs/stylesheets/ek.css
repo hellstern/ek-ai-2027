@@ -1,0 +1,207 @@
+/*
+  EK-tema til MkDocs Material
+  Farver fra EK's designguide (www.ek.dk/media/o5ehwkxm/ek-designguide.pdf)
+  Business Blue  #0038A8  primær
+  Focus Blue     #0C53ED  links og accent
+  Daylight       #F8EDCA  lys flade
+  Sunlit Energy  #E8D285  lys accent
+  Academic Fire  #FE4C61  markering
+  Poolside Study #33ABB5  sekundær accent
+  Pencil Grey    #333333  tekst
+  Mørkeblå       #00256B  (sekundær palet)
+
+  Skrift: EK bruger Oso (Adobe). Til digitale dokumenter angiver designguiden
+  Aptos Serif og Calibri. Overskrifter starter i serif kursiv og slutter i regular:
+  skriv fx "# *Gang 1:* AI og prompting".
+*/
+
+:root {
+  --ek-business-blue: #0038A8;
+  --ek-focus-blue: #0C53ED;
+  --ek-daylight: #F8EDCA;
+  --ek-sunlit: #E8D285;
+  --ek-fire: #FE4C61;
+  --ek-poolside: #33ABB5;
+  --ek-pencil: #333333;
+  --ek-navy: #00256B;
+
+  --ek-serif: "Aptos Serif", "Aptos Display", Georgia, "Times New Roman", serif;
+  --ek-sans: "Aptos", Calibri, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --ek-mono: "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
+}
+
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: var(--ek-business-blue);
+  --md-primary-fg-color--light: var(--ek-focus-blue);
+  --md-primary-fg-color--dark: var(--ek-navy);
+  --md-primary-bg-color: #ffffff;
+}
+
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: var(--ek-focus-blue);
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-color: var(--ek-pencil);
+  --md-typeset-a-color: var(--ek-focus-blue);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #7fa6ff;
+  --md-default-bg-color: #0f1626;
+}
+
+body, input {
+  font-family: var(--ek-sans);
+}
+
+code, kbd, pre {
+  font-family: var(--ek-mono);
+}
+
+/* Overskrifter: serif kursiv i starten (em), regular resten */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: var(--ek-sans);
+  font-weight: 400;
+  color: var(--ek-business-blue);
+  letter-spacing: -0.01em;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #b9cbff;
+}
+
+.md-typeset h1 em,
+.md-typeset h2 em,
+.md-typeset h3 em {
+  font-family: var(--ek-serif);
+  font-style: italic;
+  font-weight: 300;
+}
+
+.md-typeset h1 { font-size: 2.1em; }
+.md-typeset h2 { border-bottom: 2px solid var(--ek-sunlit); padding-bottom: 0.2em; }
+
+/* Topbar og faner */
+.md-header, .md-tabs {
+  background-color: var(--ek-business-blue);
+}
+
+.md-tabs__link--active, .md-tabs__link:hover {
+  color: var(--ek-daylight);
+}
+
+/* Tabeller */
+.md-typeset table:not([class]) th {
+  background-color: var(--ek-business-blue);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+[data-md-color-scheme="default"] .md-typeset table:not([class]) tr:nth-child(even) td {
+  background-color: #fbf6e6;
+}
+
+/* Admonitions i EK-farver */
+.md-typeset .admonition.note,
+.md-typeset details.note {
+  border-color: var(--ek-business-blue);
+}
+.md-typeset .note > .admonition-title,
+.md-typeset .note > summary {
+  background-color: rgba(0, 56, 168, 0.1);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: var(--ek-poolside);
+}
+.md-typeset .tip > .admonition-title,
+.md-typeset .tip > summary {
+  background-color: rgba(51, 171, 181, 0.12);
+}
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: var(--ek-fire);
+}
+.md-typeset .warning > .admonition-title,
+.md-typeset .warning > summary {
+  background-color: rgba(254, 76, 97, 0.1);
+}
+
+/* Forside-hero */
+.ek-hero {
+  background: var(--ek-daylight);
+  border-left: 8px solid var(--ek-business-blue);
+  padding: 1.2em 1.6em;
+  margin: 1em 0 2em;
+  border-radius: 4px;
+  color: var(--ek-pencil);
+}
+
+.ek-hero p { margin: 0.3em 0; }
+
+/* Kort med gange */
+.ek-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1em;
+  margin: 1.5em 0;
+}
+
+.ek-card {
+  display: block;
+  border: 1px solid #e3e3e3;
+  border-top: 6px solid var(--ek-business-blue);
+  border-radius: 4px;
+  padding: 0.9em 1em;
+  color: var(--ek-pencil) !important;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.ek-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 56, 168, 0.15);
+}
+
+.ek-card strong {
+  display: block;
+  font-family: var(--ek-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ek-business-blue);
+  font-size: 1.1em;
+}
+
+[data-md-color-scheme="slate"] .ek-card { color: #e6e9f0 !important; border-color: #2a3550; }
+[data-md-color-scheme="slate"] .ek-card strong { color: #b9cbff; }
+
+.ek-card.c2 { border-top-color: var(--ek-poolside); }
+.ek-card.c3 { border-top-color: var(--ek-focus-blue); }
+.ek-card.c4 { border-top-color: var(--ek-fire); }
+.ek-card.c5 { border-top-color: var(--ek-sunlit); }
+.ek-card.c6 { border-top-color: var(--ek-navy); }
+.ek-card.c7 { border-top-color: #FCA28A; }
+
+/* Slide-knap */
+.md-typeset .md-button {
+  border-color: var(--ek-business-blue);
+  color: var(--ek-business-blue);
+}
+
+.md-typeset .md-button--primary {
+  background-color: var(--ek-business-blue);
+  border-color: var(--ek-business-blue);
+  color: #ffffff;
+}
+
+.md-typeset .md-button:hover {
+  background-color: var(--ek-focus-blue);
+  border-color: var(--ek-focus-blue);
+  color: #ffffff;
+}

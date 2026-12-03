@@ -1,0 +1,97 @@
+/* @theme ek */
+/*
+  Marp-tema i EK's farver (EK designguide)
+  Business Blue #0038A8, Focus Blue #0C53ED, Daylight #F8EDCA,
+  Sunlit Energy #E8D285, Academic Fire #FE4C61, Poolside Study #33ABB5,
+  Pencil Grey #333333, mørkeblå #00256B.
+  Skrift: Aptos Serif og Calibri (EK's systemskrifter til præsentationer).
+  Overskrifter starter i serif kursiv og slutter i regular: "# *Gang 1:* Prompting".
+
+  Klasser:
+    forside  Blå baggrund til første og sidste slide
+    kapitel  Daylight-baggrund til afsnitsskift
+    tal      Stort tal som overskrift
+*/
+
+@import 'default';
+
+section {
+  background: #ffffff;
+  color: #333333;
+  font-family: "Calibri", "Aptos", "Segoe UI", system-ui, sans-serif;
+  font-size: 28px;
+  padding: 60px 70px;
+  line-height: 1.35;
+}
+
+h1, h2, h3 {
+  color: #0038A8;
+  font-family: "Calibri", "Aptos", "Segoe UI", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1 em, h2 em, h3 em {
+  font-family: "Aptos Serif", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 300;
+}
+
+h2 { font-size: 46px; margin-bottom: 0.6em; }
+
+h2::before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 6px;
+  background: #FE4C61;
+  margin-bottom: 18px;
+}
+
+strong { color: #0038A8; }
+a { color: #0C53ED; }
+
+ul li::marker, ol li::marker { color: #0038A8; }
+
+table { font-size: 24px; border-collapse: collapse; }
+th { background: #0038A8; color: #ffffff; padding: 8px 14px; }
+td { padding: 8px 14px; border-bottom: 1px solid #E8D285; }
+tr:nth-child(even) td { background: #fbf6e6; }
+
+code {
+  background: #F8EDCA;
+  color: #00256B;
+  border-radius: 4px;
+  padding: 0 6px;
+}
+
+footer { color: #8a8f99; font-size: 16px; }
+section::after { color: #8a8f99; font-size: 18px; }
+
+/* Forside */
+section.forside {
+  background: #0038A8;
+  color: #ffffff;
+  justify-content: center;
+}
+section.forside h1, section.forside h2, section.forside strong { color: #ffffff; }
+section.forside h1 { font-size: 64px; font-weight: 400; }
+section.forside h2 { font-size: 32px; font-weight: 400; color: #F8EDCA; }
+section.forside h2::before { display: none; }
+section.forside footer, section.forside::after { color: #b9cbff; }
+section.forside li::marker { color: #E8D285; }
+
+/* Kapitel */
+section.kapitel {
+  background: #F8EDCA;
+  justify-content: center;
+}
+section.kapitel h2 { font-size: 60px; font-weight: 400; }
+
+/* Stort tal */
+section.tal h2 {
+  font-size: 120px;
+  color: #0C53ED;
+  margin: 0;
+}
+section.tal h2::before { display: none; }

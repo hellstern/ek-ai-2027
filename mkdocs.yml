@@ -1,0 +1,81 @@
+site_name: Anvendelse af kunstig intelligens
+site_description: Kursusmaterialer til akademimodulet Anvendelse af kunstig intelligens (Vf26) på EK
+site_author: Tue
+# site_url: https://<brugernavn>.github.io/<repository>/
+
+copyright: Erhvervsakademi København (EK) · Akademiuddannelsen i informationsteknologi
+
+theme:
+  name: material
+  language: da
+  font: false            # Ingen Google Fonts, systemskrifter bruges (GDPR-venligt)
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Skift til mørk tilstand
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Skift til lys tilstand
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    logo: material/school-outline
+
+extra_css:
+  - stylesheets/ek.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search:
+      lang: da
+
+nav:
+  - Forside: index.md
+  - Kursusplan: kursusplan.md
+  - Undervisningsgange:
+      - gange/index.md
+      - "Gang 1: AI og prompting": gange/gang-1.md
+      - "Gang 2: ML og RPA": gange/gang-2.md
+      - "Gang 3: Open source og RAG": gange/gang-3.md
+      - "Gang 4: Agenter og skills": gange/gang-4.md
+      - "Gang 5: Vibe coding og MCP": gange/gang-5.md
+      - "Gang 6: AI Act og sikkerhed": gange/gang-6.md
+      - "Gang 7: Opsamling og eksamen": gange/gang-7.md
+  - Projekt og eksamen:
+      - projekt/eksamen.md
+      - AI-mulighedskort: projekt/ai-mulighedskort.md
+      - Casekatalog: projekt/casekatalog.md
+      - GitHub-guide: projekt/github-guide.md
+  - Værktøjer: vaerktoejer.md
+  - Studieordning:
+      - Modulbeskrivelse: studieordning/modulbeskrivelse.md
+      - Prøveformer A.2 og A.7: studieordning/proeveformer.md

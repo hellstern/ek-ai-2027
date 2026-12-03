@@ -1,0 +1,166 @@
+# Værktøjsoversigt
+
+**Kursus:** Anvendelse af kunstig intelligens (Vf26)
+**Bruges:** Gennem hele forløbet og som støtte til læringsmålet om "værktøjs-landskabet samt kriterier for udvælgelse af værktøjer til specifikke opgaver"
+
+Oversigten er et øjebliksbillede. Licenser, priser og funktioner ændrer sig hurtigt, så tjek altid værktøjets egen side, før det tages i brug i en virksomhed.
+
+**Spor:** G = grundspor (no-code eller færdige skabeloner), U = udvidet spor (kode og egne opsætninger).
+
+---
+
+## Kriterier for valg af værktøj
+
+Brug kriterierne, når du skal vælge og begrunde værktøjer i dit projekt og i din disposition.
+
+| Kriterium | Spørgsmål |
+|---|---|
+| Opgave | Løser værktøjet netop den type opgave, problemet kræver? |
+| Data og GDPR | Hvilke data sendes til værktøjet, og må de det? |
+| Hosting | Kører det lokalt, i EU eller uden for EU? |
+| Licens og pris | Er det open source, gratis med begrænsninger eller betalt? |
+| Afhængighed | Hvor svært er det at skifte værktøj senere (lock-in)? |
+| Modenhed | Bliver værktøjet vedligeholdt, og er der dokumentation? |
+| Kompetencer | Kan brugerne og organisationen selv bruge og vedligeholde det? |
+| Platform | Virker det på de styresystemer, brugerne har (Windows, Mac, Linux, ARM)? |
+
+---
+
+## 1. AI-assistenter (LLM'er i browseren)
+
+| Værktøj | Udbyder | Licens og pris | Bemærkning | Gang | Spor |
+|---|---|---|---|---|---|
+| ChatGPT | OpenAI (USA) | Gratis version og betalt | Bredt udvalg af funktioner | 1 | G |
+| Claude | Anthropic (USA) | Gratis version og betalt | Understøtter SKILL-filer og MCP | 1, 4, 5 | G |
+| Le Chat | Mistral AI (Frankrig) | Gratis version og betalt | Europæisk udbyder | 1 | G |
+| Microsoft Copilot | Microsoft (USA) | Inkluderet i nogle Microsoft 365-licenser | Integreret i Office-pakken | 1 | G |
+
+## 2. Open source-modeller
+
+Modeller med åbne vægte, som kan køres lokalt. Licenserne varierer, så tjek dem før kommerciel brug.
+
+| Model | Udgiver | Bemærkning | Gang |
+|---|---|---|---|
+| Mistral (open weights-varianter) | Mistral AI (Frankrig) | Europæisk alternativ | 3 |
+| Llama | Meta | Udbredt, egen licens | 3 |
+| Gemma | Google | Små modeller, der kører på almindelige computere | 3 |
+| Qwen | Alibaba | Stærke små modeller, også til kode | 3 |
+| gpt-oss | OpenAI | Open weights fra OpenAI | 3 |
+
+Modellerne findes på **Hugging Face**, som er det centrale katalog for open source-modeller og datasæt.
+
+## 3. Lokal drift af modeller
+
+| Værktøj | Hvad det er | Licens og pris | Platform | Gang | Spor |
+|---|---|---|---|---|---|
+| Ollama | Kører modeller lokalt fra kommandolinjen og via API | Open source, gratis | Windows, Mac, Linux | 3, 5 | G |
+| Open WebUI | Chat-brugerflade til Ollama med vidensbaser (RAG) | Åben kildekode, gratis | Browser (kræver opsætning) | 3 | G |
+| AnythingLLM | Skrivebordsprogram til lokal chat og RAG | Open source, gratis | Windows, Mac, Linux | 3 | G |
+| LM Studio | Skrivebordsprogram til at hente og køre modeller | Gratis, ikke open source | Windows, Mac, Linux | 3 | G |
+
+## 4. Machine Learning
+
+| Værktøj | Hvad det er | Licens og pris | Platform | Gang | Spor |
+|---|---|---|---|---|---|
+| Teachable Machine | Træn billed-, lyd- og positurmodeller i browseren | Gratis | Browser | 2 | G |
+| Orange Data Mining | Visuel ML med træk og slip | Open source, gratis | Windows, Mac, Linux | 2 | G |
+| scikit-learn | Python-bibliotek til klassisk ML | Open source, gratis | Python | 2 | U |
+| Jupyter / Google Colab | Notebooks til Python | Gratis (Colab kræver Google-konto) | Lokalt / browser | 2 | U |
+
+## 5. RPA og automatisering
+
+| Værktøj | Hvad det er | Licens og pris | Platform | Gang | Spor |
+|---|---|---|---|---|---|
+| Power Automate Desktop | Klassisk RPA med optager og træk og slip | Gratis til personlige flows i Windows | Kun Windows, ikke ARM | 2 | G |
+| OpenRPA | Klassisk RPA med optager | Open source, gratis | Windows | 2 | G |
+| n8n | Visuelle workflows med AI-trin og agenter | Fair-code (åben kildekode, begrænset licens) | Selvhostet eller cloud | 2, 4 | G |
+| Node-RED | Visuelle flows til API'er og integrationer | Open source, gratis | Windows, Mac, Linux | 2 | G |
+| RPA Framework / Robot Framework | RPA i kode med Python | Open source, gratis | Windows, Mac, Linux | 2 | U |
+| Skyvern | AI-styret browserautomatisering | Open source | Selvhostet eller cloud | 2 (demo) | U |
+
+## 6. RAG
+
+| Værktøj | Hvad det er | Gang | Spor |
+|---|---|---|---|
+| Open WebUI (vidensbaser) | Upload dokumenter og chat med dem | 3 | G |
+| AnythingLLM | Arbejdsområder med egne dokumenter | 3 | G |
+| Python med vektordatabase (fx Chroma) | Egen RAG-pipeline med selvvalgt chunking og embeddings | 3 | U |
+
+## 7. Agenter og SKILL-filer
+
+| Værktøj | Hvad det er | Licens og pris | Gang | Spor |
+|---|---|---|---|---|
+| Agent Skills (agentskills.io) | Åben standard for SKILL.md-filer | Åben standard | 4 | G |
+| Claude | Brug og oprettelse af skills | Gratis version og betalt | 4 | G |
+| OpenCode | Kodeagent i terminalen, virker med mange modeller inkl. Ollama | Open source, gratis | 4, 5 | G/U |
+| Claude Code | Kodeagent fra Anthropic | Betalt | 4, 5 | U |
+| n8n (AI-agent) | Agenter bygget visuelt i workflows | Fair-code | 4 | G |
+
+## 8. Vibe coding
+
+| Værktøj | Hvad det er | Licens og pris | Gang | Spor |
+|---|---|---|---|---|
+| OpenCode | Kodeagent i terminalen | Open source, gratis (betaling for cloud-modeller) | 5 | G/U |
+| Claude Code | Kodeagent i terminal og IDE | Betalt | 5 | U |
+| GitHub Copilot | AI-assistent i VS Code og andre editorer | Gratis version og betalt | 5 | U |
+| VS Code | Editor til at se og rette koden | Gratis | 5 | G/U |
+
+## 9. MCP
+
+| Værktøj | Hvad det er | Gang | Spor |
+|---|---|---|---|
+| modelcontextprotocol.io | Specifikation, dokumentation og liste over servere | 5 | G |
+| Færdige MCP-servere (fx filsystem, SQLite) | Kobl en AI-assistent til filer eller en database | 5 | G |
+| MCP Inspector | Test og fejlfinding af MCP-servere | 5 | U |
+| MCP Python SDK | Byg egen MCP-server i Python | 5 | U |
+
+## 10. Agilt projektarbejde
+
+| Værktøj | Hvad det er | Licens og pris | Spor |
+|---|---|---|---|
+| GitHub Projects | Kanban-board koblet til kode | Gratis | G/U |
+| Trello | Simpelt Kanban-board | Gratis version | G |
+| Microsoft Planner | Kanban i Microsoft 365 | Del af Microsoft 365 | G |
+| Taiga | Agilt projektværktøj med Scrum og Kanban | Open source, gratis | G |
+
+## 11. AI Act, AI-politik og sikkerhed
+
+| Ressource | Hvad det er | Gang |
+|---|---|---|
+| Digitaliseringsstyrelsens vejledninger (digst.dk) | Vejledning om AI-færdigheder og forbudt AI-praksis | 6 |
+| Digitaliseringsstyrelsens guide om generativ AI | Guide til virksomheder om ansvarlig brug | 1, 6 |
+| EU AI Act Compliance Checker (artificialintelligenceact.eu) | Hurtig vurdering af om og hvordan forordningen gælder | 6 |
+| OWASP Top 10 for LLM Applications | De vigtigste sikkerhedsrisici ved LLM-løsninger | 5, 6 |
+
+## 12. GitHub og versionsstyring
+
+GitHub bruges gennem hele forløbet: Issues og Projects til den agile proces, repositories til SKILL-filer, prompts og kode, og som eksempel på at koble en LLM til et system. Se også [GitHub-guiden](projekt/github-guide.md).
+
+| Værktøj | Hvad det er | Licens og pris | Platform | Gang | Spor |
+|---|---|---|---|---|---|
+| GitHub (web) | Repositories, Issues, Projects og Pages i browseren | Gratis version og betalt | Browser | 2-7 | G |
+| GitHub Desktop | Synkronisering af lokale filer med GitHub uden kommandolinje | Gratis | Windows, Mac | 4, 5 | G |
+| GitHub Pages | Gratis hosting af simple websider og apps | Gratis for offentlige repositories | Browser | 5 | G |
+| GitHub MCP-server | GitHubs officielle MCP-server, så en AI-assistent kan læse og oprette issues og filer | Open source, gratis | Claude, OpenCode m.fl. | 5 | G/U |
+| GitHub-forbindelse i Claude og ChatGPT | Giv assistenten læseadgang til et repository | Del af assistentens abonnement | Browser | 4, 5 | G |
+| GitHub Copilot | AI-assistent til kode og til issues | Gratis version og betalt | VS Code, GitHub | 5 | U |
+| Git (kommandolinje) | Versionsstyring i terminalen | Open source, gratis | Windows, Mac, Linux | 5 | U |
+| Codeberg / Forgejo | Europæisk og open source-alternativ til GitHub | Gratis / open source | Browser / selvhostet | 6 (diskussion) | G |
+
+---
+
+## Installationsliste før kursusstart
+
+Send listen ud sammen med spørgeskemaet om forudsætninger. Installation tager tid og bør ikke ske i undervisningen.
+
+| Før gang | Installér eller opret |
+|---|---|
+| 1 | Gratis konto på ChatGPT, Claude og Le Chat |
+| 2 | GitHub-konto med to-faktor-godkendelse. Teachable Machine (kun browser), Orange Data Mining, Power Automate Desktop (Windows) eller adgang til n8n eller Node-RED |
+| 3 | Ollama med mindst én lille model hentet, og Open WebUI eller AnythingLLM |
+| 4 | OpenCode, VS Code og GitHub Desktop |
+| 5 | Node.js eller Python (til MCP-servere), afhængigt af spor |
+
+GitHub Projects er standardværktøjet til Kanban på kurset. Trello, Planner eller Taiga kan bruges, hvis den studerendes arbejdsplads allerede bruger dem.
+
+**Hardware:** Lokale modeller kræver typisk mindst 16 GB RAM for at køre små modeller rimeligt. Studerende med svagere computere kan bruge cloud-modeller eller en fælles server, hvis skolen har en.

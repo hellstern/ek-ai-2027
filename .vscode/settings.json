@@ -1,0 +1,4 @@
+{
+  "markdown.marp.themes": ["./slides/ek-theme.css"],
+  "markdown.marp.enableHtml": true
+}
