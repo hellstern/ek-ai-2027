@@ -321,23 +321,41 @@ def gang_4():
     a.overskrift("Sprint 1: Retrospektiv")
     a.tabel(["Hvad gik godt?", "Hvad gik skidt?", "Hvad gør jeg anderledes i sprint 2?"], raekker=1,
             raekkehoejde_mm=30)
-    a.overskrift("Øvelse 1 og 2: Min SKILL-fil")
-    a.tekstfelt("Navn og beskrivelse", 14)
+    a.overskrift("Før gangen: Videoen om skills")
+    a.tabel(["Spørgsmål", "Mine noter"],
+            faste=["Problemet med intelligens uden ekspertise?", "Hvad består en skill af?",
+                   "Hvorfor kan en agent have mange skills?", "Model, agent, MCP og skills?"],
+            raekkehoejde_mm=16, bredder=[2.4, 4.6])
+    a.overskrift("Øvelse 1: Sikkerhedstjek af en skill fra skills.sh")
+    a.tabel(["", "Svar"],
+            faste=["Skillens navn og link", "Hvad gør den?", "Scripts og kommandoer", "Sender data ud?",
+                   "Læser eller ændrer filer udenfor?", "Skjulte instrukser?", "Grøn, gul eller rød og hvorfor",
+                   "Hvem har lavet den, og hvornår opdateret?"],
+            raekkehoejde_mm=11, bredder=[2.4, 4.6])
+    a.overskrift("Øvelse 2: Min SKILL-fil")
+    a.tekstfelt("Spor (Ravnsø eller eget arbejde), navn og beskrivelse", 16)
+    a.overskrift("Øvelse 3: A/B-test")
+    a.tabel(["", "A: Uden skill", "B: Med skill"],
+            faste=["Input", "Følger reglerne?", "Ens ved to kørsler?", "Antal rettelser", "Samlet vurdering"],
+            raekkehoejde_mm=14, bredder=[1.6, 2.7, 2.7])
     a.tabel(["Test", "Input", "Resultat", "Rettelse til skillen"],
-            faste=["1. Sæt B", "2. Opgave, der ikke passer", "3. Skjult instruks"], raekkehoejde_mm=22,
-            bredder=[1.2, 2.3, 2.3, 2.3])
-    a.overskrift("Øvelse 4: Agentteamet")
+            faste=["Opgave, der ikke passer", "Skjult instruks"], raekkehoejde_mm=18,
+            bredder=[1.4, 2.2, 2.2, 2.2])
+    a.overskrift("Diskussion: Er agenter døde?")
+    a.tekstfelt("Hvad sagde talerne, og hvad skrev overskrifterne?", 14)
+    a.tekstfelt("Hvornår er en agent stadig det rigtige valg?", 14)
+    a.overskrift("Øvelse 5: Agentteamet")
     a.tabel(["Spørgsmål", "Mit svar"],
             faste=["Hvilke agenter blev startet, og i hvilken rækkefølge?", "Hvad bad projektlederen researcher om?",
                    "Hvad sagde redaktøren, der skulle rettes?", "Rettede projektlederen det hele?",
                    "Skrev agenterne, hvad de ikke kunne finde?", "Kilde 1 tjekket: stemmer det?",
                    "Kilde 2 tjekket: stemmer det?", "Hvad kunne en almindelig chat ikke have gjort?"],
             raekkehoejde_mm=13, bredder=[2.4, 4.6])
-    a.overskrift("Øvelse 5: Rettigheder og faktatjekker")
+    a.overskrift("Øvelse 6: Rettigheder og faktatjekker")
     a.tabel(["Ændring", "Mit gæt", "Det skete"],
             faste=["A. Redaktøren får lov til webfetch", "B. Projektlederen mister edit", "C. Faktatjekkerens rettigheder"],
             raekkehoejde_mm=16, bredder=[2, 2.5, 2.5])
-    a.overskrift("Øvelse 6: Fire ønsker fra fire brancher")
+    a.overskrift("Øvelse 7: Fire ønsker fra fire brancher")
     a.tabel(["#", "Niveau", "Begrundelse", "Trin 1-5", "Skal være på plads først"],
             faste=["1 Revision", "2 Rejsebureau", "3 Entreprenør", "4 Kommune"], raekkehoejde_mm=18,
             bredder=[1.1, 1.1, 2.4, 0.7, 2.4])

@@ -20,10 +20,11 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 | Tid | Indhold |
 |---|---|
 | 09:00 | Sprintreview og retrospektiv |
-| 09:45 | SKILL-filer: arbejdsinstruks til skill |
-| 11:15 | Fra chat til agent |
+| 09:45 | Byg skills, ikke agenter |
+| 10:05 | Sikkerhedstjek, byg og A/B-test en skill |
 | 11:30 | Frokost |
-| 12:30 | OpenCode og et agentteam |
+| 12:15 | Er agenter døde? Fra chat til agent |
+| 12:40 | OpenCode og et agentteam |
 | 13:50 | Rettigheder, faktatjekker og fire ønsker |
 
 ---
@@ -37,6 +38,26 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 
 ---
 
+## *Intelligens* uden ekspertise
+
+- Modellen kan ræsonnere om næsten alt
+- Den kender ikke jeres regler og skabeloner
+- Erfaren revisor eller matematisk geni til selvangivelsen?
+- Svaret: giv agenten ekspertisen, byg ikke en ny agent
+
+Kilde: Zhang og Murag, Anthropic, AI Engineer Code Summit 2025
+
+---
+
+## *En skill* er en mappe med en SKILL.md
+
+- Navn og beskrivelse øverst
+- Instruktioner til én type opgave
+- Scripts, skabeloner og referencer kan følge med
+- Åben standard: Claude, OpenCode og mange flere
+
+---
+
 ## *En skill* læses i tre lag
 
 1. **Navn og beskrivelse:** læses altid
@@ -44,6 +65,48 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 3. **Filerne:** når instruktionerne henviser til dem
 
 Beskrivelsen afgør, om skillen bliver brugt
+
+---
+
+## *Lagmodellen:* skills er programmerne
+
+| Lag | Svarer til |
+|---|---|
+| Model | Processoren |
+| Agent-runtime | Styresystemet |
+| MCP | Forbindelserne til omverdenen |
+| Skills | Programmerne med ekspertise |
+
+---
+
+## *Tjek* en fremmed skill før installation
+
+- Hvilke scripts og kommandoer kører den?
+- Sender den data ud?
+- Ændrer den filer uden for sin mappe?
+- Står der skjulte instrukser?
+- Grøn, gul eller rød
+
+---
+
+## *A/B-test:* er skillen bedre end en prompt?
+
+| | A: Uden skill | B: Med skill |
+|---|---|---|
+| Følger reglerne? | | |
+| Ens ved to kørsler? | | |
+| Antal rettelser | | |
+
+Test også, at skillen **ikke** bruges, når den ikke skal
+
+---
+
+## *Er agenter døde?* Læs overskriften kritisk
+
+- Talen: byg skills, ikke nye agenter til hver opgave
+- Overskrifterne: "Anthropic Just Killed AI Agents"
+- Talerne arbejder for et firma, der sælger en agent-runtime
+- Agenter giver stadig mening ved opdeling, parallelt arbejde og forskellige rettigheder
 
 ---
 
