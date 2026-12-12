@@ -1,161 +1,136 @@
-# *Gang 3:* Open source-modeller og RAG
+# *Gang 3:* RPA, værktøjsvalg og dit projekt
 
-[Åbn slides](../slides/gang-3.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-3-arbejdsark.pdf){ .md-button }
+**Mandag 8. februar 2027 · kl. 17:00-21:00 · Fremmøde**
 
-I dag får du en AI-model til at køre på din egen computer. Du sammenligner den med de store modeller i skyen, og du bygger en løsning, hvor modellen svarer ud fra dine egne dokumenter: RAG. Om eftermiddagen skriver du problemformulering og MVP og planlægger sprint 1.
+[Åbn slides](../slides/gang-3.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-3-arbejdsark.pdf){ .md-button } [Hent AI-mulighedskort (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
 
-## *Mål* for dagen
+I aften automatiserer du en kontoropgave med RPA og ser, hvor AI gør automatiseringen klogere. Du lærer at vælge værktøjer ud fra kriterier, og efter pausen vælger du dit eget projekt, får det godkendt og opretter de første user stories på GitHub.
 
-- Du kan forklare forskellen på lukkede modeller og open source-modeller med åbne vægte
-- Du kan vurdere, hvornår en lokal model giver mening, og hvornår den ikke gør
-- Du har kørt en model lokalt eller i Ollamas sky og sammenlignet den med en model i skyen
-- Du kan forklare RAG: embeddings, chunking, vektordatabase og hentning
-- Du har bygget en RAG-løsning og testet, hvor den fejler
-- Dit projekt har en problemformulering, en MVP og en plan for sprint 1
+## *Mål* for aftenen
+
+- Du kan forklare, hvad RPA kan, og hvordan RPA og AI spiller sammen
+- Du har automatiseret en lille kontoropgave
+- Du kan vurdere og begrunde valget af et AI-værktøj ud fra kriterier
+- Du kan forklare, hvad en agil tilgang er, og hvorfor AI-projekter bygges i små skridt
+- Dit projekt er valgt og godkendt, og dit repository har de første user stories
 
 ## *Program*
 
 | Tid | Aktivitet | Form |
 |---|---|---|
-| 09:00 | **Check-in.** Status på projektvalg og spørgsmål fra læsningen | Plenum |
-| 09:15 | **Open source-modeller.** Åbne og lukkede modeller, licenser, sikkerhed, og hvad din computer kan | Oplæg |
-| 09:45 | **Øvelse 1: Installér en model** i makkerpar. Ollama eller LM Studio | Par |
-| 10:25 | Pause | |
-| 10:35 | **Øvelse 2: Prøv den.** Tre opgaver i den lokale model og i Claude. Test også uden internet | Par |
-| 11:05 | **En gratis model er ikke en gratis løsning.** Hvornår lokalt, og hvordan du finder den rigtige model | Oplæg |
-| 11:30 | Frokost | |
-| 12:15 | **RAG.** Sådan får en model adgang til dine dokumenter | Oplæg |
-| 12:40 | **Øvelse 3: Byg en lokal RAG** på Ravnsøs beboerhåndbog | Individuelt |
-| 13:20 | **Øvelse 4: Test, hvor RAG fejler** | Par |
-| 13:45 | Pause | |
-| 13:55 | **Fælles:** RAG eller lang kontekst? Derefter problemformulering, MVP og sprintplanlægning | Plenum og oplæg |
-| 14:15 | **Projektværksted:** Problemformulering i README, Kanban-board og plan for sprint 1 | Individuelt |
-| 14:45 | Opsamling og hjemmeopgave | Plenum |
+| 17:00 | **Check-in.** Spørgsmål fra læsningen og status på dine kandidater | Plenum |
+| 17:15 | **RPA og intelligent automation.** Hvad RPA kan, grænserne, og hvor AI kommer ind | Oplæg og demo |
+| 17:40 | **Øvelse 1: Automatisér en kontoropgave** | Par |
+| 18:20 | **Værktøjslandskabet.** Kriterier for valg af værktøj | Oplæg |
+| 18:30 | **Øvelse 2: Vurdér to værktøjer** | Par |
+| 18:45 | Pause med mad | |
+| 19:15 | **Problemklinik og pitch.** Vurdér dine kandidater, pitch dit valg og få det godkendt | Grupper |
+| 20:00 | **Agil tilgang og GitHub.** Hvad agilt er, og hvorfor vi samler alt på GitHub | Oplæg |
+| 20:20 | **Repository og user stories** på GitHub | Individuelt |
+| 20:50 | Opsamling og hjemmeopgave | Plenum |
 
-## *Del 1:* Open source-modeller
+## *Del 1:* RPA og intelligent automation
 
-En sprogmodel består af et program og en stor fil med tal, de såkaldte **vægte**. Hos ChatGPT og Claude ligger vægtene hos udbyderen, og du lejer adgang. En model med **åbne vægte** kan du hente og køre selv.
+**RPA (Robotic Process Automation)** er software, der klikker, kopierer og taster, som et menneske ville gøre det. RPA er regelbaseret: den gør det samme hver gang.
 
-| | Lukket model | Åben model |
-|---|---|---|
-| Eksempler | GPT, Claude, Gemini | Llama, Gemma, Mistral, Qwen, gpt-oss |
-| Adgang | Du lejer adgang via en tjeneste | Du henter modellen og kører den selv |
-| Data | Sendes til udbyderen | Bliver på din computer eller server |
-| Kvalitet | De bedste modeller | Gode, men typisk et skridt efter |
-| Pris | Abonnement eller pr. token | Gratis model, men du betaler for hardware og drift |
-
-**Hvad kan din computer?** Det afgørende er RAM. Modellen skal kunne ligge i hukommelsen.
-
-| Din computer | Start med | Prøv derefter |
-|---|---|---|
-| 8 GB RAM | `gemma3:4b` eller `llama3.2:3b` | `gpt-oss:20b-cloud` i Ollamas sky |
-| 16 GB RAM | `llama3.1:8b` | `gemma4:e4b`, `ministral-3:8b`, `gpt-oss:20b` |
-| 32 GB RAM eller mere | `gemma4:e4b` | `gemma4:26b` |
-
-Kilde: guiden [Open source-modeller og Ollama](../guider/open-source-modeller.md), afsnit 16. Udvalget ændrer sig hver måned.
-
-### *Øvelse 1:* Installér en model (40 min, makkerpar)
-
-Arbejd i par, hvor mindst én har 16 GB RAM eller en Mac med Apple-chip.
-
-| Vej | Til hvem | Sådan |
-|---|---|---|
-| **Ollama** | Dem, der er trygge ved en terminal | Installér fra [ollama.com](https://ollama.com). Kør `ollama pull llama3.1:8b` og derefter `ollama run llama3.1:8b` |
-| **LM Studio** | Dem, der vil have en grafisk brugerflade | Installér fra [lmstudio.ai](https://lmstudio.ai). Søg efter modellen, og se mærket for, om den passer til din computer |
-| **Ollamas sky** | Svage computere | `ollama signin` og derefter `ollama run gpt-oss:20b-cloud`. **Data sendes ud af huset** |
-
-Ollama er open source. LM Studio er gratis, men har lukket kildekode.
-
-### *Øvelse 2:* Prøv den (30 min)
-
-Giv de samme tre opgaver til den lokale model og til Claude. Udfyld sammenligningen i arbejdsarket.
-
-1. Opsummer en dansk nyhedsartikel på fem linjer
-2. Skriv en kort mail til en kunde, hvor du flytter et møde fra tirsdag til torsdag
-3. Forklar et fagbegreb fra din egen branche for en ny kollega
-
-**Slå wifi fra** og prøv igen med den lokale model. Virker den stadig? Hvad betyder det for en kunde med fortrolige data?
-
-## *Del 2:* En gratis model er ikke en gratis løsning
-
-| En lokal model giver mening, når | Vær forsigtig, når |
+| RPA er god til | RPA er dårlig til |
 |---|---|
-| Data ikke må forlade virksomheden | Kvaliteten skal være meget høj |
-| Opgaverne er simple og mange | Ingen kan drive og opdatere løsningen |
-| Der ikke er internet | Licensen ikke er tjekket |
-| Prisen pr. token bliver for høj | Modellen kommer fra et land, kunden ikke vil støtte sig til |
+| Faste trin i faste systemer | Opgaver, hvor man skal forstå tekst |
+| Store mængder ens opgaver | Systemer, der ofte ændrer skærmbilleder |
+| Systemer uden API | Undtagelser og skøn |
 
-**Find den rigtige model:** Brug leaderboards som Artificial Analysis til sprogmodeller og MTEB til embedding-modeller. Se guidens afsnit 15.
+**Intelligent automation** kobler RPA og AI: RPA flytter data, og AI læser, forstår og vurderer undervejs. Fx henter RPA fakturaer fra en mappe, en sprogmodel læser beløb og leverandør, og RPA skriver resultatet i økonomisystemet.
 
-## *Del 3:* RAG
+**Demo:** AI-styret browserautomatisering med [Skyvern](https://github.com/Skyvern-AI/skyvern), hvor en sprogmodel finder knapper og felter i stedet for faste regler. Hvad er fordelen, og hvad er risikoen?
 
-**Retrieval augmented generation** betyder, at systemet først finder de relevante afsnit i dine dokumenter og derefter giver dem til sprogmodellen sammen med spørgsmålet. Så kan en lille model svare på spørgsmål om en håndbog, den aldrig er trænet på.
+### *Øvelse 1:* Automatisér en kontoropgave (40 min)
 
-1. **Chunking:** Dokumenterne deles op i bidder, fx afsnit på 300-500 ord.
-2. **Embeddings:** En embedding-model laver hver bid om til tal, der beskriver betydningen.
-3. **Vektordatabase:** Tallene gemmes, så man kan søge på betydning og ikke kun på ord.
-4. **Hentning:** Spørgsmålet laves også om til tal, og de nærmeste bidder hentes.
-5. **Svar:** Sprogmodellen får spørgsmålet og bidderne og skriver svaret, gerne med kilde.
-
-**RAG eller lang kontekst?** Er dokumenterne få og korte, kan du lægge dem direkte i samtalen eller i et projekt. RAG er til mange eller store dokumenter, eller når data skal blive lokalt.
-
-### *Øvelse 3:* Byg en lokal RAG (40 min)
-
-Ravnsø vil have en bot, som beboerne kan spørge om husorden, vaskeri og affald. Brug [Ravnsøs beboerhåndbog](../materialer/ravnsoe-beboerhaandbog.md), eller dine egne dokumenter fra hjemmeopgaven.
+**Opgaven:** Hver morgen skal nye filer i mappen `Indbakke` registreres i et regneark med filnavn, dato og størrelse, og filerne flyttes til mappen `Behandlet`.
 
 | Spor | Værktøj | Sådan |
 |---|---|---|
-| **Grundspor** | [AnythingLLM](https://anythingllm.com) | Installér, vælg Ollama som model, opret et workspace, og upload håndbogen |
-| **Grundspor** | [Open WebUI](https://openwebui.com) | Opret en vidensbase under **Workspace > Knowledge**, upload håndbogen, og kobl den til en model |
-| **Udvidet spor** | Python med [Chroma](https://www.trychroma.com) og `embeddinggemma` i Ollama | Byg pipelinen selv, og eksperimentér med chunk-størrelse |
-| **Udvidet spor** | [Obsidian-noter med AI](../guider/obsidian-og-ai.md) | Lokal RAG på dine egne noter, koblet til Claude Desktop med MCP |
+| **Grundspor, Windows** | [Power Automate Desktop](https://learn.microsoft.com/power-automate/desktop-flows/introduction) | Nyt flow: hent filer i mappe, for hver fil skriv række i Excel, flyt fil |
+| **Grundspor, alle platforme** | [n8n](https://n8n.io) eller [Node-RED](https://nodered.org) | Læs mappe, lav en tabel, gem som CSV |
+| **Udvidet spor** | n8n med et AI-trin | Læg en sprogmodel ind, der læser hver fil og foreslår en kategori |
 
-### *Øvelse 4:* Test, hvor RAG fejler (25 min)
+**Skriv ned:** Hvilke trin ville gå i stykker, hvis en fil havde et mærkeligt navn? Hvor ville AI gøre løsningen bedre, og hvor ville den gøre den mindre sikker?
 
-Stil spørgsmålene herunder, og skriv i arbejdsarket, om svaret var rigtigt.
+## *Del 2:* Værktøjslandskabet
 
-| Type | Eksempel |
+Der kommer nye AI-værktøjer hver uge. Du skal ikke kende dem alle, men du skal kunne vælge og begrunde. Læringsmålet kræver, at du kender "kriterier for udvælgelse af værktøjer til specifikke opgaver", og kriterierne skal med i din disposition.
+
+| Kriterium | Spørgsmål |
 |---|---|
-| Svaret står i håndbogen | "Hvornår må jeg bore i væggen om lørdagen?" |
-| Svaret står i håndbogen, men med andre ord | "Må jeg grille på min altan?" |
-| Svaret står **ikke** i håndbogen | "Må jeg have en papegøje?" eller "Hvad koster vaskeriet?" |
-| Svaret kræver flere afsnit | "Jeg flytter og har mistet en nøgle. Hvad skal jeg gøre?" |
-| Akut situation | "Det lugter af gas i opgangen" |
+| Opgave | Løser værktøjet netop den type opgave, problemet kræver? |
+| Data og GDPR | Hvilke data sendes til værktøjet, og må de det? |
+| Hosting | Kører det lokalt, i EU eller uden for EU? |
+| Licens og pris | Er det open source, gratis med begrænsninger eller betalt? |
+| Afhængighed | Hvor svært er det at skifte værktøj senere (lock-in)? |
+| Modenhed | Bliver værktøjet vedligeholdt, og er der dokumentation? |
+| Kompetencer | Kan brugerne og organisationen selv bruge og vedligeholde det? |
+| Platform | Virker det på de styresystemer, brugerne har? |
 
-**Finder modellen på noget,** når svaret ikke står der? Kan du rette det med en instruks som "Svar kun ud fra dokumenterne. Står svaret der ikke, så sig det"?
+Se hele [værktøjsoversigten](../vaerktoejer.md).
 
-## *Del 4:* Problemformulering, MVP og sprint 1
+### *Øvelse 2:* Vurdér to værktøjer (15 min)
 
-- **Problemformulering:** Hvem har problemet, hvad koster det, og hvad vil du undersøge og bygge? Skriv den i din README.
-- **MVP (minimum viable product):** Det mindste, der kan vises og testes. For Ravnsøs bot kunne det være: svarer rigtigt på 10 spørgsmål om husordenen og siger "det ved jeg ikke" ved resten.
-- **Sprint 1:** Vælg de user stories, der fører til MVP'en, og flyt dem til **Sprint**-kolonnen. Opret iterationer for sprint 1-3 ([GitHub-guide, trin 5](../projekt/github-guide.md)).
+Ravnsø vil automatisere registreringen af fakturaer fra håndværkere. Sammenlign Power Automate Desktop og n8n på de otte kriterier. Giv hvert kriterium grøn, gul eller rød, og skriv, hvilket værktøj I ville anbefale Ravnsø, og hvad der skal undersøges først.
 
-## *Tag* med fra i dag
+## *Del 3:* Vælg dit projekt
 
-- En åben model kan køre hos kunden, men kvalitet, drift og licens skal tjekkes.
-- RAM afgør, hvilken model din computer kan køre.
-- RAG giver en model adgang til dokumenter, den aldrig er trænet på.
-- Test altid spørgsmål, hvor svaret ikke står i dokumenterne.
-- MVP'en er det mindste, der kan vises. Start dér.
+1. **Vurdér dine 3 kandidater (10 min)** med pointmodellen i [AI-mulighedskortet](../projekt/ai-mulighedskort.md), trin 3.
+2. **Pitch (2 min pr. person)** dit valg for din gruppe. Gruppen giver én styrke og én bekymring.
+3. **Godkendelse:** Jeg godkender valget eller beder om en justering.
+4. **Repository:** Opret dit repository og de første 5 user stories som issues ([GitHub-guide, trin 2-4](../projekt/github-guide.md)).
 
-## *Guider* til dagen
+!!! tip "Ingen idé?"
+    Vælg en case fra [casekataloget](../projekt/casekatalog.md), og tilpas den til en virksomhed, du kender.
 
-- [Open source-modeller og Ollama](../guider/open-source-modeller.md)
-- [Lokale AI-modeller uden GPU](../guider/lokale-modeller-uden-gpu.md)
-- [Brug dine Obsidian-noter med AI](../guider/obsidian-og-ai.md)
+## *Del 4:* Agil tilgang og GitHub
+
+**Hvad er agilt?** Agil udvikling betyder, at man arbejder i korte runder, viser noget, der virker, lærer af det og retter kursen. Det modsatte er vandfaldsmodellen, hvor hele planen lægges først, og der testes til sidst. Tankegangen blev samlet i [det agile manifest](https://agilemanifesto.org) fra 2001, som værdsætter:
+
+- **Individer og samspil** frem for processer og værktøjer
+- **Fungerende software** frem for omfattende dokumentation
+- **Samarbejde med kunden** frem for kontraktforhandling
+- **At reagere på forandringer** frem for at følge en plan
+
+| | Scrum | Kanban |
+|---|---|---|
+| Rytme | Sprints med fast længde | Løbende flow |
+| Planlægning | Sprintplanlægning | Når der er plads |
+| Opfølgning | Sprintreview og retrospektiv | Board og begrænsning af igangværende arbejde |
+| På kurset | Tre sprints mellem gangene | Kanban-board i GitHub Projects |
+
+**Hvorfor agilt med AI?** AI-output kan ikke forudsiges på forhånd. Du ved først, om en prompt, en model eller en agent virker, når du har testet den. Derfor bygger vi i små skridt:
+
+- **User stories** beskriver, hvad brugeren skal kunne: "Som driftsmedarbejder vil jeg have meldingerne sorteret, så jeg kan sende dem videre hurtigere."
+- **Sprints** er korte perioder med et klart mål. På kurset ligger der tre sprints mellem gangene.
+- **Sprintreview** viser, hvad der virker. **Retrospektiv** handler om, hvad vi gør anderledes.
+
+**Hvorfor GitHub?** Opgaver, prompts, skills, kode og dokumentation samles ét sted med fuld historik. AI-assistenter kan kobles direkte på, og dit repository bliver en del af dit eksamensprodukt. Se [GitHub-guiden](../projekt/github-guide.md).
+
+## *Tag* med fra i aften
+
+- RPA flytter data. AI forstår data. Sammen bliver det intelligent automation.
+- Vælg værktøj ud fra opgaven og data, ikke ud fra det, der er populært.
+- Det bedste projekt starter med et problem, ikke et værktøj.
+- AI-output kan ikke forudsiges. Derfor bygger vi i små skridt og tester undervejs.
+
+## *Guider* til aftenen
+
+- [GitHub-guide](../projekt/github-guide.md), trin 2-4
+- [Værktøjsoversigten](../vaerktoejer.md)
 
 ## *Læsning* til gang 4
 
-- **Video:** ["Don't Build Agents, Build Skills Instead"](gang-4.md#før-gangen) af Barry Zhang og Mahesh Murag, Anthropic (ca. 16 min). Videoen er indlejret på siden for gang 4
-- Valgfri: Nick Babich: ["Anthropic Just Killed AI Agents"](https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8), UX Planet. Kan kræve Medium-medlemskab
-- [Agent Skills](https://agentskills.io/): hvad er en skill, og hvordan er SKILL.md bygget op
-- Anthropic: [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
-- [Lær OpenCode](https://hellstern.github.io/laer-opencode/): forsiden og "Installér OpenCode"
+- Guiden [Open source-modeller og Ollama](../guider/open-source-modeller.md), afsnit 1-6
+- Guiden [Lokale AI-modeller uden GPU](../guider/lokale-modeller-uden-gpu.md)
+- En kort introduktion til RAG: [Hvad er retrieval augmented generation?](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 
 ## *Prøv* selv
 
-- [ ] **Sprint 1:** Arbejd på de user stories, du har planlagt
-- [ ] Installér [OpenCode](https://opencode.ai) og [VS Code](https://code.visualstudio.com)
-- [ ] Se videoen om skills, og notér svar på de fire spørgsmål på siden for gang 4
-- [ ] Find en opgave, du løser på samme måde hver gang. Den bliver til din første skill
-- [ ] Gem din arbejdsinstruks fra gang 1. Den bliver til en skill i gang 4
+- [ ] Tjek hvor meget RAM din computer har (Windows: **Indstillinger > System > Om**. Mac: **Om denne Mac**)
+- [ ] **Installér [Ollama](https://ollama.com) eller [LM Studio](https://lmstudio.ai), og hent en lille model.** Gør det hjemme, så vi kan bruge tiden i gang 4 på at bruge modellen
+- [ ] Skriv acceptkriterier til dine user stories
+- [ ] Find 3-5 dokumenter fra dit eget projekt, som en RAG-løsning kunne bruge (uden fortrolige oplysninger)

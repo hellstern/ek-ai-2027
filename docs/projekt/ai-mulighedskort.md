@@ -1,8 +1,8 @@
 # AI-mulighedskort: Find dit projekt
 
 **Kursus:** Anvendelse af kunstig intelligens (Vf26)  
-**Bruges:** Gang 1 (idéworkshop, ca. 45 min) og som hjemmeopgave frem til gang 2  
-**Mål:** Hver studerende kommer til gang 2 med 3 kandidater til et projekt
+**Bruges:** Gang 1 (idéworkshop, ca. 30 min), som hjemmeopgave frem til gang 3 og til projektvalget i gang 3  
+**Mål:** Hver studerende kommer til gang 3 med 3 kandidater til et projekt
 
 [Hent udfyldbart arbejdsark (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
 
@@ -14,9 +14,10 @@
 | Hvornår | Hvad | Resultat |
 |---|---|---|
 | Gang 1 | Trin 1 og 2: Find tidsrøvere og match dem med AI-teknikker | En første liste med idéer |
-| Mellem gang 1 og 2 | Før tidsrøver-log i en uge | 3 kandidater |
-| Gang 2 | Trin 3: Vurdér kandidaterne og pitch dit valg | Ét godkendt problem |
-| Gang 3 | Problemformulering og MVP på Kanban-boardet | Klar til sprint 1 |
+| Mellem gang 1 og 2 | Før tidsrøver-log i en uge | Dine bedste idéer |
+| Gang 2 | Del idéerne i grupper, og regn på værdien af én | 3 kandidater |
+| Gang 3 | Trin 3: Vurdér kandidaterne og pitch dit valg | Ét godkendt problem |
+| Gang 4 | Problemformulering og MVP på Kanban-boardet | Klar til sprint 1 |
 
 ---
 
@@ -55,21 +56,21 @@ Hold dine tidsrøvere op mod kortet herunder. Kig på kendetegnet i første kolo
 | Kendetegn ved opgaven | AI-teknik | Eksempel | Kursusgang |
 |---|---|---|---|
 | Du skriver eller omskriver tekst, der ligner tidligere tekster | Prompting | Svar på standardmails, omskrivning til et andet sprog eller niveau | 1 |
-| Du gør det samme på den samme måde hver gang og vil have det gjort ens | SKILL-fil | Referat i fast struktur, tilbud ud fra skabelon | 4 |
-| Du klikker dig gennem de samme skærmbilleder og flytter data mellem systemer | RPA | Fakturadata fra PDF til regneark, oprettelse af kunder i flere systemer | 2 |
+| Du gør det samme på den samme måde hver gang og vil have det gjort ens | SKILL-fil | Referat i fast struktur, tilbud ud fra skabelon | 5 |
+| Du klikker dig gennem de samme skærmbilleder og flytter data mellem systemer | RPA | Fakturadata fra PDF til regneark, oprettelse af kunder i flere systemer | 3 |
 | Du vil forudsige eller kategorisere noget ud fra historiske data | Machine Learning | Kundeafgang, salgsprognose, sortering af billeder | 2 |
-| Svaret findes i dokumenter, men det tager tid at finde det | RAG | FAQ-bot på håndbog, søgning i kontrakter eller procedurer | 3 |
-| Data må ikke forlade virksomheden | Open source og lokale modeller | Lokal assistent på fortrolige dokumenter | 3 |
-| Opgaven har flere trin, hvor der skal træffes små beslutninger undervejs | Agenter | Læs henvendelse, slå op, skriv svar, opret opgave | 4 |
-| Du mangler et lille værktøj eller en lille app | Vibe coding | Registrering af udstyr, booking, simpel beregner | 5 |
-| AI'en skal kunne slå op i eller arbejde med et af virksomhedens systemer | MCP | Ordrestatus fra database, opslag i filer eller kalender | 5 |
-| Virksomheden mangler overblik og regler for brug af AI | AI-parathed og AI-politik | Kortlægning af AI-brug, udkast til AI-politik | 6 |
+| Svaret findes i dokumenter, men det tager tid at finde det | RAG | FAQ-bot på håndbog, søgning i kontrakter eller procedurer | 4 |
+| Data må ikke forlade virksomheden | Open source og lokale modeller | Lokal assistent på fortrolige dokumenter | 4 |
+| Opgaven har flere trin, hvor der skal træffes små beslutninger undervejs | Agenter | Læs henvendelse, slå op, skriv svar, opret opgave | 5 |
+| Du mangler et lille værktøj eller en lille app | Vibe coding | Registrering af udstyr, booking, simpel beregner | 6 |
+| AI'en skal kunne slå op i eller arbejde med et af virksomhedens systemer | MCP | Ordrestatus fra database, opslag i filer eller kalender | 6 |
+| Virksomheden mangler overblik og regler for brug af AI | AI-parathed og AI-politik | Kortlægning af AI-brug, udkast til AI-politik | 7 |
 
 Skriv AI-teknikken ud for hver tidsrøver i din log. Strege de opgaver ud, hvor AI ikke giver mening, fx fordi opgaven kræver fysisk arbejde eller sker for sjældent.
 
 ---
 
-## Trin 3: Vurdér dine kandidater (gang 2)
+## Trin 3: Vurdér dine kandidater (gang 3)
 
 Giv hver af dine 3 kandidater point fra 1 til 3 på kriterierne herunder. Vælg den kandidat med flest point, med mindre der er en rød lampe (se næste afsnit).
 
@@ -121,9 +122,9 @@ Tal med mig, før du vælger et projekt, hvis et af disse punkter gælder:
 
 ---
 
-## Hjemmeopgave til gang 2
+## Hjemmeopgave til gang 2 og 3
 
-1. Før tidsrøver-loggen i din arbejdsuge.
-2. Vælg 3 kandidater og skriv AI-teknikken ud for hver.
-3. Forbered en pitch på 2 minutter: Hvad er problemet, hvem har det, og hvordan kan AI hjælpe?
+1. Før tidsrøver-loggen i din arbejdsuge, og tag dine tre bedste idéer med til gang 2.
+2. Vælg 3 kandidater efter gang 2, og skriv AI-teknikken ud for hver.
+3. Forbered til gang 3 en pitch på 2 minutter: Hvad er problemet, hvem har det, og hvordan kan AI hjælpe?
 4. Kan du ikke finde 3 kandidater, så vælg en eller flere fra casekataloget og tilpas dem.

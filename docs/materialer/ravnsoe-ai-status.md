@@ -1,8 +1,8 @@
 # *Ravnsø:* sådan bruger vi AI i dag
 
-Materiale til gang 6: risikoklassifikation, AI-parathed og AI-politik.
+Materiale til gang 7: risikoklassifikation, AI-parathed og AI-politik.
 
-Ravnsø Boligservice A/S er en fiktiv virksomhed. I kender den fra øvelserne i gang 1-5. Alle personer, beboere og leverandører er opdigtede.
+Ravnsø Boligservice A/S er en fiktiv virksomhed. I kender den fra øvelserne i gang 1-6. Alle personer, beboere og leverandører er opdigtede.
 
 ## Kunden kort
 

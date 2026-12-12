@@ -1,6 +1,6 @@
 # *Ravnsø:* beboerhåndbog
 
-**Fiktivt dokument til RAG-øvelsen i gang 3.** Ravnsø Boligservice A/S, afdelingerne Engvej, Kildeparken og Søndervang. Alle oplysninger er opdigtede.
+**Fiktivt dokument til RAG-øvelsen i gang 4.** Ravnsø Boligservice A/S, afdelingerne Engvej, Kildeparken og Søndervang. Alle oplysninger er opdigtede.
 
 Hent filen som tekst: højreklik på [ravnsoe-beboerhaandbog.md](ravnsoe-beboerhaandbog.md) og gem den, eller kopiér teksten herunder ind i et dokument.
 

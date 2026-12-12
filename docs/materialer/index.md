@@ -4,24 +4,24 @@ Datasæt, skabeloner og kundemateriale til øvelserne. Alle virksomheder, person
 
 ## *Kursets* gennemgående case
 
-[Ravnsø Boligservice A/S](ravnsoe.md) er en fiktiv boligorganisation, som går igen i øvelserne fra gang 1 til 6. Ved at arbejde med samme kunde kan du se, hvordan prompting, machine learning, RAG, skills, agenter, vibe coding og AI-politik løser forskellige dele af samme virksomheds problemer.
+[Ravnsø Boligservice A/S](ravnsoe.md) er en fiktiv boligorganisation, som går igen i øvelserne fra gang 1 til 8. Ved at arbejde med samme kunde kan du se, hvordan prompting, machine learning, RAG, skills, agenter, vibe coding og AI-politik løser forskellige dele af samme virksomheds problemer.
 
 ## *Filer*
 
 | Fil | Indhold | Bruges i |
 |---|---|---|
-| [ravnsoe-fejlmeldinger-a.txt](ravnsoe-fejlmeldinger-a.txt) | 12 fejlmeldinger fra beboere, sæt A | Gang 1 og 3 |
+| [ravnsoe-fejlmeldinger-a.txt](ravnsoe-fejlmeldinger-a.txt) | 12 fejlmeldinger fra beboere, sæt A | Gang 1 |
 | [ravnsoe-fejlmeldinger-b.txt](ravnsoe-fejlmeldinger-b.txt) | 6 nye fejlmeldinger, sæt B | Gang 1 |
-| [Driftens regler](ravnsoe-driftens-regler.md) | Kategorier, hast og særlige regler for fejlmeldinger | Gang 1, 4 og 6 |
+| [Driftens regler](ravnsoe-driftens-regler.md) | Kategorier, hast og særlige regler for fejlmeldinger | Gang 1, 5 og 8 |
 | [ravnsoe-meldinger-nye.txt](ravnsoe-meldinger-nye.txt) | 20 nye meldinger, sæt C, hver om én ting | Gang 2 |
 | [ravnsoe-meldinger-maerkede.csv](ravnsoe-meldinger-maerkede.csv) | 240 meldinger, som driften har sat kategori på. Træningsdata | Gang 2 |
 | [byens-cykler-udlejning.csv](byens-cykler-udlejning.csv) | To års cykeludlejning med vejr og ugedag. Fiktiv | Gang 2 |
 | [forudsig-cykler.py](forudsig-cykler.py) | Python-program, der træner og tester to modeller på cykeldata | Gang 2 |
 | [ravnsoe-medarbejdere.csv](ravnsoe-medarbejdere.csv) | Medarbejdere, brug af app og spørgeskemasvar | Gang 2 (udvidet spor) |
 | [ravnsoe-aktive-pr-maaned.csv](ravnsoe-aktive-pr-maaned.csv) | Aktive brugere pr. måned | Gang 2 (udvidet spor) |
-| [Ravnsøs beboerhåndbog](ravnsoe-beboerhaandbog.md) | Husorden, vaskeri, affald og fejlmeldinger. Til RAG | Gang 3 |
-| [ravnsoe-drift.zip](ravnsoe-drift.zip) | Skabelon til en agentfil i OpenCode (pak ud til `ravnsoe-drift.md`) | Gang 4 og 6 |
-| [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md) | Kundens AI-brug, hændelser og fakta | Gang 6 |
+| [Ravnsøs beboerhåndbog](ravnsoe-beboerhaandbog.md) | Husorden, vaskeri, affald og fejlmeldinger. Til RAG | Gang 4 |
+| [ravnsoe-drift.zip](ravnsoe-drift.zip) | Skabelon til en agentfil i OpenCode (pak ud til `ravnsoe-drift.md`) | Gang 8 |
+| [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md) | Kundens AI-brug, hændelser og fakta | Gang 7 |
 
 Højreklik og vælg **Gem link som**, hvis en fil åbner i browseren i stedet for at blive hentet.
 

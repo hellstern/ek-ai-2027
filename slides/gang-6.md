@@ -9,71 +9,79 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 6
 <!-- _class: forside -->
 <!-- _paginate: false -->
 
-# *Gang 6:* AI Act, AI-politik og sikkerhed
+# *Gang 6:* Vibe coding og MCP
 
-## Ansvarlig anvendelse i praksis
+## Byg små værktøjer, og kobl AI til data
 
 ---
 
-## *Dagens* program
+<style scoped>
+table { font-size: 0.74em; }
+</style>
+
+## *Aftenens* program
 
 | Tid | Indhold |
 |---|---|
-| 09:00 | Sprintreview, produktet fryses |
-| 09:45 | AI-forordningen og klassifikation |
-| 10:55 | AI-parathed |
-| 11:30 | Frokost |
-| 12:15 | AI-politik og stresstest |
-| 13:25 | AI-sikkerhed, agentkort og stresstest |
-| 14:30 | Risikoafsnit og disposition |
+| 17:00 | Check-in |
+| 17:10 | Vibe coding |
+| 17:25 | Øvelse 1: Skriv testene først |
+| 17:40 | Øvelse 2: Byg flyttesynet |
+| 18:15 | Øvelse 3: Byt app, og test den |
+| 18:35 | Pause med mad |
+| 19:05 | Øvelse 4: Svaret til kunden |
+| 19:20 | MCP |
+| 19:40 | Øvelse 5: Kobl en MCP-server på |
+| 20:15 | Projektværksted |
+| 20:45 | Opsamling og hjemmeopgave |
 
 ---
 
-## *AI-forordningen* regulerer efter risiko
+## *Ali* vil have en app på en eftermiddag
 
-- Forbudt praksis
-- Højrisiko: fx ansættelse og uddannelse
-- Transparenskrav: fx chatbots og deepfakes
-- Minimal risiko: resten
-- Alle skal understøtte medarbejdernes AI-færdigheder
+- Flyttesyn på papir i dag
+- Fem rum, fire punkter, tre vurderinger
+- Opsummering, der kan sættes i en mail
+- Skal virke på en telefon
 
 ---
 
-## *Højrisiko* er udskudt
+## *Testen* skrives før appen
 
-| Dato | Hvad |
+1. Skriv forventet resultat for test 1-4
+2. Byg med en prompt, og ret én ting ad gangen
+3. Byt app med et andet par
+4. Den, der har bygget, er den dårligste til at teste
+
+---
+
+## *En prototype* er ikke en løsning
+
+- Login og adgang
+- Rigtige data og GDPR
+- Drift, backup og fejlretning
+- En ejer, når konsulenten er gået
+
+---
+
+## *MCP* er stikkontakten mellem AI og systemer
+
+| Begreb | Eksempel |
 |---|---|
-| 2. december 2027 | Selvstændige højrisiko-systemer |
-| 2. august 2028 | Højrisiko-AI i produkter |
+| Host | Claude Desktop, OpenCode |
+| Server | Filsystem, GitHub, database |
+| Værktøjer | `opret_issue`, `læs_fil` |
 
-Kilde: EU's Digital Omnibus om AI, endeligt vedtaget sommeren 2026
-
----
-
-## *Parathed* måles på fire dimensioner
-
-- Teknologier, aktiviteter, grænser og mål
-- Hver scores nu og i fremtiden, 0-4
-- Et tal uden begrundelse tæller ikke
-- Selvvurdering: siger også noget om dem, der scorer
+Start altid med læseadgang
 
 ---
 
-## *En AI-politik* passer på én side
+## *Sprint 1* slutter i gang 8
 
-- Skriv, hvad man må, før hvad man ikke må
-- Brug navne, ikke "kontakt IT"
-- Trafiklys: grøn, gul og rød data
-- Test den med rigtige situationer
-
----
-
-## *En regel* er et ønske, en rettighed er en grænse
-
-- Prompt injection i data, mails og meldinger
-- Agenter med for mange rettigheder
-- Datalæk gennem delte samtaler
-- Det, agenten aldrig må, skal den ikke have adgang til
+- Hvad mangler du for at nå MVP'en?
+- Kan dit projekt bruge en app eller MCP?
+- Sprintreview er online, så øv dig i at dele skærm
+- Du skal kunne forklare, hvad din løsning gør
 
 ---
 
@@ -81,7 +89,7 @@ Kilde: EU's Digital Omnibus om AI, endeligt vedtaget sommeren 2026
 
 # *Til* næste gang
 
-- Ret vigtige fund fra stresstesten
-- Skriv første udkast til disposition
-- Forbered oplæg på 7-8 minutter med demo
-- Læs om eksamen igen
+- Sprint 1: Kom så tæt på MVP'en som muligt
+- Øvelse 6 herover: byg videre med Claude Code, Obsidian eller din egen MCP-server
+- Find ud af, om din arbejdsplads har en AI-politik
+- Tjek, at du kan deltage online: kamera, mikrofon og skærmdeling

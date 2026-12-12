@@ -1,7 +1,7 @@
 # Casekatalog: Projektforslag til eksamensprojektet
 
 **Kursus:** Anvendelse af kunstig intelligens (Vf26)  
-**Bruges:** Gang 1 og 2, som sikkerhedsnet for studerende, der ikke selv finder et problem  
+**Bruges:** Gang 1-3, som sikkerhedsnet for studerende, der ikke selv finder et problem  
 **Eksamensform:** A.7 Mundtlig prøve kombineret med et praktisk produkt og en disposition
 
 ## Sådan bruges kataloget
@@ -13,22 +13,22 @@ Regler for brug af en case:
 - Du skal tilpasse casen til en konkret (gerne fiktiv) virksomhed med navn, branche og brugere.
 - Du skal bruge fiktive eller anonymiserede data. Brug aldrig rigtige persondata i projektet.
 - Flere studerende må gerne vælge samme case, men produkterne skal være forskellige.
-- Casen skal godkendes af mig i gang 2, ligesom egne problemer.
+- Casen skal godkendes af mig i gang 3, ligesom egne problemer.
 
 ## Oversigt
 
 | Nr. | Case | Primær AI-teknik | Sværhed | Gang med mest fokus |
 |---|---|---|---|---|
-| 1 | FAQ-bot på personalehåndbogen | RAG | Let | 3 |
-| 2 | Sortering af kundehenvendelser | LLM-klassifikation og automatisering | Let til middel | 1, 2, 4 |
-| 3 | Fakturadata til regneark | RPA og AI-udtræk | Middel | 2 |
-| 4 | Mødereferat og opgaveliste | Prompting og SKILL-fil | Let | 1, 4 |
-| 5 | Tilbudsskriver | Agent og SKILL-fil | Middel | 4 |
+| 1 | FAQ-bot på personalehåndbogen | RAG | Let | 4 |
+| 2 | Sortering af kundehenvendelser | LLM-klassifikation og automatisering | Let til middel | 1, 3, 5 |
+| 3 | Fakturadata til regneark | RPA og AI-udtræk | Middel | 3 |
+| 4 | Mødereferat og opgaveliste | Prompting og SKILL-fil | Let | 1, 5 |
+| 5 | Tilbudsskriver | Agent og SKILL-fil | Middel | 5 |
 | 6 | Forudsigelse af kundeafgang | Machine Learning | Middel | 2 |
 | 7 | Kvalitetskontrol med billedgenkendelse | Machine Learning (billeder) | Let | 2 |
-| 8 | Lille intern app med AI-funktion | Vibe coding | Middel | 5 |
-| 9 | Ordreassistent med adgang til data | MCP | Middel til svær | 5 |
-| 10 | AI-screening af virksomhedens AI-brug | Prompting, vibe coding og AI Act | Middel | 6 |
+| 8 | Lille intern app med AI-funktion | Vibe coding | Middel | 6 |
+| 9 | Ordreassistent med adgang til data | MCP | Middel til svær | 6 |
+| 10 | AI-screening af virksomhedens AI-brug | Prompting, vibe coding og AI Act | Middel | 7 |
 
 ---
 
@@ -42,7 +42,7 @@ Regler for brug af en case:
 - **MVP:** En chatbot, der svarer korrekt på 10 typiske spørgsmål og henviser til afsnittet i håndbogen.
 - **Data:** En fiktiv personalehåndbog på 10-20 sider (kan genereres med en LLM).
 - **Faldgruber:** Botten finder på svar, når håndbogen ikke dækker spørgsmålet. Test derfor også spørgsmål, der ikke kan besvares.
-- **Kobling til kurset:** Gang 3 (open source og RAG), gang 6 (datasikkerhed ved lokal drift).
+- **Kobling til kurset:** Gang 4 (open source og RAG), gang 7 (datasikkerhed ved lokal drift).
 
 ## Case 2: Sortering af kundehenvendelser
 
@@ -54,7 +54,7 @@ Regler for brug af en case:
 - **MVP:** 20 testmails bliver sorteret i 4-5 kategorier, og træfsikkerheden måles.
 - **Data:** 20-50 fiktive kundemails.
 - **Faldgruber:** Uklare kategorier giver dårlig træfsikkerhed. Definer kategorierne skarpt, før der bygges.
-- **Kobling til kurset:** Gang 1 (prompting), gang 2 (automatisering), gang 4 (agenter).
+- **Kobling til kurset:** Gang 1 (prompting), gang 3 (automatisering), gang 5 (agenter).
 
 ## Case 3: Fakturadata til regneark
 
@@ -66,7 +66,7 @@ Regler for brug af en case:
 - **MVP:** 10 fakturaer i forskellige layouts bliver aflæst, og fejlene registreres.
 - **Data:** 10-20 fiktive fakturaer i forskellige formater.
 - **Faldgruber:** Fejl i beløb er dyre. Løsningen skal vise, hvordan et menneske kontrollerer resultatet.
-- **Kobling til kurset:** Gang 2 (RPA), gang 6 (ansvar og kontrol).
+- **Kobling til kurset:** Gang 3 (RPA), gang 7 (ansvar og kontrol).
 
 ## Case 4: Mødereferat og opgaveliste
 
@@ -78,7 +78,7 @@ Regler for brug af en case:
 - **MVP:** Tre forskellige transskriptioner giver referater i samme struktur.
 - **Data:** Fiktive mødetransskriptioner (kan optages i gruppen).
 - **Faldgruber:** Optagelse af møder kræver samtykke. Det skal adresseres i løsningen.
-- **Kobling til kurset:** Gang 1 (prompting), gang 4 (SKILL-filer), gang 6 (GDPR).
+- **Kobling til kurset:** Gang 1 (prompting), gang 5 (SKILL-filer), gang 7 (GDPR).
 
 ## Case 5: Tilbudsskriver
 
@@ -90,7 +90,7 @@ Regler for brug af en case:
 - **MVP:** Tre kundeforespørgsler bliver til tre korrekte tilbud med rigtige priser.
 - **Data:** Fiktiv prisliste, skabelon og kundeforespørgsler.
 - **Faldgruber:** LLM'er regner forkert. Beregninger bør laves af et script og ikke af modellen.
-- **Kobling til kurset:** Gang 4 (agenter og SKILL-filer).
+- **Kobling til kurset:** Gang 5 (agenter og SKILL-filer).
 
 ## Case 6: Forudsigelse af kundeafgang
 
@@ -114,7 +114,7 @@ Regler for brug af en case:
 - **MVP:** En model, der skelner mellem "OK" og "fejl" på nye billeder, med en målt træfsikkerhed.
 - **Data:** 50-100 egne billeder af en genstand (fx skruer, kiks, æbler).
 - **Faldgruber:** Modellen lærer baggrunden i stedet for genstanden, hvis billederne er taget forskellige steder.
-- **Kobling til kurset:** Gang 2 (Machine Learning), gang 5 (vibe coding, udvidet spor).
+- **Kobling til kurset:** Gang 2 (Machine Learning), gang 6 (vibe coding, udvidet spor).
 
 ## Case 8: Lille intern app med AI-funktion
 
@@ -126,7 +126,7 @@ Regler for brug af en case:
 - **MVP:** En fungerende app med 3 user stories implementeret og testet.
 - **Data:** Fiktive registreringer.
 - **Faldgruber:** Koden virker, men ingen forstår den. Den studerende skal kunne forklare arkitekturen og vise test.
-- **Kobling til kurset:** Gang 5 (vibe coding), agil tilgang gennem hele forløbet.
+- **Kobling til kurset:** Gang 6 (vibe coding), agil tilgang gennem hele forløbet.
 
 ## Case 9: Ordreassistent med adgang til data
 
@@ -138,7 +138,7 @@ Regler for brug af en case:
 - **MVP:** Assistenten svarer korrekt på 10 spørgsmål om ordrer og nægter at ændre data.
 - **Data:** Fiktiv ordredatabase.
 - **Faldgruber:** Assistenten får for mange rettigheder. Giv den kun læseadgang, og test prompt injection.
-- **Kobling til kurset:** Gang 5 (MCP), gang 6 (AI-sikkerhed).
+- **Kobling til kurset:** Gang 6 (MCP), gang 8 (AI-sikkerhed).
 
 ## Case 10: AI-screening af virksomhedens AI-brug
 
@@ -150,7 +150,7 @@ Regler for brug af en case:
 - **MVP:** Fem fiktive AI-anvendelser bliver vurderet og placeret i en risikoklasse med begrundelse.
 - **Data:** Fiktive beskrivelser af AI-brug i en virksomhed.
 - **Faldgruber:** Værktøjet må ikke fremstå som juridisk rådgivning. Det skal tydeligt være en første screening.
-- **Kobling til kurset:** Gang 6 (AI Act, AI-parathed og AI-politik).
+- **Kobling til kurset:** Gang 7 (AI Act, AI-parathed og AI-politik).
 
 ---
 

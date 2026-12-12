@@ -1,6 +1,6 @@
 # *Ravnsø:* driftens regler for fejlmeldinger
 
-Driftsleder Ali Sørensen (fiktiv) har skrevet reglerne ned, som driften bruger i dag. Reglerne bruges i gang 1 (arbejdsinstruks), gang 4 (skill) og gang 6 (agent). Alle personer og meldinger er fiktive.
+Driftsleder Ali Sørensen (fiktiv) har skrevet reglerne ned, som driften bruger i dag. Reglerne bruges i gang 1 (arbejdsinstruks), gang 5 (skill) og gang 8 (agent). Alle personer og meldinger er fiktive.
 
 ## Kategorier
 

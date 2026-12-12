@@ -137,7 +137,7 @@ Undertitel eller dit navn
 
 Forslag til brief: "Målgruppe: eksaminator og censor. Formål: at vise, at jeg kan omsætte AI-teori til en løsning på et konkret problem. Hovedbudskab: [én sætning om dit produkt]. Indhold: [stikord fra din disposition]. Omfang: 5 slides, højst 4 punkter pr. slide."
 
-**Prøveoplæg:** Hold oplægget for to medstuderende. Få én ros og ét konkret forslag. Gem præsentationen i dit repository. Du bruger den ved prøveeksamen i gang 7.
+**Prøveoplæg:** Hold oplægget for to medstuderende. Få én ros og ét konkret forslag. Gem præsentationen i dit repository. Du bruger den ved generalprøven i gang 11.
 
 ## Tjek din præsentation, før du viser den
 

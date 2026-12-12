@@ -9,81 +9,115 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 3
 <!-- _class: forside -->
 <!-- _paginate: false -->
 
-# *Gang 3:* Open source-modeller og RAG
+# *Gang 3:* RPA, værktøjsvalg og dit projekt
 
-## Lokal AI på egne dokumenter
+## Automatisering, kriterier og problemvalg
 
 ---
 
-## *Dagens* program
+<style scoped>
+table { font-size: 0.74em; }
+</style>
+
+## *Aftenens* program
 
 | Tid | Indhold |
 |---|---|
-| 09:15 | Open source-modeller og datasuverænitet |
-| 09:45 | Installér en model i makkerpar, og prøv den |
-| 11:05 | En gratis model er ikke en gratis løsning |
-| 11:30 | Frokost |
-| 12:15 | RAG, og byg en lokal RAG på Ravnsøs håndbog |
-| 13:20 | Test, hvor RAG fejler |
-| 13:55 | MVP og planlægning af sprint 1 |
+| 17:00 | Check-in |
+| 17:15 | RPA og intelligent automation |
+| 17:40 | Øvelse 1: Automatisér en kontoropgave |
+| 18:20 | Værktøjslandskabet |
+| 18:30 | Øvelse 2: Vurdér to værktøjer |
+| 18:45 | Pause med mad |
+| 19:15 | Problemklinik og pitch |
+| 20:00 | Agil tilgang og GitHub |
+| 20:20 | Repository og user stories |
+| 20:50 | Opsamling og hjemmeopgave |
 
 ---
 
-## *Åbne vægte* kan køre hos dig selv
+## *RPA* gør det samme hver gang
 
-- Lukket: du lejer adgang, data sendes ud
-- Åben: du henter modellen og kører den selv
-- Gode modeller, men typisk et skridt efter
-- Gratis model, men du betaler for drift
+- Klik, kopiér, indsæt, gem
+- Stabil, når systemerne ikke ændrer sig
+- AI tilføjer forståelse af tekst og dokumenter
+- Grundspor: Power Automate Desktop, n8n eller Node-RED
 
 ---
 
-## *RAM* afgør, hvad din computer kan
+## *Vælg værktøj* ud fra kriterier
 
-| Din computer | Start med |
+| Kriterium | Spørgsmål |
 |---|---|
-| 8 GB | `gemma3:4b` eller `llama3.2:3b` |
-| 16 GB | `llama3.1:8b` |
-| 32 GB eller mere | `gemma4:e4b` |
-
-Kilde: guiden Open source-modeller og Ollama, afsnit 16
-
----
-
-## *En gratis model* er ikke en gratis løsning
-
-- Godt: data må ikke forlade huset
-- Godt: simple opgaver i stort antal
-- Pas på: høje krav til kvalitet
-- Pas på: ingen til drift og opdatering
-- Pas på: licensen er ikke tjekket
+| Opgave | Løser det netop denne opgave? |
+| Data og hosting | Hvilke data sendes hvorhen? |
+| Licens og pris | Open source, gratis eller betalt? |
+| Afhængighed | Hvor svært er det at skifte? |
+| Kompetencer | Kan organisationen selv drive det? |
 
 ---
 
-## *RAG* giver modellen dine dokumenter
+## *Dit problem* skal kunne vises til eksamen
 
-1. Dokumenter deles op i bidder
-2. Bidderne gemmes som vektorer
-3. Spørgsmålet finder de relevante bidder
-4. Modellen svarer ud fra bidderne
-
----
-
-## *Test* hvor RAG fejler
-
-- Svaret står i dokumenterne
-- Svaret står **ikke** i dokumenterne
-- Svaret kræver flere afsnit
-- Akut situation: gaslugt i opgangen
+| Kriterium | Spørgsmål |
+|---|---|
+| Afgrænsning | Kan det løses på kurset? |
+| Data | Har du data, eller kan du lave fiktive? |
+| Produkt | Kan det vises live? |
+| Værdi | Gør det en forskel? |
 
 ---
 
-## *MVP* er det mindste, der kan testes
+## *Agilt:* planlæg lidt, byg lidt, lær meget
 
-- Skriv problemformuleringen i README
-- Definér din MVP
-- Opret Kanban-board med sprint 1-3
-- Flyt user stories til sprint 1
+- Arbejd i korte runder, og vis noget, der virker
+- Lær af hver runde, og ret kursen
+- Inddrag brugeren tidligt og ofte
+- Modsat vandfald: hele planen først, test til sidst
+
+---
+
+## *Det agile manifest* fra 2001
+
+Vi værdsætter ...
+
+- **Individer og samspil** frem for processer og værktøjer
+- **Fungerende software** frem for omfattende dokumentation
+- **Samarbejde med kunden** frem for kontraktforhandling
+- **At reagere på forandringer** frem for at følge en plan
+
+Kilde: agilemanifesto.org
+
+---
+
+## *Scrum og Kanban* er de mest brugte metoder
+
+| | Scrum | Kanban |
+|---|---|---|
+| Rytme | Sprints med fast længde | Løbende flow |
+| Planlægning | Sprintplanlægning | Når der er plads |
+| Opfølgning | Review og retrospektiv | Board og begrænsning af igangværende arbejde |
+| På kurset | Tre sprints | Kanban-board på GitHub |
+
+---
+
+## *Agilt på kurset:* AI-projekter bygges i små skridt
+
+- AI-output kan ikke forudsiges, så vi tester ofte
+- **User stories:** "Som ... vil jeg ..., så ..."
+- **Sprints:** tre sprints fra gang 4 til gang 11
+- **Sprintreview og retrospektiv** i gang 8 og 9
+- Kanban-boardet viser din proces til eksamen
+
+---
+
+## *GitHub* samler hele dit projekt ét sted
+
+- Opgaver som issues, Kanban-board i Projects
+- Prompts, skills og kode med fuld historik
+- AI-assistenter kan kobles direkte på
+- Bruges også af kontorfolk, ikke kun udviklere
+- Dit repository er en del af dit eksamensprodukt
 
 ---
 
@@ -91,7 +125,7 @@ Kilde: guiden Open source-modeller og Ollama, afsnit 16
 
 # *Til* næste gang
 
-- Sprint 1: arbejd på dine user stories
-- Installér OpenCode og VS Code
-- Gem din arbejdsinstruks fra gang 1
-- Læs om Agent Skills og agenter
+- Tjek hvor meget RAM din computer har (Windows: Indstillinger > System > Om
+- Installér Ollama eller LM Studio, og hent en lille model
+- Skriv acceptkriterier til dine user stories
+- Find 3-5 dokumenter fra dit eget projekt, som en RAG-løsning kunne bruge (uden fortrolige oplysninger)

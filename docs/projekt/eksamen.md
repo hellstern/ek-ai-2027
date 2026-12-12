@@ -47,11 +47,13 @@ Se den fulde [modulbeskrivelse](../studieordning/modulbeskrivelse.md).
 
 ## *Tidslinje*
 
-| Gang | Milepæl |
-|---|---|
-| 1 | Idéer til problem |
-| 2 | Problem godkendt, repository og user stories oprettet |
-| 3 | Problemformulering og MVP, start på sprint 1 |
-| 4-6 | Sprint 1-3 med review og retrospektiv |
-| 6 | Produktet fryses, første udkast til disposition |
-| 7 | Disposition færdig, prøveeksamen |
+| Gang | Dato | Milepæl |
+|---|---|---|
+| 1-2 | 25/1-1/2 | Idéer til problem og tidsrøver-log |
+| 3 | 8/2 | Problem godkendt, repository og user stories oprettet |
+| 4 | 15/2 | Problemformulering og MVP, start på sprint 1 |
+| 7 | 8/3 | Risikoklassifikation af dit projekt |
+| 8 | 15/3 | Sprintreview 1, testplan, start på sprint 2 |
+| 9 | 30/3 | Sprintreview 2, test og red-teaming, start på sprint 3 |
+| 10 | 5/4 | Feedback på disposition |
+| 11 | 12/4 | Produktet er færdigt. Generalprøve på eksamen |

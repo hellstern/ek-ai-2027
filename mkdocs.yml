@@ -64,12 +64,16 @@ nav:
   - Undervisningsgange:
       - gange/index.md
       - "Gang 1: AI og prompting": gange/gang-1.md
-      - "Gang 2: ML og RPA": gange/gang-2.md
-      - "Gang 3: Open source og RAG": gange/gang-3.md
-      - "Gang 4: Agenter og skills": gange/gang-4.md
-      - "Gang 5: Vibe coding og MCP": gange/gang-5.md
-      - "Gang 6: AI Act og sikkerhed": gange/gang-6.md
-      - "Gang 7: Opsamling og eksamen": gange/gang-7.md
+      - "Gang 2: Machine learning": gange/gang-2.md
+      - "Gang 3: RPA og projektvalg": gange/gang-3.md
+      - "Gang 4: Open source og RAG": gange/gang-4.md
+      - "Gang 5: Agenter og skills": gange/gang-5.md
+      - "Gang 6: Vibe coding og MCP": gange/gang-6.md
+      - "Gang 7: AI Act og AI-politik": gange/gang-7.md
+      - "Gang 8: Sikkerhed og test": gange/gang-8.md
+      - "Gang 9: Test i praksis": gange/gang-9.md
+      - "Gang 10: Formidling og disposition": gange/gang-10.md
+      - "Gang 11: Generalprøve": gange/gang-11.md
   - Projekt og eksamen:
       - projekt/eksamen.md
       - AI-mulighedskort: projekt/ai-mulighedskort.md

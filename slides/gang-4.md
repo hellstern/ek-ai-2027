@@ -9,133 +9,99 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 4
 <!-- _class: forside -->
 <!-- _paginate: false -->
 
-# *Gang 4:* Agenter og SKILL-filer
+# *Gang 4:* Open source-modeller og RAG
 
-## Fra prompt til skill, fra chat til agent
+## Lokal AI på egne dokumenter
 
 ---
 
-## *Dagens* program
+<style scoped>
+table { font-size: 0.74em; }
+</style>
+
+## *Aftenens* program
 
 | Tid | Indhold |
 |---|---|
-| 09:00 | Sprintreview og retrospektiv |
-| 09:45 | Byg skills, ikke agenter |
-| 10:05 | Sikkerhedstjek, byg og A/B-test en skill |
-| 11:30 | Frokost |
-| 12:15 | Er agenter døde? Fra chat til agent |
-| 12:40 | OpenCode og et agentteam |
-| 13:50 | Rettigheder, faktatjekker og fire ønsker |
+| 17:00 | Check-in |
+| 17:10 | Open source-modeller |
+| 17:30 | Øvelse 1: Få modellen til at køre |
+| 17:50 | Øvelse 2: Prøv den |
+| 18:15 | En gratis model er ikke en gratis løsning |
+| 18:30 | Pause med mad |
+| 19:00 | RAG |
+| 19:20 | Øvelse 3: Byg en lokal RAG |
+| 19:55 | Øvelse 4: Test, hvor RAG fejler |
+| 20:15 | Problemformulering, MVP og sprint 1 |
+| 20:50 | Opsamling og hjemmeopgave |
 
 ---
 
-## *Sprintreview:* vis det, der virker
+## *Åbne vægte* kan køre hos dig selv
 
-- Demo for en anden gruppe
-- Hvad blev færdigt, hvad blev ikke?
-- Retrospektiv: hvad gør vi anderledes?
-- Planlæg sprint 2
-
----
-
-## *Intelligens* uden ekspertise
-
-- Modellen kan ræsonnere om næsten alt
-- Den kender ikke jeres regler og skabeloner
-- Erfaren revisor eller matematisk geni til selvangivelsen?
-- Svaret: giv agenten ekspertisen, byg ikke en ny agent
-
-Kilde: Zhang og Murag, Anthropic, AI Engineer Code Summit 2025
+- Lukket: du lejer adgang, data sendes ud
+- Åben: du henter modellen og kører den selv
+- Gode modeller, men typisk et skridt efter
+- Gratis model, men du betaler for drift
 
 ---
 
-## *En skill* er en mappe med en SKILL.md
+## *RAM* afgør, hvad din computer kan
 
-- Navn og beskrivelse øverst
-- Instruktioner til én type opgave
-- Scripts, skabeloner og referencer kan følge med
-- Åben standard: Claude, OpenCode og mange flere
-
----
-
-## *En skill* læses i tre lag
-
-1. **Navn og beskrivelse:** læses altid
-2. **Instruktionerne:** når opgaven passer
-3. **Filerne:** når instruktionerne henviser til dem
-
-Beskrivelsen afgør, om skillen bliver brugt
-
----
-
-## *Lagmodellen:* skills er programmerne
-
-| Lag | Svarer til |
+| Din computer | Start med |
 |---|---|
-| Model | Processoren |
-| Agent-runtime | Styresystemet |
-| MCP | Forbindelserne til omverdenen |
-| Skills | Programmerne med ekspertise |
+| 8 GB | `gemma3:4b` eller `llama3.2:3b` |
+| 16 GB | `llama3.1:8b` |
+| 32 GB eller mere | `gemma4:e4b` |
+
+Kilde: guiden Open source-modeller og Ollama, afsnit 16
 
 ---
 
-## *Tjek* en fremmed skill før installation
+## *En gratis model* er ikke en gratis løsning
 
-- Hvilke scripts og kommandoer kører den?
-- Sender den data ud?
-- Ændrer den filer uden for sin mappe?
-- Står der skjulte instrukser?
-- Grøn, gul eller rød
+- Godt: data må ikke forlade huset
+- Godt: simple opgaver i stort antal
+- Pas på: høje krav til kvalitet
+- Pas på: ingen til drift og opdatering
+- Pas på: licensen er ikke tjekket
 
 ---
 
-## *A/B-test:* er skillen bedre end en prompt?
+## *RAG* giver modellen dine dokumenter
 
-| | A: Uden skill | B: Med skill |
+1. Dokumenter deles op i bidder
+2. Bidderne gemmes som vektorer
+3. Spørgsmålet finder de relevante bidder
+4. Modellen svarer ud fra bidderne
+
+---
+
+## *Test* hvor RAG fejler
+
+- Svaret står i dokumenterne
+- Svaret står **ikke** i dokumenterne
+- Svaret kræver flere afsnit
+- Akut situation: gaslugt i opgangen
+
+---
+
+## *MVP* er det mindste, der kan testes
+
+- Skriv problemformuleringen i README
+- Definér din MVP
+- Opret Kanban-board med sprint 1-3
+- Flyt user stories til sprint 1
+
+---
+
+## *Tre sprints* frem til eksamen
+
+| Sprint | Periode | Afsluttes med |
 |---|---|---|
-| Følger reglerne? | | |
-| Ens ved to kørsler? | | |
-| Antal rettelser | | |
-
-Test også, at skillen **ikke** bruges, når den ikke skal
-
----
-
-## *Er agenter døde?* Læs overskriften kritisk
-
-- Talen: byg skills, ikke nye agenter til hver opgave
-- Overskrifterne: "Anthropic Just Killed AI Agents"
-- Talerne arbejder for et firma, der sælger en agent-runtime
-- Agenter giver stadig mening ved opdeling, parallelt arbejde og forskellige rettigheder
-
----
-
-## *Vælg* det enkleste niveau
-
-| Niveau | Hvem bestemmer trinene? |
-|---|---|
-| LLM-kald | Ét trin, et menneske gør resten |
-| Workflow | Mennesker bestemmer faste trin |
-| Agent | Modellen vælger selv |
-
----
-
-## *Autonomitrappen*
-
-1. Foreslår
-2. Udarbejder et udkast
-3. Handler efter godkendelse
-4. Handler og giver besked
-5. Handler selv
-
----
-
-## *Rettigheder* er en del af designet
-
-- En agent er tekst: hvad den skal, og hvad den må
-- Hvert værktøj er en ny mulighed og en ny risiko
-- Henter websider og skriver filer: pas på
-- Et svar med kilder er ikke tjekket, før nogen åbner kilderne
+| 1 | 15/2-15/3 | Sprintreview online i gang 8 |
+| 2 | 15/3-30/3, påske | Sprintreview i gang 9 |
+| 3 | 30/3-12/4 | Generalprøve i gang 11 |
 
 ---
 
@@ -143,7 +109,8 @@ Test også, at skillen **ikke** bruges, når den ikke skal
 
 # *Til* næste gang
 
-- Sprint 2: arbejd på dine user stories
-- Installér GitHub Desktop, og opret konto på Lovable
-- Kortlæg data og systemer i din løsning
-- Læs guiden om vibe coding og om MCP
+- Sprint 1: Skriv problemformuleringen færdig, og arbejd på de user stories, du har planlagt
+- Installér OpenCode og VS Code hjemme
+- Se videoen om skills, og notér svar på de fire spørgsmål på siden for gang 5
+- Find en opgave, du løser på samme måde hver gang
+- Gem din arbejdsinstruks fra gang 1

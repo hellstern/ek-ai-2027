@@ -1,12 +1,12 @@
 # Avancerede skills: når én SKILL.md ikke er nok
 
 **Guide til kurset Anvendelse af kunstig intelligens · EK · Tue Hellstern**  
-Til dem, der vil videre efter gang 4
+Til dem, der vil videre efter gang 5
 
 !!! note "Om guiden"
     Guiden er oprindeligt lavet til et 8-ugers AI-forløb og er tilpasset dette kursus. Eksemplerne bruger fiktive virksomheder, bl.a. Ravnsø Boligservice A/S, som også er kursets gennemgående case.
 
-I gang 4 byggede I jeres første skill. Denne guide viser, hvad en skill ellers kan: scripts, skabeloner, arbejdsgange med tjekpunkter og skills, der arbejder sammen. Guiden viser også, hvordan I tester en skill, før I giver den til en kunde.
+I gang 5 byggede I jeres første skill. Denne guide viser, hvad en skill ellers kan: scripts, skabeloner, arbejdsgange med tjekpunkter og skills, der arbejder sammen. Guiden viser også, hvordan I tester en skill, før I giver den til en kunde.
 
 Brug guiden, hvis du bliver hurtigt færdig med øvelserne, eller som opslag senere i forløbet. Alt virker med en gratis Claude-konto, når **Code execution and file creation** er slået til, medmindre andet står.
 

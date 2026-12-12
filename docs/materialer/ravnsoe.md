@@ -20,10 +20,12 @@ Virksomheden, medarbejderne, beboerne og alle meldinger er opdigtede.
 |---|---|---|
 | 1 | Kan AI sortere vores fejlmeldinger? | Prompting, tre værktøjer, arbejdsinstruks |
 | 2 | Hvilken slags AI skal vi bruge til sorteringen? | Machine learning mod sprogmodel |
-| 3 | Kan det køre hos os selv? Kan beboerne spørge en bot om husordenen? | Lokale modeller og RAG |
-| 4 | Sorteringen skal gøres ens hver gang | SKILL-fil og agenter |
-| 5 | Varmemestrene vil have en app til flyttesyn | Vibe coding |
-| 6 | Hvad må vi, og hvor klar er vi? | AI-forordningen, parathed, AI-politik og sikkerhed |
+| 3 | Hvilket værktøj skal vi bruge til fakturaerne? | RPA og kriterier for valg af værktøj |
+| 4 | Kan det køre hos os selv? Kan beboerne spørge en bot om husordenen? | Lokale modeller og RAG |
+| 5 | Sorteringen skal gøres ens hver gang | SKILL-fil og agenter |
+| 6 | Varmemestrene vil have en app til flyttesyn | Vibe coding |
+| 7 | Hvad må vi, og hvor klar er vi? | AI-forordningen, parathed og AI-politik |
+| 8 | Kan en agent selv bestille håndværkere? | AI-sikkerhed, agentkort og prompt injection |
 
 ## *Fakta* om driften
 

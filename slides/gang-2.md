@@ -9,23 +9,30 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 2
 <!-- _class: forside -->
 <!-- _paginate: false -->
 
-# *Gang 2:* AI og automatisering
+# *Gang 2:* Machine learning
 
-## Machine learning og RPA
+## Sådan lærer en maskine
 
 ---
 
-## *Dagens* program
+<style scoped>
+table { font-size: 0.74em; }
+</style>
+
+## *Aftenens* program
 
 | Tid | Indhold |
 |---|---|
-| 09:15 | Hvor ligger værdien? Regn på din tidsrøver |
-| 09:50 | Sådan lærer en maskine, og demo med Byens Cykler |
-| 10:50 | Hvilken slags løsning? Teachable Machine |
-| 11:30 | Frokost |
-| 12:15 | Samme opgave, to slags AI |
-| 13:00 | RPA og intelligent automation |
-| 14:00 | Problemklinik, pitch og GitHub |
+| 17:00 | Check-in |
+| 17:25 | Hvor ligger værdien? |
+| 17:40 | Øvelse 1: Regn på din tidsrøver |
+| 18:00 | Sådan lærer en maskine |
+| 18:20 | Demo: Se en maskine lære |
+| 18:45 | Pause med mad |
+| 19:15 | Øvelse 2: Hvilken slags løsning? |
+| 19:35 | Øvelse 3: Træn din egen model |
+| 20:00 | Demo og øvelse 4: Samme opgave, to slags AI |
+| 20:45 | Opsamling og hjemmeopgave |
 
 ---
 
@@ -87,31 +94,10 @@ Kilde: regneeksempel, 6 × 30 × 2 × 220 / 60
 
 ---
 
-## *RPA* gør det samme hver gang
-
-- Klik, kopiér, indsæt, gem
-- Stabil, når systemerne ikke ændrer sig
-- AI tilføjer forståelse af tekst og dokumenter
-- Grundspor: Power Automate Desktop, n8n eller Node-RED
-
----
-
-## *Dit problem* skal kunne vises til eksamen
-
-| Kriterium | Spørgsmål |
-|---|---|
-| Afgrænsning | Kan det løses på kurset? |
-| Data | Har du data, eller kan du lave fiktive? |
-| Produkt | Kan det vises live? |
-| Værdi | Gør det en forskel? |
-
----
-
 <!-- _class: forside -->
 
 # *Til* næste gang
 
-- Tjek din RAM, og installér Ollama eller LM Studio
-- Skriv acceptkriterier til dine user stories
-- Find 3-5 dokumenter til RAG
-- Læs guiden om open source-modeller
+- Vælg dine 3 kandidater, og forbered en pitch på 2 minutter af den bedste (AI-mulighedskortet)
+- Opret GitHub-konto med to-faktor-godkendelse, hvis du ikke har gjort det
+- Windows: tjek om Power Automate er installeret (søg efter "Power Automate" i startmenuen)

@@ -17,7 +17,7 @@ Kursusmaterialer til akademimodulet Anvendelse af kunstig intelligens på EK. Si
 │   └── stylesheets/ek.css     # EK-farver og typografi
 ├── slides/                    # Marp-slides (bygges til docs/slides/)
 │   ├── ek-theme.css           # Marp-tema i EK-farver
-│   └── gang-1.md ... gang-7.md
+│   └── gang-1.md ... gang-11.md
 ├── scripts/lav_pdf.py         # Laver udfyldbare PDF-arbejdsark til docs/pdf/
 └── .github/workflows/deploy.yml
 ```

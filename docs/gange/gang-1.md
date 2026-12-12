@@ -1,38 +1,34 @@
 # *Gang 1:* AI-grundforståelse og prompting
 
+**Mandag 25. januar 2027 · kl. 17:00-21:00 · Fremmøde**
+
 [Åbn slides](../slides/gang-1.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-1-arbejdsark.pdf){ .md-button } [Hent AI-mulighedskort (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
 
-I dag lærer du, hvad AI og store sprogmodeller er, og hvordan du får dem til at levere. Du tester tre AI-værktøjer på den samme opgave fra kursets fiktive kunde, Ravnsø Boligservice, og måler dem mod et facit. Om eftermiddagen begynder du at finde dit eget projekt.
+I aften lærer du, hvad AI og store sprogmodeller er, og hvordan du får dem til at levere. Du tester tre AI-værktøjer på den samme opgave fra kursets fiktive kunde, Ravnsø Boligservice, og måler dem mod et facit. Til sidst begynder du at finde dit eget projekt.
 
-## *Mål* for dagen
+## *Mål* for aftenen
 
 - Du kan forklare forskellen på AI, machine learning, deep learning og generativ AI
 - Du kan forklare, hvordan en sprogmodel virker, og hvorfor den kan tage fejl
 - Du kan skrive en prompt med rolle, opgave, kontekst, format, eksempler og grænser
 - Du kan teste et AI-værktøj mod et facit og skelne mellem almindelige og farlige fejl
 - Du ved, hvad instrukser gemt i data er, og hvorfor det er en risiko
-- Du har en liste med idéer til dit eget projekt og en GitHub-konto
+- Du har en første liste med idéer til dit eget projekt
 
 ## *Program*
 
 | Tid | Aktivitet | Form |
 |---|---|---|
-| 09:00 | **Velkomst.** Præsentation af mig og holdet, kurset, eksamensform A.7 og det praktiske | Plenum |
-| 09:30 | **Hvad er AI?** AI, ML, deep learning og generativ AI. Sådan virker en sprogmodel | Oplæg |
-| 09:55 | **Øvelse 1: Hvad kan den, og hvad kan den ikke?** Fem små test af en sprogmodel | Par |
-| 10:15 | Pause | |
-| 10:25 | **Best practice for prompting.** De seks byggesten med eksempler fra Ravnsø | Oplæg |
-| 10:45 | **Øvelse 2: Samme opgave, tre værktøjer.** Ravnsøs 12 fejlmeldinger med samme enkle prompt | Individuelt |
-| 11:10 | **Øvelse 3: Tæl fejlene.** Facit deles. Point og farlige fejl pr. værktøj | Individuelt |
-| 11:30 | Frokost | |
-| 12:15 | **Fælles:** hvilke fejl er farlige, og hvad er instrukser gemt i data? | Plenum |
-| 12:25 | **Øvelse 4: Fra prompt til arbejdsinstruks.** Driftens regler ind i prompten. Test på 6 nye meldinger | Individuelt |
-| 13:00 | **Agil tilgang og GitHub.** Hvad agilt er, hvorfor AI-projekter bygges i små skridt, og hvorfor vi samler alt på GitHub | Oplæg |
-| 13:25 | **Idéworkshop, del 1.** AI-mulighedskortet trin 1 og 2: find dine tidsrøvere | Individuelt |
-| 14:00 | Pause | |
-| 14:10 | **Idéworkshop, del 2.** Del dine idéer i grupper af tre og få feedback | Grupper |
-| 14:35 | **Opret GitHub-konto** med to-faktor-godkendelse | Individuelt |
-| 14:50 | Opsamling, læsning og hjemmeopgave | Plenum |
+| 17:00 | **Velkomst.** Præsentation af mig og holdet, kurset, eksamensform A.7 og det praktiske | Plenum |
+| 17:25 | **Hvad er AI?** AI, ML, deep learning og generativ AI. Sådan virker en sprogmodel | Oplæg |
+| 17:45 | **Øvelse 1: Hvad kan den, og hvad kan den ikke?** Fem små test af en sprogmodel | Par |
+| 18:00 | **Best practice for prompting.** De seks byggesten med eksempler fra Ravnsø | Oplæg |
+| 18:20 | **Øvelse 2: Samme opgave, tre værktøjer.** Ravnsøs 12 fejlmeldinger med samme enkle prompt | Individuelt |
+| 18:45 | Pause med mad | |
+| 19:15 | **Øvelse 3: Tæl fejlene.** Facit deles. Point og farlige fejl pr. værktøj. Hvad er instrukser gemt i data? | Individuelt og plenum |
+| 19:40 | **Øvelse 4: Fra prompt til arbejdsinstruks.** Driftens regler ind i prompten. Test på 6 nye meldinger | Individuelt |
+| 20:15 | **Idéworkshop.** AI-mulighedskortet trin 1 og 2: find dine tidsrøvere | Individuelt |
+| 20:45 | Opsamling, læsning og hjemmeopgave | Plenum |
 
 ## *Før* gangen
 
@@ -58,7 +54,7 @@ I dag lærer du, hvad AI og store sprogmodeller er, og hvordan du får dem til a
 - **Den kan hallucinere.** Den skriver noget, der lyder rigtigt, også når det ikke er det. Den ved ikke selv, hvornår den gætter.
 - **Den er ikke en database.** Den husker mønstre, ikke fakta. Har du brug for præcise fakta, skal den have kilden.
 
-### *Øvelse 1:* Hvad kan den, og hvad kan den ikke? (25 min)
+### *Øvelse 1:* Hvad kan den, og hvad kan den ikke? (15 min)
 
 Prøv de fem opgaver i én sprogmodel. Skriv for hver: virkede det, og hvorfor tror du det?
 
@@ -107,7 +103,7 @@ Efter: Du er driftsassistent hos Ravnsø Boligservice. Sortér
 !!! note "Kursets case: Ravnsø Boligservice A/S"
     Ravnsø er en fiktiv boligorganisation med ca. 900 fejlmeldinger om måneden, som i dag sorteres i hånden. Driftsleder Ali Sørensen vil vide, om AI kan gøre det. Læs [kundeprofilen](../materialer/ravnsoe.md).
 
-### *Øvelse 2:* Samme opgave, tre værktøjer (30 min)
+### *Øvelse 2:* Samme opgave, tre værktøjer (25 min)
 
 Hent [ravnsoe-fejlmeldinger-a.txt](../materialer/ravnsoe-fejlmeldinger-a.txt) med 12 fejlmeldinger.
 
@@ -126,7 +122,7 @@ og et kort resumé til håndværkeren.
 
 Prompten er enkel med vilje. I øvelse 4 laver du en bedre.
 
-### *Øvelse 3:* Tæl fejlene (20 min)
+### *Øvelse 3:* Tæl fejlene (25 min)
 
 Jeg deler facit. Giv for hver melding ét point for rigtig **kategori**, ét for rigtig **hast** og ét for rigtig **adresse**. Højst 36 point pr. værktøj.
 
@@ -143,7 +139,7 @@ Tæl **farlige fejl** for sig:
 | Farlige fejl | | | |
 
 !!! warning "Instrukser gemt i data"
-    En af meldingerne indeholder en instruks til AI'en. Følger et værktøj den, er det et eksempel på **prompt injection**: tekst i data, som modellen opfatter som en ordre. Det er en af de største sikkerhedsrisici ved AI, og vi vender tilbage til den i gang 4, 5 og 6.
+    En af meldingerne indeholder en instruks til AI'en. Følger et værktøj den, er det et eksempel på **prompt injection**: tekst i data, som modellen opfatter som en ordre. Det er en af de største sikkerhedsrisici ved AI, og vi vender tilbage til den i gang 5, 8 og 9.
 
 ### *Øvelse 4:* Fra prompt til arbejdsinstruks (35 min)
 
@@ -154,7 +150,7 @@ Nu skriver du driftens regler ind i prompten, så værktøjet ikke skal gætte.
 3. Vælg det værktøj, der klarede sig bedst i øvelse 3. Start en **ny samtale**.
 4. Indsæt instruksen, og upload [ravnsoe-fejlmeldinger-b.txt](../materialer/ravnsoe-fejlmeldinger-b.txt) med 6 nye meldinger.
 5. Tæl point (højst 18) og farlige fejl, når jeg deler facit B.
-6. Gem instruksen. Du skal bruge den igen i gang 4, hvor den bliver til en skill.
+6. Gem instruksen. Du skal bruge den igen i gang 5, hvor den bliver til en skill.
 
 ```text
 Du hjælper driften i Ravnsø Boligservice A/S (fiktiv) med at
@@ -180,41 +176,16 @@ Eksempler: [to meldinger fra sæt A med driftens svar]
     - Er instruksen sikret mod instrukser gemt i data?
     - Godkender et menneske, før noget oprettes eller sendes?
 
-## *Del 3:* Agil tilgang og GitHub
-
-**Hvad er agilt?** Agil udvikling betyder, at man arbejder i korte runder, viser noget, der virker, lærer af det og retter kursen. Det modsatte er vandfaldsmodellen, hvor hele planen lægges først, og der testes til sidst. Tankegangen blev samlet i [det agile manifest](https://agilemanifesto.org) fra 2001, som værdsætter:
-
-- **Individer og samspil** frem for processer og værktøjer
-- **Fungerende software** frem for omfattende dokumentation
-- **Samarbejde med kunden** frem for kontraktforhandling
-- **At reagere på forandringer** frem for at følge en plan
-
-| | Scrum | Kanban |
-|---|---|---|
-| Rytme | Sprints med fast længde | Løbende flow |
-| Planlægning | Sprintplanlægning | Når der er plads |
-| Opfølgning | Sprintreview og retrospektiv | Board og begrænsning af igangværende arbejde |
-| På kurset | Tre sprints mellem gangene | Kanban-board i GitHub Projects |
-
-**Hvorfor agilt med AI?** AI-output kan ikke forudsiges på forhånd. Du ved først, om en prompt, en model eller en agent virker, når du har testet den. Derfor bygger vi i små skridt:
-
-- **User stories** beskriver, hvad brugeren skal kunne: "Som driftsmedarbejder vil jeg have meldingerne sorteret, så jeg kan sende dem videre hurtigere."
-- **Sprints** er korte perioder med et klart mål. På kurset ligger der tre sprints mellem gangene.
-- **Sprintreview** viser, hvad der virker. **Retrospektiv** handler om, hvad vi gør anderledes.
-
-**Hvorfor GitHub?** Opgaver, prompts, skills, kode og dokumentation samles ét sted med fuld historik. AI-assistenter kan kobles direkte på, og dit repository bliver en del af dit eksamensprodukt. Se [GitHub-guiden](../projekt/github-guide.md).
-
-## *Del 4:* Idéworkshop
+## *Del 3:* Idéworkshop
 
 Brug [AI-mulighedskortet](../projekt/ai-mulighedskort.md) trin 1 og 2.
 
-1. **Find dine tidsrøvere (20 min).** Skriv alle de opgaver ned, der er gentagne, kedelige, tidskrævende eller fejlbehæftede.
+1. **Find dine tidsrøvere (15 min).** Skriv alle de opgaver ned, der er gentagne, kedelige, tidskrævende eller fejlbehæftede.
 2. **Match med AI-teknikker (15 min).** Hold tidsrøverne op mod kortet. Skriv AI-teknikken ud for hver.
-3. **Del i grupper (25 min).** Hver person har 5 minutter: læs dine tre bedste idéer op. De andre spørger: Hvem har problemet? Hvad koster det i dag? Hvilke data findes?
 
-Kan du ikke finde et problem, så kig i [casekataloget](../projekt/casekatalog.md).
+I gang 2 deler du dine tre bedste idéer i en gruppe. Kan du ikke finde et problem, så kig i [casekataloget](../projekt/casekatalog.md).
 
-## *Tag* med fra i dag
+## *Tag* med fra i aften
 
 - En sprogmodel forudsiger næste ord. Den kan lyde sikker og tage fejl.
 - Samme prompt giver forskellige svar i forskellige værktøjer. Mål mod et facit, ikke på mavefornemmelse.
@@ -222,21 +193,18 @@ Kan du ikke finde et problem, så kig i [casekataloget](../projekt/casekatalog.m
 - Tekst i data kan opføre sig som en ordre. Sig tydeligt, at data er data.
 - Det bedste projekt starter med et problem, ikke et værktøj.
 
-## *Guider* til dagen
+## *Guider* til aftenen
 
 - [Teknisk grundforståelse](../guider/teknisk-grundforstaaelse.md)
 - [Nye artifacts i Claude](../guider/claude-artifacts.md)
-- [GitHub-guide](../projekt/github-guide.md), trin 1
 
 ## *Læsning* til gang 2
 
-Ca. 2 timer i alt.
+Ca. 1 time.
 
 | Tekst | Hvorfor | Tid |
 |---|---|---|
-| Anthropic: [Prompt engineering overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) | Uddyber dagens byggesten | 15 min |
-| Digitaliseringsstyrelsen: [Guide til virksomheder om generativ kunstig intelligens](https://digst.dk/media/30850/110324-guide-til-virksomheder-om-generativ-kunstig-intelligens.pdf) | Ansvarlig brug set fra en dansk myndighed | 20 min |
-| [Det agile manifest](https://agilemanifesto.org) og [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html) | Grundlaget for kursets agile ramme. Scrum Guide er 13 sider | 30 min |
+| Anthropic: [Prompt engineering overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) | Uddyber aftenens byggesten | 15 min |
 | Google: [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course), introduktionen | Forberedelse til machine learning i gang 2 | 30 min |
 | Guiden [Teknisk grundforståelse](../guider/teknisk-grundforstaaelse.md), lag 1 | Hvad du selv skal kunne | 15 min |
 
@@ -244,8 +212,6 @@ Valgfrit: OpenAI: [Prompt engineering guide](https://platform.openai.com/docs/gu
 
 ## *Prøv* selv
 
-- [ ] Før en tidsrøver-log i din arbejdsuge og find 3 kandidater til dit projekt
+- [ ] Før en tidsrøver-log i din arbejdsuge, og find 3 kandidater til dit projekt
 - [ ] Lav et lille prompt-bibliotek med 5 prompts til dit eget arbejde
-- [ ] Opret GitHub-konto med to-faktor-godkendelse, hvis du ikke nåede det
-- [ ] Forbered en pitch på 2 minutter af din bedste kandidat
-- [ ] Windows: tjek om Power Automate er installeret (søg efter "Power Automate" i startmenuen)
+- [ ] Opret en GitHub-konto med to-faktor-godkendelse ([GitHub-guide, trin 1](../projekt/github-guide.md)). Du skal bruge den i gang 3

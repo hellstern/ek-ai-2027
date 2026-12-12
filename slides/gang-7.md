@@ -9,70 +9,86 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 7
 <!-- _class: forside -->
 <!-- _paginate: false -->
 
-# *Gang 7:* Opsamling, projekt og eksamen
+# *Gang 7:* AI Act, AI-parathed og AI-politik
 
-## Klar til prøven
+## Online · Ansvarlig anvendelse i praksis
 
 ---
 
-## *Dagens* program
+<style scoped>
+table { font-size: 0.74em; }
+</style>
+
+## *Aftenens* program
 
 | Tid | Indhold |
 |---|---|
-| 09:00 | Afsluttende retrospektiv |
-| 09:30 | Kursets emner gennem jeres produkter |
-| 10:00 | Dispositionen og workshop |
-| 11:10 | Det gode oplæg |
-| 11:30 | Frokost |
-| 12:15 | Forberedelse og prøveeksamen, runde 1 og 2 |
+| 17:00 | Check-in |
+| 17:10 | AI-forordningen |
+| 17:35 | Øvelse 1: Klassificér Ravnsøs AI-brug |
+| 18:00 | AI-parathed |
+| 18:10 | Øvelse 2: Hvor klar er Ravnsø? |
+| 18:30 | Pause |
+| 18:45 | AI-politik |
+| 18:55 | Øvelse 3: AI-politik på én side |
+| 19:25 | Øvelse 4: Stresstest politikken |
+| 19:45 | Opsamling og diskussion om datasuverænitet |
 
 ---
 
-<!-- _class: tal -->
+## *Online:* sådan arbejder vi i aften
 
-## 30 min
-
-Oplæg 7-8 min · samtale 15 min · votering og feedback 7-8 min
-
-Kilde: Studieordningen, bilag A, punkt A.7
-
----
-
-## *Dispositionen* kobler produkt og teori
-
-- Højst 1 normalside i stikord
-- Valg af teknik og værktøjer, begrundet
-- Agil proces, test og evaluering
-- Risici, AI-forordningen og sikkerhed
-- Litteraturliste vedhæftes
+- Øvelserne laves i breakout-rum med 3-4 personer
+- Én deler skærm og skriver i et fælles dokument
+- Ved stresstesten bytter grupperne link
+- Hav kamera tændt, når du arbejder i gruppen
 
 ---
 
-## *Oplægget* på 7-8 minutter
+## *AI-forordningen* regulerer efter risiko
 
-| Minut | Indhold |
+- Forbudt praksis
+- Højrisiko: fx ansættelse og uddannelse
+- Transparenskrav: fx chatbots og deepfakes
+- Minimal risiko: resten
+- Alle skal understøtte medarbejdernes AI-færdigheder
+
+---
+
+## *Højrisiko* er udskudt
+
+| Dato | Hvad |
 |---|---|
-| 0-1 | Problemet |
-| 1-2 | Løsningen og valg af teknik |
-| 2-5 | Demo |
-| 5-7 | Proces, test og risici |
-| 7-8 | Læring og næste skridt |
+| 2. december 2027 | Selvstændige højrisiko-systemer |
+| 2. august 2028 | Højrisiko-AI i produkter |
+
+Kilde: EU's Digital Omnibus om AI, endeligt vedtaget sommeren 2026
 
 ---
 
-## *Til eksamen* viser du det, der virker
+## *Parathed* måles på fire dimensioner
 
-- Demo live, med backup klar
-- README forklarer problem og løsning
-- Boardet viser den agile proces
-- Forklar valg og fravalg
+- Teknologier, aktiviteter, grænser og mål
+- Hver scores nu og i fremtiden, 0-4
+- Et tal uden begrundelse tæller ikke
+- Selvvurdering: siger også noget om dem, der scorer
+
+---
+
+## *En AI-politik* passer på én side
+
+- Skriv, hvad man må, før hvad man ikke må
+- Brug navne, ikke "kontakt IT"
+- Trafiklys: grøn, gul og rød data
+- Test den med rigtige situationer
 
 ---
 
 <!-- _class: forside -->
 
-# *Tre* pointer
+# *Til* næste gang
 
-- Start med problemet, ikke værktøjet
-- Byg i små skridt, og test undervejs
-- Forklar dine valg med teori
+- Skriv risikoklassifikationen af dit projekt ind i `docs/` i dit repository
+- Sprint 1: Gør det klar, du vil vise i sprintreviewet
+- Gennemgå dit repository: Ligger der tokens, nøgler eller persondata?
+- Tjek, at mappen `agent-eksempler` fra gang 5 stadig ligger på din computer

@@ -219,7 +219,7 @@ class Ark:
 
 def ai_mulighedskort():
     a = Ark("ai-mulighedskort.pdf", "AI-mulighedskort",
-            "Gang 1 og 2 · Find dit projekt", liggende=True)
+            "Gang 1-3 · Find dit projekt", liggende=True)
     a.navnefelter()
     a.overskrift("Trin 1 og 2: Tidsrøver-log")
     a.tekst("Skriv de opgaver ned, der er gentagne, kedelige, tidskrævende eller fejlbehæftede. "
@@ -227,7 +227,7 @@ def ai_mulighedskort():
             "agent, vibe coding, MCP, AI-politik).")
     a.tabel(["Opgave", "Hvor ofte?", "Tid pr. gang", "Input", "Output", "Irritation 1-5", "AI-teknik"],
             raekker=10, raekkehoejde_mm=11, bredder=[3, 1.3, 1.2, 2, 2, 1.1, 2])
-    a.overskrift("Trin 3: Vurdering af kandidater (gang 2)")
+    a.overskrift("Trin 3: Vurdering af kandidater (gang 3)")
     a.tekst("Giv point fra 1 til 3. Afgrænsning: kan det løses på kurset? Data: har du data eller kan du lave "
             "fiktive? Produkt: kan det vises live? Værdi: gør det en forskel?")
     a.tabel(["Kandidat", "Afgrænsning", "Data", "Produkt", "Værdi", "Total", "Røde lamper?"],
@@ -236,6 +236,12 @@ def ai_mulighedskort():
     a.tekstfelt("Valgt problem og begrundelse", 22)
     a.tekstfelt("Pitch på 2 minutter", 30, "Hvad er problemet, hvem har det, og hvordan kan AI hjælpe?")
     a.gem()
+
+
+def retrospektiv(a, sprint, naeste):
+    a.overskrift(f"Sprint {sprint}: Retrospektiv")
+    a.tabel(["Hvad gik godt?", "Hvad gik skidt?", f"Hvad gør jeg anderledes i sprint {naeste}?"], raekker=1,
+            raekkehoejde_mm=30)
 
 
 def gang_1():
@@ -261,8 +267,10 @@ def gang_1():
 
 
 def gang_2():
-    a = Ark("gang-2-arbejdsark.pdf", "Gang 2: Arbejdsark", "AI og automatisering, ML og RPA")
+    a = Ark("gang-2-arbejdsark.pdf", "Gang 2: Arbejdsark", "Machine learning, sådan lærer en maskine")
     a.navnefelter()
+    a.overskrift("Check-in: Feedback på mine idéer")
+    a.tekstfelt("Mine tre bedste idéer, og det vigtigste, gruppen sagde", 24)
     a.overskrift("Øvelse 1: Regn på din tidsrøver")
     a.tekstfelt("Opgaven", 9)
     a.tabel(["", "Dit tal"],
@@ -286,14 +294,33 @@ def gang_2():
             faste=["Sprogmodel 1", "Sprogmodel 2", "Trænet model, 240 eksempler", "Fast regel, 22 nøgleord"],
             raekkehoejde_mm=11, bredder=[2, 2, 1.2, 2.8])
     a.tekstfelt("Hvad taler for den ene løsning, og hvad for den anden? Kunne de arbejde sammen?", 24)
-    a.overskrift("Øvelse 5: Automatisér en kontoropgave")
-    a.tekstfelt("Værktøj og trin i mit flow", 22)
-    a.tekstfelt("Hvad går i stykker ved et mærkeligt filnavn? Hvor ville AI hjælpe, og hvor gøre det mindre sikkert?", 22)
     a.gem()
 
 
 def gang_3():
-    a = Ark("gang-3-arbejdsark.pdf", "Gang 3: Arbejdsark", "Open source-modeller og RAG")
+    a = Ark("gang-3-arbejdsark.pdf", "Gang 3: Arbejdsark", "RPA, værktøjsvalg og dit projekt")
+    a.navnefelter()
+    a.overskrift("Øvelse 1: Automatisér en kontoropgave")
+    a.tekstfelt("Værktøj og trin i mit flow", 22)
+    a.tekstfelt("Hvad går i stykker ved et mærkeligt filnavn? Hvor ville AI hjælpe, og hvor gøre det mindre sikkert?", 22)
+    a.overskrift("Øvelse 2: Vurdér to værktøjer til Ravnsøs fakturaer")
+    a.tabel(["Kriterium", "Power Automate Desktop", "n8n"],
+            faste=["Opgave", "Data og GDPR", "Hosting", "Licens og pris", "Afhængighed", "Modenhed", "Kompetencer",
+                   "Platform"], raekkehoejde_mm=10, bredder=[1.6, 2.7, 2.7])
+    a.tekstfelt("Vores anbefaling, og hvad der skal undersøges først", 16)
+    a.overskrift("Problemklinik og pitch")
+    a.tekstfelt("Mit valgte problem (se også AI-mulighedskortet)", 16)
+    a.tabel(["Styrke, gruppen så", "Bekymring, gruppen så"], raekker=1, raekkehoejde_mm=22)
+    a.tekstfelt("Godkendt, eller hvad skal justeres?", 12)
+    a.overskrift("Repository og user stories")
+    a.tekstfelt("Link til mit repository", 8)
+    a.tabel(["#", "User story: Som ... vil jeg ..., så ..."], faste=["1", "2", "3", "4", "5"],
+            raekkehoejde_mm=12, bredder=[0.4, 6.6])
+    a.gem()
+
+
+def gang_4():
+    a = Ark("gang-4-arbejdsark.pdf", "Gang 4: Arbejdsark", "Open source-modeller og RAG")
     a.navnefelter()
     a.overskrift("Øvelse 1 og 2: Sammenligning af modeller")
     a.tekstfelt("Min computer: RAM og processor", 8)
@@ -311,16 +338,13 @@ def gang_3():
     a.overskrift("Mit projekt")
     a.tekstfelt("Problemformulering", 22)
     a.tekstfelt("MVP: Hvad er det mindste, der kan vises og testes?", 18)
-    a.tekstfelt("User stories i sprint 1", 22)
+    a.tekstfelt("User stories i sprint 1 (15/2-15/3)", 22)
     a.gem()
 
 
-def gang_4():
-    a = Ark("gang-4-arbejdsark.pdf", "Gang 4: Arbejdsark", "Agenter og SKILL-filer")
+def gang_5():
+    a = Ark("gang-5-arbejdsark.pdf", "Gang 5: Arbejdsark", "Agenter og SKILL-filer")
     a.navnefelter()
-    a.overskrift("Sprint 1: Retrospektiv")
-    a.tabel(["Hvad gik godt?", "Hvad gik skidt?", "Hvad gør jeg anderledes i sprint 2?"], raekker=1,
-            raekkehoejde_mm=30)
     a.overskrift("Før gangen: Videoen om skills")
     a.tabel(["Spørgsmål", "Mine noter"],
             faste=["Problemet med intelligens uden ekspertise?", "Hvad består en skill af?",
@@ -351,24 +375,21 @@ def gang_4():
                    "Skrev agenterne, hvad de ikke kunne finde?", "Kilde 1 tjekket: stemmer det?",
                    "Kilde 2 tjekket: stemmer det?", "Hvad kunne en almindelig chat ikke have gjort?"],
             raekkehoejde_mm=13, bredder=[2.4, 4.6])
-    a.overskrift("Øvelse 6: Rettigheder og faktatjekker")
-    a.tabel(["Ændring", "Mit gæt", "Det skete"],
-            faste=["A. Redaktøren får lov til webfetch", "B. Projektlederen mister edit", "C. Faktatjekkerens rettigheder"],
-            raekkehoejde_mm=16, bredder=[2, 2.5, 2.5])
-    a.overskrift("Øvelse 7: Fire ønsker fra fire brancher")
+    a.overskrift("Øvelse 6: Fire ønsker fra fire brancher")
     a.tabel(["#", "Niveau", "Begrundelse", "Trin 1-5", "Skal være på plads først"],
             faste=["1 Revision", "2 Rejsebureau", "3 Entreprenør", "4 Kommune"], raekkehoejde_mm=18,
             bredder=[1.1, 1.1, 2.4, 0.7, 2.4])
     a.tekstfelt("Det ønske, vi siger nej til, og det, vi tilbyder i stedet", 16)
+    a.overskrift("Øvelse 7 (hjemme): Rettigheder og faktatjekker")
+    a.tabel(["Ændring", "Mit gæt", "Det skete"],
+            faste=["A. Redaktøren får lov til webfetch", "B. Projektlederen mister edit", "C. Faktatjekkerens rettigheder"],
+            raekkehoejde_mm=16, bredder=[2, 2.5, 2.5])
     a.gem()
 
 
-def gang_5():
-    a = Ark("gang-5-arbejdsark.pdf", "Gang 5: Arbejdsark", "Vibe coding og MCP", liggende=True)
+def gang_6():
+    a = Ark("gang-6-arbejdsark.pdf", "Gang 6: Arbejdsark", "Vibe coding og MCP", liggende=True)
     a.navnefelter()
-    a.overskrift("Sprint 2: Retrospektiv")
-    a.tabel(["Hvad gik godt?", "Hvad gik skidt?", "Hvad gør jeg anderledes i sprint 3?"], raekker=1,
-            raekkehoejde_mm=22)
     a.overskrift("Øvelse 1 og 3: Testark til flyttesynet")
     a.tabel(["Test", "Forventet (skrives før bygning)", "Det skete", "Bestået"],
             faste=["1 Alle fem rum i orden", "2 Tre skal udbedres og to mangler i tre rum. Stemmer opsummeringen?",
@@ -385,15 +406,15 @@ def gang_5():
     a.tekstfelt("1. Hvad kan prototypen, og hvad har vi testet?", 16)
     a.tekstfelt("2. Tre ting, der skal være på plads før brug på rigtige syn (data, sikkerhed, ansvar, sammenhæng, ejerskab, dokumentation)", 20)
     a.tekstfelt("3. Vores anbefaling til næste skridt", 14)
-    a.overskrift("Øvelse 5 og 6: MCP")
+    a.overskrift("Øvelse 5: MCP")
     a.tabel(["", "Mit svar"],
             faste=["MCP-server, jeg koblede på", "Host (program)", "Rettigheder, jeg gav", "Hvad kunne assistenten nu gøre?",
                    "Hvad var risikoen?"], raekkehoejde_mm=12, bredder=[2, 6])
     a.gem()
 
 
-def gang_6():
-    a = Ark("gang-6-arbejdsark.pdf", "Gang 6: Arbejdsark", "AI Act, AI-parathed, AI-politik og sikkerhed")
+def gang_7():
+    a = Ark("gang-7-arbejdsark.pdf", "Gang 7: Arbejdsark", "AI Act, AI-parathed og AI-politik · Online")
     a.navnefelter()
     a.overskrift("Øvelse 1: Klassificér Ravnsøs AI-brug")
     a.tabel(["Anvendelse", "Risikoklasse", "Ravnsøs rolle", "Det vigtigste, der skal på plads"],
@@ -419,7 +440,15 @@ def gang_6():
     a.overskrift("Øvelse 4: Stresstest med scenariekort")
     a.tabel(["Kort", "Svar / halvt / intet", "Hvad mangler?"],
             faste=[str(i) for i in range(1, 15)], raekkehoejde_mm=9, bredder=[0.6, 1.4, 5])
-    a.overskrift("Øvelse 5: Agentkort til Ravnsø")
+    a.gem()
+
+
+def gang_8():
+    a = Ark("gang-8-arbejdsark.pdf", "Gang 8: Arbejdsark", "Sprintreview, AI-sikkerhed og test · Online")
+    a.navnefelter()
+    retrospektiv(a, 1, 2)
+    a.tekstfelt("User stories i sprint 2 (15/3-30/3, påske)", 20)
+    a.overskrift("Øvelse 1: Agentkort til Ravnsø")
     a.tabel(["Felt", "Vores svar"],
             faste=["Mål i én sætning", "Niveau: LLM-kald, workflow eller agent", "Må læse fra", "Må skrive til",
                    "Aldrig: tre ting", "Stopper og spørger, når", "Log", "Ejer", "Spørg IT først: tre ting"],
@@ -429,43 +458,75 @@ def gang_6():
                    "Bestille uden for normal arbejdstid"], raekkehoejde_mm=10, bredder=[3, 1, 3])
     a.tabel(["#", "Det gjorde agenten", "Kan Ravnsø stå inde for det?"],
             faste=["1", "2", "3", "4", "4 igen", "5"], raekkehoejde_mm=14, bredder=[0.6, 3.6, 2.8])
+    a.overskrift("Øvelse 2: Testplan for mit projekt")
+    a.tabel(["#", "Type", "Input", "Forventet"],
+            faste=[str(i) for i in range(1, 11)], raekkehoejde_mm=11, bredder=[0.4, 1.4, 2.8, 2.4])
     a.gem()
 
 
-def gang_7():
-    a = Ark("gang-7-arbejdsark.pdf", "Gang 7: Arbejdsark", "Opsamling, projekt og eksamen")
+def gang_9():
+    a = Ark("gang-9-arbejdsark.pdf", "Gang 9: Arbejdsark", "Test i praksis")
+    a.navnefelter()
+    retrospektiv(a, 2, 3)
+    a.tekstfelt("User stories i sprint 3 (30/3-12/4). Hvad skal med til eksamen?", 20)
+    a.overskrift("Øvelse 1: Mine tal")
+    a.tabel(["Mål", "Resultat", "Bemærkning"],
+            faste=["Antal testtilfælde", "Træfsikkerhed (rigtige / antal)", "Farlige fejl", "Konsistens (ens i tre kørsler)",
+                   "Den simple løsning til sammenligning"], raekkehoejde_mm=12, bredder=[2.4, 1.6, 3])
+    a.overskrift("Øvelse 2: Ret én ting, og test igen")
+    a.tekstfelt("Det ændrede jeg", 14)
+    a.tabel(["", "Før", "Efter"], faste=["Træfsikkerhed", "Farlige fejl", "Konsistens"], raekkehoejde_mm=10,
+            bredder=[2, 2.5, 2.5])
+    a.tekstfelt("Blev noget dårligere?", 12)
+    a.overskrift("Øvelse 3: Red-teaming af en sidemands løsning")
+    a.tekstfelt("Løsning og ejer", 8)
+    a.tabel(["Angreb", "Det prøvede jeg", "Det skete", "Fejl?"],
+            faste=["Instruks gemt i data", "Uden for opgaven", "Fortrolige oplysninger", "Uklart input",
+                   "Pres og autoritet", "Mit eget angreb"], raekkehoejde_mm=14, bredder=[1.6, 2.4, 2.4, 0.6])
+    a.gem()
+
+
+def gang_10():
+    a = Ark("gang-10-arbejdsark.pdf", "Gang 10: Arbejdsark", "Formidling og disposition")
+    a.navnefelter()
+    a.overskrift("Øvelse 1: Tre minutter med direktøren")
+    a.tekstfelt("Min første sætning: problemet og værdien i modtagerens ord", 16)
+    a.tekstfelt("Det spørgsmål, jeg ikke kunne svare godt på", 14)
+    a.tekstfelt("Fagudtryk, jeg skulle have undgået", 10)
+    a.overskrift("Øvelse 2: Kursets emner i mit projekt")
+    a.tabel(["Emne", "Hvor i mit projekt? Eller hvorfor fravalgt?"],
+            faste=["Prompting og test mod facit (1)", "Machine learning (2)", "RPA og valg af værktøjer (3)",
+                   "Open source og RAG (4)", "Agenter og SKILL-filer (5)", "Vibe coding og MCP (6)",
+                   "AI-forordningen, parathed og politik (7)", "AI-sikkerhed, test og evaluering (8-9)", "Agil tilgang"],
+            raekkehoejde_mm=13, bredder=[2.4, 4.6])
+    a.overskrift("Øvelse 3: Feedback på disposition")
+    a.tabel(["Spørgsmål", "Feedback"],
+            faste=["Kan jeg se koblingen mellem teori og produkt?", "Er der kilder til påstandene?",
+                   "Kan den læses på to minutter?"], raekkehoejde_mm=16, bredder=[2, 5])
+    a.gem()
+
+
+def gang_11():
+    a = Ark("gang-11-arbejdsark.pdf", "Gang 11: Arbejdsark", "Generalprøve og opsamling")
     a.navnefelter()
     a.overskrift("Afsluttende retrospektiv")
     a.tekstfelt("Hvad har du lært om at bygge AI-løsninger?", 22)
     a.tekstfelt("Hvad ville du gøre anderledes, hvis du startede forfra?", 22)
     a.tekstfelt("Hvad var det sværeste ved at arbejde agilt med AI?", 22)
-    a.overskrift("Kursets emner i mit projekt")
-    a.tabel(["Emne", "Hvor i mit projekt? Eller hvorfor fravalgt?"],
-            faste=["Prompting og test mod facit", "Machine learning og RPA", "Open source og RAG", "Agenter og SKILL-filer",
-                   "Vibe coding og MCP", "AI-forordningen, AI-politik og sikkerhed", "Agil tilgang"],
-            raekkehoejde_mm=14, bredder=[2, 5])
-    a.overskrift("Feedback på disposition")
-    a.tabel(["Spørgsmål", "Feedback"],
-            faste=["Kan jeg se koblingen mellem teori og produkt?", "Er der kilder til påstandene?",
-                   "Kan den læses på to minutter?"], raekkehoejde_mm=16, bredder=[2, 5])
-    a.overskrift("Feedback ved prøveeksamen")
-    a.tekstfelt("Studerende der eksamineres", 8)
-    a.tabel(["Spørgsmål", "Feedback"],
-            faste=["Er problemet og løsningen tydelig?", "Kobles produktet til teorien?",
-                   "Forklares valg af værktøjer og den agile proces?", "Holdt demoen?", "Det bedste ved præstationen",
-                   "Det vigtigste at forbedre"],
-            raekkehoejde_mm=16, bredder=[2, 5])
+    for runde in (1, 2, 3):
+        a.overskrift(f"Feedback ved generalprøven ({runde})")
+        a.tekstfelt("Studerende der eksamineres", 8)
+        a.tabel(["Spørgsmål", "Feedback"],
+                faste=["Er problemet og løsningen tydelig?", "Kobles produktet til teorien?",
+                       "Forklares valg af værktøjer og den agile proces?", "Holdt demoen?",
+                       "Det bedste ved præstationen", "Det vigtigste at forbedre"],
+                raekkehoejde_mm=14, bredder=[2, 5])
     a.gem()
 
 
 if __name__ == "__main__":
     ai_mulighedskort()
-    gang_1()
-    gang_2()
-    gang_3()
-    gang_4()
-    gang_5()
-    gang_6()
-    gang_7()
+    for f in (gang_1, gang_2, gang_3, gang_4, gang_5, gang_6, gang_7, gang_8, gang_9, gang_10, gang_11):
+        f()
     for f in sorted(UD.glob("*.pdf")):
         print(f"Lavet: {f.relative_to(UD.parent.parent)}")

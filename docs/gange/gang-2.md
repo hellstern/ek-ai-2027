@@ -1,38 +1,37 @@
-# *Gang 2:* AI og automatisering, ML og RPA
+# *Gang 2:* Machine learning, sådan lærer en maskine
+
+**Mandag 1. februar 2027 · kl. 17:00-21:00 · Fremmøde**
 
 [Åbn slides](../slides/gang-2.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-2-arbejdsark.pdf){ .md-button } [Hent AI-mulighedskort (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
 
-I dag ser du, hvordan en maskine lærer af data, og du sætter to slags AI op mod hinanden på samme opgave: en trænet model og en sprogmodel. Om eftermiddagen automatiserer du en kontoropgave med RPA, og du vælger og får godkendt dit eget projekt.
+I aften ser du, hvordan en maskine lærer af data, og du sætter to slags AI op mod hinanden på samme opgave: en trænet model og en sprogmodel. Du starter med at dele dine idéer fra tidsrøver-loggen og regne på, hvad en af dem er værd.
 
-## *Mål* for dagen
+## *Mål* for aftenen
 
 - Du kan regne værdien af en gentagen opgave, brutto og realistisk
 - Du kan forklare, hvordan en ML-model bliver til: data, træning, test og evaluering
 - Du kan skelne mellem regression, klassifikation, clustering og anomali, og vide, hvornår en fast regel er nok
+- Du har trænet din egen model og set, hvordan den kan snydes
 - Du kan sammenligne en trænet model og en sprogmodel på samme opgave
-- Du kan forklare, hvad RPA kan, og hvordan RPA og AI spiller sammen
-- Dit projekt er valgt og godkendt, og dit repository har de første user stories
 
 ## *Program*
 
 | Tid | Aktivitet | Form |
 |---|---|---|
-| 09:00 | **Check-in.** Tre idéer fra hjemmeopgaven og spørgsmål fra læsningen | Plenum |
-| 09:15 | **Hvor ligger værdien?** Små, gentagne opgaver, fire slags værdi, og sådan regner man | Oplæg |
-| 09:30 | **Øvelse 1: Regn på din tidsrøver.** Brutto, realistisk og én værdi, der ikke er tid | Par |
-| 09:50 | **Sådan lærer en maskine.** Data, træning, test, overfitting og de fire typer opgaver | Oplæg |
-| 10:15 | Pause | |
-| 10:25 | **Demo: Se en maskine lære.** Byens Cykler forudsiger udlejning i Python | Demo |
-| 10:50 | **Øvelse 2: Hvilken slags løsning?** Otte opgaver placeres | Grupper |
-| 11:10 | **Øvelse 3: Træn din egen model** i Teachable Machine | Par |
-| 11:30 | Frokost | |
-| 12:15 | **Demo og øvelse 4: Samme opgave, to slags AI.** Fast regel, trænet model og sprogmodel på 20 meldinger | Demo og par |
-| 13:00 | **RPA og intelligent automation.** Hvad RPA kan, grænserne, og hvor AI kommer ind | Oplæg og demo |
-| 13:20 | **Øvelse 5: Automatisér en kontoropgave** | Par |
-| 13:50 | Pause | |
-| 14:00 | **Problemklinik og pitch.** Vurdér dine kandidater, pitch dit valg og få det godkendt | Grupper |
-| 14:35 | **Repository og user stories** på GitHub | Individuelt |
-| 14:50 | Opsamling og hjemmeopgave | Plenum |
+| 17:00 | **Check-in.** Del dine tre bedste idéer fra tidsrøver-loggen i grupper af tre, og få feedback | Grupper |
+| 17:25 | **Hvor ligger værdien?** Små, gentagne opgaver, fire slags værdi, og sådan regner man | Oplæg |
+| 17:40 | **Øvelse 1: Regn på din tidsrøver.** Brutto, realistisk og én værdi, der ikke er tid | Par |
+| 18:00 | **Sådan lærer en maskine.** Data, træning, test, overfitting og de fire typer opgaver | Oplæg |
+| 18:20 | **Demo: Se en maskine lære.** Byens Cykler forudsiger udlejning i Python | Demo |
+| 18:45 | Pause med mad | |
+| 19:15 | **Øvelse 2: Hvilken slags løsning?** Otte opgaver placeres | Grupper |
+| 19:35 | **Øvelse 3: Træn din egen model** i Teachable Machine | Par |
+| 20:00 | **Demo og øvelse 4: Samme opgave, to slags AI.** Fast regel, trænet model og sprogmodel på 20 meldinger | Demo og par |
+| 20:45 | Opsamling og hjemmeopgave | Plenum |
+
+## *Check-in:* Del dine idéer
+
+Hver person har 5 minutter: læs dine tre bedste idéer fra tidsrøver-loggen op. De andre spørger: Hvem har problemet? Hvad koster det i dag? Hvilke data findes?
 
 ## *Del 1:* Hvor ligger værdien?
 
@@ -111,7 +110,7 @@ Placér de otte opgaver i grupper af 3-4. Vælg mellem regression, klassifikatio
 | G | Flyt ordrer fra webshoppen til økonomisystemet hver nat | |
 | H | Hold en svær personalesamtale | |
 
-### *Øvelse 3:* Træn din egen model (20 min)
+### *Øvelse 3:* Træn din egen model (25 min)
 
 Åbn [Teachable Machine](https://teachablemachine.withgoogle.com), og vælg **Image Project**.
 
@@ -167,64 +166,29 @@ Her er meldingerne:
 3. Ravnsø får ca. 900 meldinger om måneden. Hvad taler for den ene løsning, og hvad taler for den anden?
 4. Kunne de to slags AI arbejde sammen? Hvordan?
 
-## *Del 4:* RPA og intelligent automation
-
-**RPA (Robotic Process Automation)** er software, der klikker, kopierer og taster, som et menneske ville gøre det. RPA er regelbaseret: den gør det samme hver gang.
-
-| RPA er god til | RPA er dårlig til |
-|---|---|
-| Faste trin i faste systemer | Opgaver, hvor man skal forstå tekst |
-| Store mængder ens opgaver | Systemer, der ofte ændrer skærmbilleder |
-| Systemer uden API | Undtagelser og skøn |
-
-**Intelligent automation** kobler RPA og AI: RPA flytter data, og AI læser, forstår og vurderer undervejs. Fx henter RPA fakturaer fra en mappe, en sprogmodel læser beløb og leverandør, og RPA skriver resultatet i økonomisystemet.
-
-**Demo:** AI-styret browserautomatisering med [Skyvern](https://github.com/Skyvern-AI/skyvern), hvor en sprogmodel finder knapper og felter i stedet for faste regler. Hvad er fordelen, og hvad er risikoen?
-
-### *Øvelse 5:* Automatisér en kontoropgave (30 min)
-
-**Opgaven:** Hver morgen skal nye filer i mappen `Indbakke` registreres i et regneark med filnavn, dato og størrelse, og filerne flyttes til mappen `Behandlet`.
-
-| Spor | Værktøj | Sådan |
-|---|---|---|
-| **Grundspor, Windows** | [Power Automate Desktop](https://learn.microsoft.com/power-automate/desktop-flows/introduction) | Nyt flow: hent filer i mappe, for hver fil skriv række i Excel, flyt fil |
-| **Grundspor, alle platforme** | [n8n](https://n8n.io) eller [Node-RED](https://nodered.org) | Læs mappe, lav en tabel, gem som CSV |
-| **Udvidet spor** | n8n med et AI-trin | Læg en sprogmodel ind, der læser hver fil og foreslår en kategori |
-
-**Skriv ned:** Hvilke trin ville gå i stykker, hvis en fil havde et mærkeligt navn? Hvor ville AI gøre løsningen bedre, og hvor ville den gøre den mindre sikker?
-
-## *Del 5:* Vælg dit projekt
-
-1. **Vurdér dine 3 kandidater (10 min)** med pointmodellen i [AI-mulighedskortet](../projekt/ai-mulighedskort.md), trin 3.
-2. **Pitch (2 min pr. person)** dit valg for din gruppe. Gruppen giver én styrke og én bekymring.
-3. **Godkendelse:** Jeg godkender valget eller beder om en justering.
-4. **Repository:** Opret dit repository og de første 5 user stories som issues ([GitHub-guide, trin 2-4](../projekt/github-guide.md)).
-
-!!! tip "Ingen idé?"
-    Vælg en case fra [casekataloget](../projekt/casekatalog.md), og tilpas den til en virksomhed, du kender.
-
-## *Tag* med fra i dag
+## *Tag* med fra i aften
 
 - Værdien sidder i de små, gentagne opgaver. Regn brutto og realistisk.
 - En model er kun så god som dens test på nye data. Mål altid mod den simple løsning.
 - En trænet model kræver mærkede data. En sprogmodel kræver en god prompt. De kan arbejde sammen.
-- RPA flytter data. AI forstår data. Sammen bliver det intelligent automation.
 - Ikke alt skal løses med AI. Moms er en regel.
 
-## *Guider* til dagen
+## *Guider* til aftenen
 
 - [Teknisk grundforståelse](../guider/teknisk-grundforstaaelse.md)
-- [GitHub-guide](../projekt/github-guide.md), trin 2-4
 
 ## *Læsning* til gang 3
 
-- Guiden [Open source-modeller og Ollama](../guider/open-source-modeller.md), afsnit 1-6
-- Guiden [Lokale AI-modeller uden GPU](../guider/lokale-modeller-uden-gpu.md)
-- En kort introduktion til RAG: [Hvad er retrieval augmented generation?](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+Ca. 1 time.
+
+| Tekst | Hvorfor | Tid |
+|---|---|---|
+| [Det agile manifest](https://agilemanifesto.org) og [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html) | Grundlaget for kursets agile ramme. Scrum Guide er 13 sider | 30 min |
+| Digitaliseringsstyrelsen: [Guide til virksomheder om generativ kunstig intelligens](https://digst.dk/media/30850/110324-guide-til-virksomheder-om-generativ-kunstig-intelligens.pdf) | Ansvarlig brug set fra en dansk myndighed | 20 min |
+| [Værktøjsoversigten](../vaerktoejer.md), afsnittet om kriterier for valg af værktøj | Bruges i gang 3 og i din disposition | 10 min |
 
 ## *Prøv* selv
 
-- [ ] Tjek hvor meget RAM din computer har (Windows: **Indstillinger > System > Om**. Mac: **Om denne Mac**)
-- [ ] Installér [Ollama](https://ollama.com) eller [LM Studio](https://lmstudio.ai), og hent en lille model, hvis du kan
-- [ ] Skriv acceptkriterier til dine user stories
-- [ ] Find 3-5 dokumenter fra dit eget projekt, som en RAG-løsning kunne bruge (uden fortrolige oplysninger)
+- [ ] Vælg dine 3 kandidater, og forbered en pitch på 2 minutter af den bedste ([AI-mulighedskortet](../projekt/ai-mulighedskort.md))
+- [ ] Opret GitHub-konto med to-faktor-godkendelse, hvis du ikke har gjort det
+- [ ] Windows: tjek om Power Automate er installeret (søg efter "Power Automate" i startmenuen). Mac og Linux: opret en gratis prøvekonto på [n8n](https://n8n.io), eller installér [Node-RED](https://nodered.org)

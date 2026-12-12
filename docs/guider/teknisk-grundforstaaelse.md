@@ -10,20 +10,20 @@ Du skal ikke være udvikler for at være AI-konsulent. Men du skal vide nok til 
 
 | Lag | Hvad det betyder | Hvor på kurset |
 |---|---|---|
-| **1. Det skal du selv kunne** | Du gør det selv hos kunden, uden hjælp | Gang 1-5 |
-| **2. Det skal du forstå og kunne forklare** | Du kan forklare det for kunden og vurdere, om leverandøren har ret | Gang 3-6 |
-| **3. Det skal du kunne spørge IT om** | Du ved, hvad der skal afklares, og hvem der skal svare | Gang 5-6 |
+| **1. Det skal du selv kunne** | Du gør det selv hos kunden, uden hjælp | Gang 1-6 |
+| **2. Det skal du forstå og kunne forklare** | Du kan forklare det for kunden og vurdere, om leverandøren har ret | Gang 3-8 |
+| **3. Det skal du kunne spørge IT om** | Du ved, hvad der skal afklares, og hvem der skal svare | Gang 6-8 |
 
 ## Lag 1: Det skal du selv kunne
 
 | Færdighed | Hvad det dækker | Hvor I lærte det |
 |---|---|---|
 | **Prompting** | Skrive en prompt med rolle, opgave, kontekst, eksempler, format og grænser. Rette den, når testen viser fejl | Gang 1 |
-| **Claude-projekter** | Oprette et projekt med instruktion og vidensfiler, så en hel afdeling kan bruge det samme | Gang 1 og 3 |
-| **Skills** | Pakke en arbejdsgang, så den bliver gjort ens hver gang. Se [Lær skills](https://hellstern.github.io/laer-skills/) | Gang 4 |
-| **Agenter i OpenCode** | Skrive en agentfil med mål, rettigheder og stopregler, og teste den. Se [Lær OpenCode](https://hellstern.github.io/laer-opencode/) | Gang 4 |
-| **Vibe coding** | Bygge en klikbar prototype i Lovable ud fra en beskrivelse, teste den som en kritisk kunde og vise den frem | Gang 5 |
-| **Test af output** | Lave et testsæt med forventet udfald, før du bygger, og score resultatet bagefter | Gang 1, 2 og 5 |
+| **Claude-projekter** | Oprette et projekt med instruktion og vidensfiler, så en hel afdeling kan bruge det samme | Gang 1 og 4 |
+| **Skills** | Pakke en arbejdsgang, så den bliver gjort ens hver gang. Se [Lær skills](https://hellstern.github.io/laer-skills/) | Gang 5 |
+| **Agenter i OpenCode** | Skrive en agentfil med mål, rettigheder og stopregler, og teste den. Se [Lær OpenCode](https://hellstern.github.io/laer-opencode/) | Gang 5 |
+| **Vibe coding** | Bygge en klikbar prototype i Lovable ud fra en beskrivelse, teste den som en kritisk kunde og vise den frem | Gang 6 |
+| **Test af output** | Lave et testsæt med forventet udfald, før du bygger, og score resultatet bagefter | Gang 1, 2, 6, 8 og 9 |
 | **Regneark til business case** | Sætte minutter, antal og timepris op, skille kontant besparelse fra frigjort tid og vise tre scenarier | Gang 2 |
 
 **Tommelfingerregel:** Hvis kunden kan se det på skærmen inden for en dag, skal du kunne lave det selv.
@@ -90,4 +90,4 @@ Mange SMV'er har ingen IT-afdeling. Så er det en ekstern IT-leverandør, der pa
 - [Guide til vibe coding](vibe-coding.md): prototyper i Lovable
 - Anthropic: [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents): LLM-kald, workflow og agent
 - [Model Context Protocol](https://modelcontextprotocol.io): specifikationen for MCP
-- [Gang 6](../gange/gang-6.md): AI-forordningen, risikoklasser og roller
+- [Gang 7](../gange/gang-7.md): AI-forordningen, risikoklasser og roller
