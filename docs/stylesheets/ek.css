@@ -234,8 +234,10 @@ code, kbd, pre {
   align-items: flex-start;
   margin: 1em 0 2em;
 }
-.ek-intro .ek-hero { flex: 1; margin: 0; }
-.md-typeset .ek-video { flex: 0 0 260px; margin: 0; text-align: center; }
+.ek-intro-text { flex: 1; min-width: 0; }
+.ek-intro .ek-hero { margin: 0 0 1em; }
+.ek-intro-text h2:first-of-type { margin-top: 1em; }
+.md-typeset .ek-video { flex: 0 0 280px; margin: 0; text-align: center; }
 .ek-video video {
   width: 100%;
   border-radius: 6px;
@@ -245,4 +247,11 @@ code, kbd, pre {
 @media (max-width: 700px) {
   .ek-intro { flex-direction: column; }
   .md-typeset .ek-video { flex: none; width: 100%; max-width: 300px; align-self: center; }
+  /* Mobil: videoen lige under infoboksen */
+  .ek-intro-text { display: contents; }
+  .ek-intro .ek-hero { order: 1; }
+  .md-typeset .ek-video { order: 2; }
+  .ek-intro { gap: 0; }
+  .md-typeset .ek-video { margin: 0 0 1em; }
+  .ek-intro-text > :not(.ek-hero) { order: 3; width: 100%; }
 }

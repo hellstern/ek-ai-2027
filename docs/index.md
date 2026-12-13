@@ -7,11 +7,23 @@ hide:
 
 <div class="ek-intro" markdown>
 
+<div class="ek-intro-text" markdown>
+
 <div class="ek-hero" markdown>
 
 **Akademiuddannelsen i informationsteknologi · Valgfrit modul Vf26 · 10 ECTS**
 
 11 aftener fra 25. januar til 12. april 2027, kl. 17:00-21:00. To af aftenerne er online kl. 17:00-20:00. Fokus er praksis: du bygger en AI-løsning til et konkret problem fra din egen arbejdsplads og forsvarer den til eksamen.
+
+</div>
+
+## *Sådan* er kurset bygget op
+
+- **Praksis først.** Hver gang tager udgangspunkt i en øvelse. Teorien kommer på i det omfang, øvelsen kræver det.
+- **Dit eget projekt.** Du finder et problem i gang 1-2, vælger det i gang 3 og bygger løsningen i tre sprints fra gang 4 til gang 11.
+- **Agil tilgang.** Issues som user stories, Kanban-board på GitHub, sprintreview og retrospektiv.
+- **To spor.** Alle øvelser har et grundspor (no-code og skabeloner) og et udvidet spor (kode og egne opsætninger).
+- **Læsning mellem gangene.** 1-2 timers læsning og en lille "prøv selv"-opgave.
 
 </div>
 
@@ -24,14 +36,6 @@ hide:
 </figure>
 
 </div>
-
-## *Sådan* er kurset bygget op
-
-- **Praksis først.** Hver gang tager udgangspunkt i en øvelse. Teorien kommer på i det omfang, øvelsen kræver det.
-- **Dit eget projekt.** Du finder et problem i gang 1-2, vælger det i gang 3 og bygger løsningen i tre sprints fra gang 4 til gang 11.
-- **Agil tilgang.** Issues som user stories, Kanban-board på GitHub, sprintreview og retrospektiv.
-- **To spor.** Alle øvelser har et grundspor (no-code og skabeloner) og et udvidet spor (kode og egne opsætninger).
-- **Læsning mellem gangene.** 1-2 timers læsning og en lille "prøv selv"-opgave.
 
 ## *Undervisnings*gange
 
