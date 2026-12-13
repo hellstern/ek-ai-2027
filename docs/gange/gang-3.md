@@ -74,7 +74,7 @@ Se hele [værktøjsoversigten](../vaerktoejer.md).
 
 ### *Øvelse 2:* Vurdér to værktøjer (15 min)
 
-Ravnsø vil automatisere registreringen af fakturaer fra håndværkere. Sammenlign Power Automate Desktop og n8n på de otte kriterier. Giv hvert kriterium grøn, gul eller rød, og skriv, hvilket værktøj I ville anbefale Ravnsø, og hvad der skal undersøges først.
+Ravnsø vil automatisere registreringen af fakturaer fra håndværkere. Sammenlign Power Automate Desktop og n8n på de otte kriterier. Giv hvert kriterium grøn, gul eller rød, og skriv, hvilket værktøj I ville foreslå jeres direktør, og hvad der skal undersøges først.
 
 ## *Del 3:* Vælg dit projekt
 
@@ -84,7 +84,7 @@ Ravnsø vil automatisere registreringen af fakturaer fra håndværkere. Sammenli
 4. **Repository:** Opret dit repository og de første 5 user stories som issues ([GitHub-guide, trin 2-4](../projekt/github-guide.md)).
 
 !!! tip "Ingen idé?"
-    Vælg en case fra [casekataloget](../projekt/casekatalog.md), og tilpas den til en virksomhed, du kender.
+    Vælg en case fra [casekataloget](../projekt/casekatalog.md), og tilpas den til din egen arbejdsplads.
 
 ## *Del 4:* Agil tilgang og GitHub
 
@@ -94,6 +94,8 @@ Ravnsø vil automatisere registreringen af fakturaer fra håndværkere. Sammenli
 - **Fungerende software** frem for omfattende dokumentation
 - **Samarbejde med kunden** frem for kontraktforhandling
 - **At reagere på forandringer** frem for at følge en plan
+
+Manifestet blev skrevet til softwarefirmaer og deres kunder. Når du bygger en løsning på din egen arbejdsplads, er "kunden" dine kolleger og din leder, altså dem, der skal bruge løsningen.
 
 | | Scrum | Kanban |
 |---|---|---|

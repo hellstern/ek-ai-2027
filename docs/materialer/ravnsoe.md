@@ -1,10 +1,12 @@
 # *Ravnsø* Boligservice A/S
 
-**Fiktiv kunde · Kursets gennemgående case**
+**Fiktiv virksomhed · Kursets gennemgående case**
 
 Ravnsø Boligservice A/S administrerer almene boliger og har 54 medarbejdere i fire afdelinger: Øst, Midt, Vest og Administration. Beboerne melder fejl via en app og en formular på beboerportalen, og driften sorterer ca. 900 fejlmeldinger om måneden i hånden. IT er én medarbejder, Jonas, og en ekstern leverandør.
 
 Virksomheden, medarbejderne, beboerne og alle meldinger er opdigtede.
+
+**Din rolle:** I øvelserne er du selv ansat hos Ravnsø. Direktøren har sat en lille arbejdsgruppe af medarbejdere fra forskellige afdelinger til at finde ud af, hvordan Ravnsø kan bruge AI, og du er med i den. Det svarer til den rolle, du kan tage på din egen arbejdsplads efter kurset.
 
 ## *Personerne*
 

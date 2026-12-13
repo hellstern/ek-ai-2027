@@ -49,7 +49,7 @@ Grupper med 3-4 personer. Hver studerende har 20 minutter, så formatet ligner e
 
 - Hvorfor valgte du netop den AI-teknik og de værktøjer?
 - Hvordan har du testet løsningen, og hvor fejler den?
-- Hvad ville der ske, hvis løsningen blev taget i brug hos en rigtig virksomhed i morgen?
+- Hvad ville der ske, hvis løsningen blev taget i brug på din arbejdsplads i morgen?
 - Hvilken risikoklasse har løsningen efter AI-forordningen?
 - Hvad lærte du i dine retrospektiver, og hvad ændrede du?
 

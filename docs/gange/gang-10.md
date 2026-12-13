@@ -4,7 +4,7 @@
 
 [Åbn slides](../slides/gang-10.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-10-arbejdsark.pdf){ .md-button }
 
-I aften øver du dig i at forklare din løsning til dem, der skal bruge og betale for den. Du kobler dit produkt til kursets teori, giver og får feedback på dispositionen, og du lærer, hvordan et godt eksamensoplæg er bygget op. Resten af aftenen bruger du på at gøre produktet færdigt.
+I aften øver du dig i at forklare din løsning til dem, der skal bruge den, og dem, der skal beslutte, om den tages i brug. Du kobler dit produkt til kursets teori, giver og får feedback på dispositionen, og du lærer, hvordan et godt eksamensoplæg er bygget op. Resten af aftenen bruger du på at gøre produktet færdigt.
 
 ## *Mål* for aftenen
 
@@ -19,7 +19,7 @@ I aften øver du dig i at forklare din løsning til dem, der skal bruge og betal
 |---|---|---|
 | 17:00 | **Check-in.** Status på sprint 3 | Plenum |
 | 17:10 | **Formidling til samarbejdspartnere.** Fra teknik til beslutning | Oplæg |
-| 17:30 | **Øvelse 1: Tre minutter med direktøren** | Par |
+| 17:30 | **Øvelse 1: Tre minutter med din chef** | Par |
 | 17:55 | **Øvelse 2: Kursets emner i dit projekt** | Individuelt og grupper |
 | 18:20 | **Dispositionen.** Hvad skal den indeholde, og hvordan kobler den produkt og teori? | Oplæg |
 | 18:35 | Pause med mad | |
@@ -30,7 +30,7 @@ I aften øver du dig i at forklare din løsning til dem, der skal bruge og betal
 
 ## *Del 1:* Formidling til samarbejdspartnere
 
-Læringsmålet kræver, at du kan "formidle anvendelse og muligheder såvel generelt som specifikt indenfor specialiseringen til samarbejdspartnere". En samarbejdspartner er sjældent en, der vil høre om embeddings. Det er en leder, en kunde eller en kollega, der skal beslutte, om løsningen skal bruges.
+Læringsmålet kræver, at du kan "formidle anvendelse og muligheder såvel generelt som specifikt indenfor specialiseringen til samarbejdspartnere". En samarbejdspartner er sjældent en, der vil høre om embeddings. Det er din leder, en kollega eller en anden afdeling på din arbejdsplads, der skal beslutte, om løsningen skal bruges.
 
 | Beslutningstageren spørger | Du svarer med |
 |---|---|
@@ -42,9 +42,9 @@ Læringsmålet kræver, at du kan "formidle anvendelse og muligheder såvel gene
 
 **Tre regler:** Sig det vigtigste først. Vis det, der virker, i stedet for at forklare det. Vær ærlig om grænserne. En beslutningstager, der opdager en skjult begrænsning, stoler ikke på resten.
 
-### *Øvelse 1:* Tre minutter med direktøren (25 min)
+### *Øvelse 1:* Tre minutter med din chef (25 min)
 
-Arbejd i par. Den ene spiller direktør i den virksomhed, dit projekt er lavet til. Den anden har 3 minutter til at forklare løsningen og få et ja til næste skridt. Direktøren må afbryde og stille ét kritisk spørgsmål. Byt roller.
+Arbejd i par. Fortæl kort din makker, hvem der skal sige ja til din løsning på din arbejdsplads, fx din nærmeste leder eller direktøren. Makkeren spiller den person. Du har 3 minutter til at forklare løsningen og få et ja til næste skridt. Chefen må afbryde og stille ét kritisk spørgsmål. Byt roller.
 
 Skriv bagefter i arbejdsarket: Hvilket spørgsmål kunne du ikke svare godt på? Hvilket fagudtryk skulle du have undgået?
 

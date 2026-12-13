@@ -234,9 +234,9 @@ Udfyld observationsarket i arbejdsarket: Hvilke agenter blev startet? Hvad bad p
 
 ### *Øvelse 6:* Fire ønsker fra fire brancher (25 min)
 
-Vælg det enkleste niveau, der løser opgaven, og sig, hvad der skal være på plads først. Ét ønske skal I sige nej til i den form, kunden har bedt om.
+Forestil dig, at du arbejder i virksomheden, og at ønsket kommer fra din chef eller en kollega. Vælg det enkleste niveau, der løser opgaven, og sig, hvad der skal være på plads først. Ét ønske skal I sige nej til i den form, det er stillet.
 
-| # | Kunde | Ønsket |
+| # | Virksomhed | Ønsket |
 |---|---|---|
 | 1 | Revisionsfirma, 40 ansatte | "Hver måned laver vi den samme rapport til 60 kunder ud fra tal i de samme tre systemer. Det tager to dage. Kan AI gøre det?" |
 | 2 | Rejsebureau, 20 ansatte | "Vi vil have en AI, der planlægger grupperejser: finder fly og hoteller, spørger kunden, når noget ikke passer, og booker og betaler til sidst." |

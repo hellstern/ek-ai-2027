@@ -60,7 +60,7 @@ Claude for PowerPoint er et tilføjelsesprogram, der åbner Claude som et panel 
 
 - Det kræver en betalt Claude-konto (Pro, Max, Team eller Enterprise) og PowerPoint fra Microsoft 365 på Windows, Mac eller nettet.
 - Tilføjelsesprogrammet findes i Microsoft Marketplace som "Claude by Anthropic for PowerPoint" og er i beta.
-- Det er især nyttigt hos kunder, der har en fast skabelon og et fast design.
+- Det er især nyttigt på arbejdspladser, der har en fast skabelon og et fast design.
 
 ## Samme indhold som Marp
 

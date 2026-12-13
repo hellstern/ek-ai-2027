@@ -430,6 +430,7 @@ def gang_7():
             raekkehoejde_mm=11, bredder=[1.6, 0.7, 4.7])
     a.tekstfelt("Sum nu og sum fremtid (højst 16 hver)", 8)
     a.tekstfelt("Det spørgsmål, vi mangler svar på", 12)
+    a.tekstfelt("Min egen arbejdsplads: hvor ligger den på de otte udsagn, og hvorfor?", 18)
     a.overskrift("Øvelse 3: AI-politik for Ravnsø på én side")
     a.tekstfelt("Gælder fra, ejer og ses igen (dato)", 8)
     for felt in ["1. Derfor har vi en politik", "2. De værktøjer må du bruge", "4. Du står inde for resultatet",
@@ -440,6 +441,7 @@ def gang_7():
     a.overskrift("Øvelse 4: Stresstest med scenariekort")
     a.tabel(["Kort", "Svar / halvt / intet", "Hvad mangler?"],
             faste=[str(i) for i in range(1, 15)], raekkehoejde_mm=9, bredder=[0.6, 1.4, 5])
+    a.tekstfelt("Min egen arbejdsplads: tre kort slået op i vores AI-politik, eller hvem der burde eje en politik", 18)
     a.gem()
 
 
@@ -489,7 +491,7 @@ def gang_9():
 def gang_10():
     a = Ark("gang-10-arbejdsark.pdf", "Gang 10: Arbejdsark", "Formidling og disposition")
     a.navnefelter()
-    a.overskrift("Øvelse 1: Tre minutter med direktøren")
+    a.overskrift("Øvelse 1: Tre minutter med din chef")
     a.tekstfelt("Min første sætning: problemet og værdien i modtagerens ord", 16)
     a.tekstfelt("Det spørgsmål, jeg ikke kunne svare godt på", 14)
     a.tekstfelt("Fagudtryk, jeg skulle have undgået", 10)

@@ -6,7 +6,7 @@
     Guiden er oprindeligt lavet til et 8-ugers AI-forløb og er tilpasset dette kursus. Eksemplerne bruger fiktive virksomheder, bl.a. Ravnsø Boligservice A/S, som også er kursets gennemgående case.
 
 
-Hvad Vibe Coding ændrer for virksomheder og konsulenter, og hvordan du selv bygger en lille app ved at skrive, hvad den skal kunne.
+Hvad Vibe Coding ændrer for virksomheder og medarbejdere, og hvordan du selv bygger en lille app ved at skrive, hvad den skal kunne.
 
 ## Hvad er Vibe Coding?
 
@@ -16,7 +16,7 @@ Vibe Coding betyder, at du laver software ved at beskrive, hvad du vil have, i a
 - Udtrykket blev brugt første gang af AI-forskeren Andrej Karpathy i februar 2025.
 - Det bruges både af udviklere, der vil arbejde hurtigere, og af folk uden programmeringsbaggrund, der vil bygge prototyper og små værktøjer.
 
-**Din rolle som konsulent:** Du skal ikke kunne kode. Du skal kunne beskrive behovet præcist, afprøve løsningen kritisk og vurdere, om den holder.
+**Din rolle:** Du skal ikke kunne kode. Du skal kunne beskrive behovet på din arbejdsplads præcist, afprøve løsningen kritisk og vurdere, om den holder.
 
 ## Guiden bygger på to analyser fra DI
 
@@ -51,7 +51,7 @@ Videoerne i guiden er klip fra konferencen. Linkene åbner DI's videoafspiller d
 
 ## Value gap: jo dygtigere, desto mindre omsætning
 
-Når en opgave på 20 timer kan løses på 2, får kunden samme værdi eller mere. Men en konsulent, der fakturerer pr. time, mister 90 % af omsætningen på opgaven.
+Når en opgave på 20 timer kan løses på 2, får kunden samme værdi eller mere. Men en virksomhed, der fakturerer pr. time, mister 90 % af omsætningen på opgaven. Det rammer alle, der sælger tid: rådgivere, revisorer, advokater, bureauer og IT-firmaer. Sælger din arbejdsplads timer, er det et spørgsmål, ledelsen skal forholde sig til.
 
 Ifølge Morten Saxnæs flytter værdien til det, AI ikke kan automatisere:
 
@@ -65,7 +65,7 @@ Virksomheder skal prissætte værdi og resultater frem for tid, for mange med fa
 
 ## Hvor kommer fremtidens seniorer fra?
 
-- Konsulenthuse har været bygget som en pyramide: mange juniorer laver analyse, research og dokumentation, få seniorer sætter retning.
+- Mange videnvirksomheder, fx konsulenthuse, revisorer og advokater, har været bygget som en pyramide: mange juniorer laver analyse, research og dokumentation, få seniorer sætter retning.
 - Når AI kan løse store dele af junioropgaverne, bliver der færre i bunden og relativt flere erfarne profiler.
 - Det giver bedre rentabilitet på kort sigt, men udhuler talentpipelinen på lang sigt.
 - De virksomheder, der både effektiviserer og investerer i næste generation, står stærkest.
@@ -87,13 +87,15 @@ Virksomheder skal prissætte værdi og resultater frem for tid, for mange med fa
 
 I årtier har konsulenter, revisorer og advokater solgt tid. AI bryder sammenhængen mellem indsats og pris: research på en time i stedet for en dag, rapportudkast på minutter.
 
-- **Dilemmaet:** Bliver du mere effektiv, falder timerne og dermed omsætningen. Du bliver straffet for at gøre arbejdet bedre.
+- **Dilemmaet:** Bliver virksomheden mere effektiv, falder timerne og dermed omsætningen. Den bliver straffet for at gøre arbejdet bedre.
 - **Muligheden:** De frigjorte timer kan bruges på flere kunder, nye ydelser eller højere kvalitet, hvis prismodellen følger med.
 - **Værdien** ligger i det, der ikke kan måles i minutter: erfaringen, der gør det rigtigt første gang, trygheden ved en rådgiver, der kan stå på mål for resultatet, og kvaliteten, der holder i praksis.
 
 Det handler ikke om at droppe timesedlen helt, men om en model, der honorerer det, kunden faktisk får.
 
 ## Morten Saxnæs' fire råd
+
+Rådene er skrevet til virksomheder, der sælger rådgivning. Råd 4 virker også internt: Når du præsenterer en AI-løsning for din ledelse, så tal om effekten, ikke om de timer, du har brugt.
 
 - **1. Stop med at forklare timer** Tal om den beslutning, du hjælper kunden med at træffe. Kan det ikke forklares, er det et værdiproblem, ikke et timeproblem.
 - **2. Skil produktion og vurdering ad** Vær tydelig om den faglige vurdering, prioritering og det ansvar, der ligger bag. Det er her, værdien skabes.
@@ -111,7 +113,7 @@ Det handler ikke om at droppe timesedlen helt, men om en model, der honorerer de
 | Problemet | Løsningen | Prototype | Grænsen |
 |---|---|---|---|
 | <strong>Tilbud i et Excel-ark,</strong> kun ejeren forstår | En tilbudsberegner med faste priser, som alle kan bruge | 1 dag | Priserne skal holdes ved lige af én fast person |
-| <strong>Booking</strong> af lokaler, biler eller udstyr på en tavle | En lille intern bookingside | 1 dag | Login med kundens egne konti kræver IT |
+| <strong>Booking</strong> af lokaler, biler eller udstyr på en tavle | En lille intern bookingside | 1 dag | Login med medarbejdernes egne konti kræver IT |
 | <strong>Uenighed før et systemkøb</strong> | En klikbar prototype, der gør kravene konkrete før køb eller udbud | 1-2 dage | Prototypen er en kravspecifikation, ikke systemet |
 | <strong>Nye medarbejdere</strong> får en mappe og en mail | En onboarding-tjekliste med opgaver, links og ansvarlige | 1 dag | Persondata om medarbejdere skal ikke ligge i en prototype |
 | <strong>Tal, ingen kigger på</strong> | Et dashboard med fem nøgletal fra en månedlig CSV-eksport | 1 dag | Direkte kobling til økonomisystemet er en integration |
@@ -123,7 +125,7 @@ Det handler ikke om at droppe timesedlen helt, men om en model, der honorerer de
 - **Login og adgang** Hvem må bruge den, og logger de ind med deres egen Microsoft 365-konto? Det skal IT sætte op.
 - **Rigtige data** Fiktive data er fine i en prototype. Rigtige kunde- eller medarbejderdata kræver styr på GDPR og databehandleraftaler.
 - **Drift og fejl** Backup, logning, opdateringer og en person, der retter fejl. Det er ofte det meste af arbejdet.
-- **En ejer** Hvem holder priser, tekster og regler ved lige, når konsulenten er gået?
+- **En ejer** Hvem holder priser, tekster og regler ved lige, når den, der byggede løsningen, er videre med noget andet?
 
 *Estimér prototypen og løsningen i drift hver for sig <span class="sep">·</span> Spørgsmålene til IT står i guiden Teknisk grundforståelse*
 
@@ -132,8 +134,8 @@ Det handler ikke om at droppe timesedlen helt, men om en model, der honorerer de
 Drøft i grupper af 3, og notér jeres svar:
 
 1. Hvilke af de fem forandringer kan du se i den branche, du kommer fra?
-2. Hvor kunne en hurtig prototype have hjulpet en virksomhed, du kender?
-3. Hvis du som AI-konsulent løser en opgave på 2 timer, som kunden forventer tager 20, hvordan vil du så prissætte den?
+2. Hvor kunne en hurtig prototype have hjulpet på din arbejdsplads, fx før et systemkøb?
+3. Hvis din afdeling kan løse en opgave på 2 timer, som før tog 20, hvad skal de 18 timer så bruges på, og hvem bestemmer det?
 4. Hvad er "vurderingen" i dit arbejde, altså det, AI ikke kan levere for dig?
 
 ## Her kan du prøve Vibe Coding
@@ -153,7 +155,7 @@ Gratisvilkårene ændrer sig ofte. Tjek prissiden, før du planlægger noget st�
 
 ## Byg et AI-modenhedstjek
 
-### Opgave: Byg en lille web-app, hvor en SMV svarer på 8 spørgsmål og får en score og tre anbefalinger. Den kan du bruge som prototype i et kundemøde.
+### Opgave: Byg en lille web-app, hvor dine kolleger svarer på 8 spørgsmål om, hvor klar jeres afdeling er til AI, og får en score og tre anbefalinger. Den kan du bruge som oplæg til et afdelingsmøde.
 
 ## Før du starter
 
@@ -161,13 +163,13 @@ Gratisvilkårene ændrer sig ofte. Tjek prissiden, før du planlægger noget st�
 2. **Du har 5 credits pr. dag.** Hver besked til Lovable bruger credits. Brug derfor tid på din første prompt, og saml flere rettelser i én besked.
 3. Løber du tør, så fortsæt i **[Claude](https://claude.ai)** eller **[Bolt.new](https://bolt.new)** med samme prompt.
 
-**Brug ikke rigtige kundedata.** Værktøjerne kører på servere uden for EU, og det du bygger, kan være offentligt på gratisplanen. Brug opdigtede eksempler.
+**Brug ikke rigtige data fra din arbejdsplads.** Værktøjerne kører på servere uden for EU, og det du bygger, kan være offentligt på gratisplanen. Brug opdigtede eksempler.
 
 ## Kopiér prompten, og tilpas den gerne
 
 ```text
-Byg en web-app på dansk, der hedder "AI-modenhedstjek for små virksomheder".
-Målgruppe: ejere og ledere i virksomheder med 5-50 ansatte.
+Byg en web-app på dansk, der hedder "AI-modenhedstjek for vores afdeling".
+Målgruppe: medarbejdere og ledere i en afdeling på en arbejdsplads.
 
 Funktioner:
 1. Forside med en kort forklaring og en Start-knap.
@@ -185,14 +187,14 @@ Teknik: ingen login og ingen database. Alt kører i browseren.
 Alle tekster skal være på dansk.
 ```
 
-## Test som en kritisk kunde
+## Test som en kritisk kollega
 
 Når appen er bygget, så afprøv den, før du retter noget:
 
 - [ ] Svar **1 på alle spørgsmål**. Får du 0 % eller 20 %, og giver det mening?
 - [ ] Svar **5 på alle spørgsmål**. Bliver niveauet "Klar"?
 - [ ] Passer anbefalingerne til de emner, du gav lav score?
-- [ ] Er spørgsmålene forståelige for en ejer af et VVS-firma?
+- [ ] Er spørgsmålene forståelige for en kollega, der aldrig har brugt AI?
 - [ ] Ser det ordentligt ud på mobil? (Lovable har en mobilvisning i preview.)
 - [ ] Står der noget forkert, opdigtet eller på engelsk?
 
@@ -204,7 +206,7 @@ Eksempel på en god rettelsesprompt:
 
 ```text
 Ret følgende:
-1. Spørgsmål 3 er for teknisk. Omformulér det, så en håndværksmester forstår det.
+1. Spørgsmål 3 er for teknisk. Omformulér det, så en kollega uden IT-baggrund forstår det.
 2. Scoren skal regnes sådan, at 1 på alle svar giver 0 % og 5 giver 100 %.
 3. Anbefalingerne skal være konkrete, fx "Start med at bruge AI til tilbudsskrivning".
 4. Tilføj en knap, der kopierer resultatet, så det kan sendes på mail.
@@ -216,14 +218,14 @@ Ret følgende:
 
 1. Klik på **Publish** øverst til højre i Lovable. Du får et link, der ender på `lovable.app`.
 2. Åbn linket på din telefon, og send det til sidemanden.
-3. Vis appen for gruppen på 2 minutter: Hvem er kunden? Hvad viser appen? Hvad ville du ændre, hvis det skulle bruges i virkeligheden?
+3. Vis appen for gruppen på 2 minutter: Hvem skal bruge den? Hvad viser appen? Hvad ville du ændre, hvis det skulle bruges i virkeligheden?
 
 **Ekstra udfordringer, hvis du har credits tilbage:**
 
-- Tilpas spørgsmålene til én bestemt branche, fx detailhandel eller rådgivning.
-- Lav en **variant B:** en værdiberegner, hvor man taster timer før AI, timer med AI og timepris, og ser forskellen på timebetaling og en fast pris. Det er value gap fra DI-artiklen, gjort konkret.
+- Tilpas spørgsmålene til din egen afdeling eller branche.
+- Lav en **variant B:** en værdiberegner, hvor man taster timer før AI, timer med AI og timepris, og ser, hvor mange timer og kroner der frigøres om året. Det er regnestykket fra gang 2, gjort til et værktøj.
 
-## Før du viser en vibe-kodet løsning til en kunde
+## Før du viser en vibe-kodet løsning til kolleger eller ledelse
 
 - [ ] Du har selv afprøvet alle funktioner og regnestykker
 - [ ] Der er ingen rigtige kunde- eller persondata i appen

@@ -29,7 +29,7 @@ table { font-size: 0.74em; }
 | 17:40 | Øvelse 2: Byg flyttesynet |
 | 18:15 | Øvelse 3: Byt app, og test den |
 | 18:35 | Pause med mad |
-| 19:05 | Øvelse 4: Svaret til kunden |
+| 19:05 | Øvelse 4: Svaret til driftslederen |
 | 19:20 | MCP |
 | 19:40 | Øvelse 5: Kobl en MCP-server på |
 | 20:15 | Projektværksted |
@@ -60,7 +60,7 @@ table { font-size: 0.74em; }
 - Login og adgang
 - Rigtige data og GDPR
 - Drift, backup og fejlretning
-- En ejer, når konsulenten er gået
+- En ejer, når projektet er slut
 
 ---
 

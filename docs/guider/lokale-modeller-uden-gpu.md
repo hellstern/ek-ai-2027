@@ -8,7 +8,7 @@ Supplerende materiale · Kør AI på din egen computer
 
 De fleste tror, at man skal have en dyr computer med et kraftigt grafikkort for at køre AI selv. Det er ikke rigtigt. En række små sprogmodeller kører fint på en almindelig bærbar med kun processoren (CPU) og nok hukommelse (RAM). De kan skrive, opsummere, forklare kode og løse enkle opgaver, uden at I betaler for API-kald, og uden at teksten forlader maskinen.
 
-I skal ikke bruge lokale modeller i stedet for Claude. Men som AI-konsulenter skal I kunne svare, når en kunde spørger: "Kan vi ikke bare køre det selv?" Det her materiale giver jer et første, praktisk svar.
+I skal ikke bruge lokale modeller i stedet for Claude. Men I skal kunne svare, når en kollega eller jeres leder spørger: "Kan vi ikke bare køre det selv?" Det her materiale giver jer et første, praktisk svar.
 
 ## Først: CPU, GPU og RAM
 
@@ -42,7 +42,7 @@ Sammenlign med de store modeller bag fx Claude. De er mange gange større og kr�
 
 ## Hvorfor køre en model lokalt?
 
-- **Data bliver hos jer.** Prompten og svaret behandles på jeres egen maskine. Det er relevant for kunder med fortrolige data, persondata eller krav om, at data ikke sendes til en cloudtjeneste uden for EU.
+- **Data bliver hos jer.** Prompten og svaret behandles på jeres egen maskine. Det er relevant for virksomheder med fortrolige data, persondata eller krav om, at data ikke sendes til en cloudtjeneste uden for EU.
 - **Ingen løbende pris pr. kald.** Modellen er gratis at hente. Prisen er jeres egen strøm og maskintid.
 - **Virker offline.** Når modellen er hentet, kræver den ikke internet.
 - **I lærer, hvordan modellerne virker.** I ser med egne øjne, hvad modelstørrelse betyder for kvalitet og hastighed.
@@ -112,11 +112,11 @@ Det er retningslinjer, ikke garantier. Processorens hastighed, hvor meget modell
 
 ## Det skal I vide om licenserne
 
-"Gratis at hente" er ikke det samme som "fri til alt". Når I senere anbefaler en model til en kunde, er licensen det første, I tjekker.
+"Gratis at hente" er ikke det samme som "fri til alt". Når I senere foreslår en model til brug på jeres arbejdsplads, er licensen det første, I tjekker.
 
 - **Apache 2.0 og MIT** (Qwen3.5, Granite, Ministral, Gemma 4, Phi-4-mini, DeepSeek-R1) må bruges kommercielt og ændres.
 - **Qwen2.5-Coder 3B** er udgivet under en forskningslicens, der ikke tillader kommerciel brug. Søstermodellerne `qwen2.5-coder:1.5b` og `qwen2.5-coder:7b` er under Apache 2.0.
-- **Llama 3.2** og **Gemma 3** har producentens egne vilkår med regler for, hvad modellen må bruges til. Læs dem, før en kunde bygger noget på dem.
+- **Llama 3.2** og **Gemma 3** har producentens egne vilkår med regler for, hvad modellen må bruges til. Læs dem, før I bygger noget på dem.
 
 ## Øvelse: Test to modeller mod hinanden (30 min)
 
@@ -137,7 +137,7 @@ Arbejd to og to. I skal bruge mindst 8 GB RAM. Har ingen af jer det, så brug `q
 | Logik: rigtigt svar? | | | |
 | Hastighed (sek. til svar) | | | |
 
-5. **Diskutér:** En kunde med 20 ansatte vil bruge AI til at opsummere interne dokumenter med persondata. Vil I anbefale en lokal model, Claude eller begge? Hvad skal kunden vide, før de beslutter sig?
+5. **Diskutér:** Jeres arbejdsplads vil bruge AI til at opsummere interne dokumenter med persondata. Vil I foreslå en lokal model, Claude eller begge? Hvad skal ledelsen vide, før den beslutter sig?
 
 ## Brug AI klogt
 

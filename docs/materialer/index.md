@@ -1,10 +1,10 @@
 # *Materialer*
 
-Datasæt, skabeloner og kundemateriale til øvelserne. Alle virksomheder, personer, beboere og meldinger er fiktive, så de må gerne bruges i gratis AI-værktøjer.
+Datasæt, skabeloner og casemateriale til øvelserne. Alle virksomheder, personer, beboere og meldinger er fiktive, så de må gerne bruges i gratis AI-værktøjer.
 
 ## *Kursets* gennemgående case
 
-[Ravnsø Boligservice A/S](ravnsoe.md) er en fiktiv boligorganisation, som går igen i øvelserne fra gang 1 til 8. Ved at arbejde med samme kunde kan du se, hvordan prompting, machine learning, RAG, skills, agenter, vibe coding og AI-politik løser forskellige dele af samme virksomheds problemer.
+[Ravnsø Boligservice A/S](ravnsoe.md) er en fiktiv boligorganisation, som går igen i øvelserne fra gang 1 til 8. I øvelserne er du ansat hos Ravnsø. Ved at arbejde med samme virksomhed kan du se, hvordan prompting, machine learning, RAG, skills, agenter, vibe coding og AI-politik løser forskellige dele af samme virksomheds problemer.
 
 ## *Filer*
 
@@ -21,7 +21,7 @@ Datasæt, skabeloner og kundemateriale til øvelserne. Alle virksomheder, person
 | [ravnsoe-aktive-pr-maaned.csv](ravnsoe-aktive-pr-maaned.csv) | Aktive brugere pr. måned | Gang 2 (udvidet spor) |
 | [Ravnsøs beboerhåndbog](ravnsoe-beboerhaandbog.md) | Husorden, vaskeri, affald og fejlmeldinger. Til RAG | Gang 4 |
 | [ravnsoe-drift.zip](ravnsoe-drift.zip) | Skabelon til en agentfil i OpenCode (pak ud til `ravnsoe-drift.md`) | Gang 8 |
-| [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md) | Kundens AI-brug, hændelser og fakta | Gang 7 |
+| [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md) | Ravnsøs AI-brug, hændelser og fakta | Gang 7 |
 
 Højreklik og vælg **Gem link som**, hvis en fil åbner i browseren i stedet for at blive hentet.
 

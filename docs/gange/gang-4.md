@@ -75,7 +75,7 @@ Giv de samme tre opgaver til den lokale model og til Claude. Udfyld sammenlignin
 2. Skriv en kort mail til en kunde, hvor du flytter et møde fra tirsdag til torsdag
 3. Forklar et fagbegreb fra din egen branche for en ny kollega
 
-**Slå wifi fra** og prøv igen med den lokale model. Virker den stadig? Hvad betyder det for en kunde med fortrolige data?
+**Slå wifi fra** og prøv igen med den lokale model. Virker den stadig? Hvad betyder det for en virksomhed med fortrolige data, fx din egen?
 
 ## *Del 2:* En gratis model er ikke en gratis løsning
 
@@ -84,7 +84,7 @@ Giv de samme tre opgaver til den lokale model og til Claude. Udfyld sammenlignin
 | Data ikke må forlade virksomheden | Kvaliteten skal være meget høj |
 | Opgaverne er simple og mange | Ingen kan drive og opdatere løsningen |
 | Der ikke er internet | Licensen ikke er tjekket |
-| Prisen pr. token bliver for høj | Modellen kommer fra et land, kunden ikke vil støtte sig til |
+| Prisen pr. token bliver for høj | Modellen kommer fra et land, virksomheden ikke vil støtte sig til |
 
 **Find den rigtige model:** Brug leaderboards som Artificial Analysis til sprogmodeller og MTEB til embedding-modeller. Se guidens afsnit 15.
 
@@ -141,7 +141,7 @@ Sprint 1 er den længste. I gang 5 og 6 er der projekttid, så brug den til at k
 
 ## *Tag* med fra i aften
 
-- En åben model kan køre hos kunden, men kvalitet, drift og licens skal tjekkes.
+- En åben model kan køre i jeres egen virksomhed, men kvalitet, drift og licens skal tjekkes.
 - RAM afgør, hvilken model din computer kan køre.
 - RAG giver en model adgang til dokumenter, den aldrig er trænet på.
 - Test altid spørgsmål, hvor svaret ikke står i dokumenterne.
