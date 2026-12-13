@@ -25,7 +25,7 @@ table { font-size: 0.74em; }
 |---|---|
 | 17:00 | Check-in |
 | 17:10 | Formidling til samarbejdspartnere |
-| 17:30 | Øvelse 1: Tre minutter med direktøren |
+| 17:30 | Øvelse 1: Tre minutter med din chef |
 | 17:55 | Øvelse 2: Kursets emner i dit projekt |
 | 18:20 | Dispositionen |
 | 18:35 | Pause med mad |

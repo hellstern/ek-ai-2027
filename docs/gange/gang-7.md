@@ -4,7 +4,7 @@
 
 [Åbn slides](../slides/gang-7.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-7-arbejdsark.pdf){ .md-button }
 
-I aften hjælper du Ravnsøs direktør, der vil have styr på AI uden at forbyde det. Du klassificerer Ravnsøs brug af AI efter AI-forordningen, måler, hvor klar virksomheden er, og skriver en AI-politik på én side, som en anden gruppe stresstester. Til sidst klassificerer du dit eget projekt.
+I aften arbejder du med de rammer, enhver arbejdsplads har brug for, når medarbejderne bruger AI. Ravnsøs direktør har bedt AI-arbejdsgruppen om at skabe styr på AI uden at forbyde det. Du klassificerer Ravnsøs brug af AI efter AI-forordningen, måler, hvor klar virksomheden er, og skriver en AI-politik på én side, som en anden gruppe stresstester. Undervejs holder du det op mod din egen arbejdsplads, og til sidst klassificerer du dit eget projekt.
 
 ## *Mål* for aftenen
 
@@ -83,6 +83,8 @@ Kilde: Holmström, J. (2022). From AI to digital transformation: The AI readines
 
 Udfyld parathedsskemaet i arbejdsarket. Bliv enige om en score for hvert af de otte udsagn, og skriv den oplysning, scoren bygger på. Et tal uden begrundelse tæller ikke. Skriv til sidst det spørgsmål, I mangler svar på.
 
+**Din egen arbejdsplads:** Hvor ville du sætte din egen arbejdsplads på de samme otte udsagn? Notér det i arbejdsarket. Det er god baggrund til din disposition.
+
 ## *Del 3:* AI-politik
 
 En AI-politik er skrevet til medarbejderne, ikke til juristerne. Den skal kunne læses på to minutter, og en ny medarbejder skal kunne bruge den på sin første dag.
@@ -136,6 +138,8 @@ Byt link til politikken med en anden gruppe. Læs kortene højt ét ad gangen, o
 | 14 | Kommunikation har lavet et AI-billede af "glade beboere i gården" til beboerbladet. Personerne findes ikke. |
 
 Giv arket tilbage, og ret jeres egen politik ud fra fundene.
+
+**Din egen arbejdsplads:** Har du taget din arbejdsplads' AI-politik med, så slå tre af kortene op i den. Hvilke kort ville den give svar på? Har din arbejdsplads ingen politik, så notér, hvem der burde eje den.
 
 ## *Diskussion:* Datasuverænitet
 

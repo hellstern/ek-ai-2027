@@ -4,7 +4,7 @@
 
 [Åbn slides](../slides/gang-1.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-1-arbejdsark.pdf){ .md-button } [Hent AI-mulighedskort (PDF)](../pdf/ai-mulighedskort.pdf){ .md-button }
 
-I aften lærer du, hvad AI og store sprogmodeller er, og hvordan du får dem til at levere. Du tester tre AI-værktøjer på den samme opgave fra kursets fiktive kunde, Ravnsø Boligservice, og måler dem mod et facit. Til sidst begynder du at finde dit eget projekt.
+I aften lærer du, hvad AI og store sprogmodeller er, og hvordan du får dem til at levere. Du tester tre AI-værktøjer på den samme opgave fra kursets fiktive virksomhed, Ravnsø Boligservice, og måler dem mod et facit. Til sidst begynder du at finde dit eget projekt på din egen arbejdsplads.
 
 ## *Mål* for aftenen
 
@@ -101,7 +101,7 @@ Efter: Du er driftsassistent hos Ravnsø Boligservice. Sortér
 - Læg aldrig persondata, kundedata eller fortrolige oplysninger i en gratis tjeneste.
 
 !!! note "Kursets case: Ravnsø Boligservice A/S"
-    Ravnsø er en fiktiv boligorganisation med ca. 900 fejlmeldinger om måneden, som i dag sorteres i hånden. Driftsleder Ali Sørensen vil vide, om AI kan gøre det. Læs [kundeprofilen](../materialer/ravnsoe.md).
+    Ravnsø er en fiktiv boligorganisation med ca. 900 fejlmeldinger om måneden, som i dag sorteres i hånden. Du er ansat hos Ravnsø og sidder i en lille arbejdsgruppe om AI. Driftsleder Ali Sørensen vil vide, om AI kan sortere meldingerne. Læs [virksomhedsprofilen](../materialer/ravnsoe.md).
 
 ### *Øvelse 2:* Samme opgave, tre værktøjer (25 min)
 
@@ -166,13 +166,13 @@ Er du i tvivl om hasten, så vælg den højeste og skriv "tjek".
 Eksempler: [to meldinger fra sæt A med driftens svar]
 ```
 
-**Diskutér bagefter:** Forsvandt de farlige fejl, eller blev de bare færre? Hvor mange meldinger ville du teste på, før du anbefalede løsningen til Ali?
+**Diskutér bagefter:** Forsvandt de farlige fejl, eller blev de bare færre? Hvor mange meldinger ville du teste på, før du sagde god for løsningen over for Ali?
 
-!!! tip "Tjekliste før du anbefaler et AI-værktøj"
-    - Har du testet på kundens egne eksempler?
-    - Har du et facit, som kunden har lavet, og ikke dig selv?
+!!! tip "Tjekliste før I tager et AI-værktøj i brug"
+    - Har du testet på rigtige eksempler fra jeres eget arbejde?
+    - Har du et facit, som dem, der kender opgaven, har lavet, og ikke dig selv?
     - Har du talt farlige fejl for sig?
-    - Står kundens regler i instruksen?
+    - Står jeres egne regler i instruksen?
     - Er instruksen sikret mod instrukser gemt i data?
     - Godkender et menneske, før noget oprettes eller sendes?
 

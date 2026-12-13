@@ -73,7 +73,7 @@ Et whiteboard er en fælles tavle, hvor gruppen og Claude tænker sammen. I kan 
 
 1. **Opret tavlen.** Én i gruppen går til fanen Artifacts, vælger Whiteboard og beskriver casen i et par sætninger.
 2. **Del den.** Klik på Share og inviter resten af gruppen. Alle arbejder på tavlen samtidig og kan flytte rundt på indholdet.
-3. **Tøm hovederne.** Alle skriver deres noter ind: kundens problem, idéer, risici, spørgsmål. Sortér ikke endnu.
+3. **Tøm hovederne.** Alle skriver deres noter ind: problemet, idéer, risici, spørgsmål. Sortér ikke endnu.
 4. **Lad Claude ordne.** Bed Claude gruppere noterne efter tema eller lægge dem ind på en tidslinje.
 5. **Find hullerne.** Spørg Claude, hvad der mangler mellem to trin. Forslagene lander på tavlen, og I vælger selv, hvad der bliver.
 6. **Gå i dybden.** Træk en markering hen over en del af tavlen for kun at spørge Claude om den del.
@@ -81,16 +81,16 @@ Et whiteboard er en fælles tavle, hvor gruppen og Claude tænker sammen. I kan 
 
 ### Prompts, du kan kopiere
 
-- "Start et whiteboard til vores case. Kunden er en mellemstor virksomhed, der vil bruge AI i kundeservice. Lav sektioner til problem, interessenter, løsningsidéer og risici."
+- "Start et whiteboard til vores case. Virksomheden er mellemstor og vil bruge AI i kundeservice. Lav sektioner til problem, interessenter, løsningsidéer og risici."
 - "Gruppér alle noter efter tema, og giv hver gruppe en overskrift."
-- "Tegn kundens nuværende proces fra henvendelse til afsluttet sag som et flow."
+- "Tegn virksomhedens nuværende proces fra henvendelse til afsluttet sag som et flow."
 - "Hvad mangler der mellem trin 3 og trin 4?"
 - "Lav en oversigt over vores tre løsningsforslag med fordele og ulemper."
 - "Lav tavlen om til en projektplan med ansvarlige og datoer."
 
 ### Hvad tavlen er god til
 
-- Proceskortlægning: kundens arbejdsgang fra start til slut.
+- Proceskortlægning: en arbejdsgang fra start til slut.
 - Beslutninger: valgmuligheder stillet op med afvejninger.
 - Planlægning: en løs plan gjort til tidslinje med ansvarlige og datoer.
 - Retrospektiv: hvad gik godt og skidt i ugens case, grupperet af Claude med handlingspunkter pr. person.
@@ -103,7 +103,7 @@ Sheets laver et regneark ud fra en almindelig prompt, med faner, formler, format
 
 Brug det i casearbejdet til fx:
 
-- et budget eller en simpel business case for kundens AI-løsning
+- et budget eller en simpel business case for din AI-løsning
 - en tracker over opgaver, ansvarlige og status
 - en sammenligning af værktøjer eller leverandører på pris og funktioner
 
@@ -115,9 +115,9 @@ Sheets er til enkle regneark. Har du brug for alt det, Excel kan, så eksportér
 
 Data er det nye navn for Claude Dashboards, som kom i beta i oktober. Det laver dashboards, datahistorier og korte fortalte videoer oven på en datakilde, fx et datavarehus eller et CRM.
 
-Det kræver en dataforbindelse, så det er mindre relevant i selve casearbejdet. Det er til gengæld værd at kende som konsulent, fordi det er det, mange kunder vil spørge efter. Tre ting at huske:
+Det kræver en dataforbindelse, så det er mindre relevant i selve casearbejdet. Det er til gengæld værd at kende, fordi det er det, mange ledere vil spørge efter. Tre ting at huske:
 
-- **Certificerede måletal (beta):** kundens datateam kan godkende en forespørgsel, og grafer bygget på den får et mærke.
+- **Certificerede måletal (beta):** virksomhedens datateam kan godkende en forespørgsel, og grafer bygget på den får et mærke.
 - **Live-deling (beta):** modtagere ser opdaterede tal uden selv at have adgang til datakilden.
 - **Sporede ændringer:** man kan se, hvem der har ændret hvad, og rulle tilbage.
 
@@ -148,7 +148,7 @@ En artifact er privat, indtil du deler den. Du deler med knappen Share, og modta
 - **Ingen import.** Du kan ikke hente et whiteboard ind fra en fil.
 - **Forbrug tæller.** Arbejde på et whiteboard bruger af din plans forbrugsgrænse ligesom en almindelig chat.
 - **Pas på følsomme oplysninger.** Alle med adgang kan se alt på en delt tavle eller i et delt regneark. Skriv ikke kundedata eller personoplysninger ind, som gruppen ikke må se.
-- **Tjek tallene.** Claude kan regne forkert eller misforstå en formel. Gennemgå et regneark, før du afleverer det til en kunde.
+- **Tjek tallene.** Claude kan regne forkert eller misforstå en formel. Gennemgå et regneark, før du deler det med kolleger eller ledelse.
 
 ## Kilder
 

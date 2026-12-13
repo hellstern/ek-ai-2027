@@ -4,11 +4,11 @@ Materiale til gang 7: risikoklassifikation, AI-parathed og AI-politik.
 
 Ravnsø Boligservice A/S er en fiktiv virksomhed. I kender den fra øvelserne i gang 1-6. Alle personer, beboere og leverandører er opdigtede.
 
-## Kunden kort
+## Virksomheden kort
 
 Ravnsø administrerer almene boliger og har 54 medarbejdere i fire afdelinger: Øst, Midt, Vest og Administration. Beboerne melder fejl via en app, og driften sorterer ca. 900 meldinger om måneden. IT er én medarbejder, Jonas, og en ekstern leverandør.
 
-Direktør **Hanne Ravn** har bedt jer om hjælp:
+Direktør **Hanne Ravn** har bedt jer i AI-arbejdsgruppen om hjælp:
 
 > "Jeg vil ikke forbyde AI. Folk bruger det jo allerede, og noget af det er godt. Men bestyrelsen spørger mig, hvad der sker med beboernes data, og jeg kan ikke svare. Jeg vil have regler, folk kan huske, og jeg vil vide, hvor klar vi egentlig er."
 

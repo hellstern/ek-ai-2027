@@ -5,11 +5,11 @@
 !!! note "Om guiden"
     Guiden er oprindeligt lavet til et 8-ugers AI-forløb og er tilpasset dette kursus. Eksemplerne bruger fiktive virksomheder, bl.a. Ravnsø Boligservice A/S, som også er kursets gennemgående case.
 
-Denne vejledning er en generel introduktion til open source-modeller. Den forklarer, hvad åbne modeller er, hvornår de giver mening hos en kunde, hvad de koster, hvordan det står til med sikkerhed og kvalitet, hvordan du installerer og kører dem på din egen computer med Ollama eller LM Studio, og hvordan du finder den rigtige model til en opgave.
+Denne vejledning er en generel introduktion til open source-modeller. Den forklarer, hvad åbne modeller er, hvornår de giver mening på en arbejdsplads, hvad de koster, hvordan det står til med sikkerhed og kvalitet, hvordan du installerer og kører dem på din egen computer med Ollama eller LM Studio, og hvordan du finder den rigtige model til en opgave.
 
-Vejledningen er skrevet til konsulenter, ikke til udviklere. Du skal ikke kunne programmere for at bruge den.
+Vejledningen er skrevet til medarbejdere, der skal vurdere og bruge AI på deres arbejdsplads, ikke til udviklere. Du skal ikke kunne programmere for at bruge den.
 
-*Tjekket 5. november 2026. Opdateret 10. november 2026 med afsnit 15 om leaderboards. Udvalget af modeller ændrer sig hver måned, så tjek altid modelsiden på [ollama.com/library](https://ollama.com/library), før du anbefaler en bestemt model til en kunde. Afsnit 15 viser, hvordan du selv finder de aktuelle kandidater.*
+*Tjekket 5. november 2026. Opdateret 10. november 2026 med afsnit 15 om leaderboards. Udvalget af modeller ændrer sig hver måned, så tjek altid modelsiden på [ollama.com/library](https://ollama.com/library), før du foreslår en bestemt model på din arbejdsplads. Afsnit 15 viser, hvordan du selv finder de aktuelle kandidater.*
 
 ## Indhold
 
@@ -21,7 +21,7 @@ Vejledningen er skrevet til konsulenter, ikke til udviklere. Du skal ikke kunne 
 6. Kvalitet: hvor gode er de?
 7. Danske modeller: giver de mening?
 8. Økonomi: hvad koster det?
-9. Brug i virksomheder: konsulentvinklen
+9. Brug i virksomheder: din arbejdsplads
 10. Specialiserede modeller
 11. Hardware: RAM og VRAM
 12. Ollama: sådan kører du modeller lokalt
@@ -62,17 +62,17 @@ De store åbne modelfamilier kommer i dag fra en håndfuld laboratorier: Google 
 
 ## 2. Hvorfor bruge åbne modeller?
 
-**Data bliver hjemme.** Når modellen kører lokalt, sendes der ingen tekst til en udbyder. Det er det første, kunder med fortrolige data spørger om: advokater, revisorer, kommuner, sundhed og virksomheder med forretningshemmeligheder.
+**Data bliver hjemme.** Når modellen kører lokalt, sendes der ingen tekst til en udbyder. Det er det første, virksomheder med fortrolige data spørger om: advokater, revisorer, kommuner, sundhed og virksomheder med forretningshemmeligheder.
 
 **Ingen brugsgrænse og ingen pris pr. bruger.** Begrænsningen er computerens hukommelse og hastighed, ikke et abonnement. Det betyder noget for opgaver, der gentages mange tusinde gange.
 
 **Virker uden internet.** En lokal model svarer også i et fly, i en kælder eller på en maskine, der med vilje ikke er på nettet.
 
-**Uafhængighed og digital suverænitet.** Kunden er ikke bundet til én amerikansk udbyder, der kan ændre pris, vilkår eller model fra den ene dag til den anden. Det er et argument, mange offentlige kunder lytter til.
+**Uafhængighed og digital suverænitet.** Virksomheden er ikke bundet til én amerikansk udbyder, der kan ændre pris, vilkår eller model fra den ene dag til den anden. Det er et argument, mange offentlige organisationer lytter til.
 
 **Kontrol.** Modellen ændrer sig ikke, før du selv opdaterer den. Det gør det lettere at teste og dokumentere en løsning.
 
-**Tilpasning.** Åbne modeller kan efteruddannes (finjusteres) på kundens egne data. Det er et projekt for specialister, men muligheden findes.
+**Tilpasning.** Åbne modeller kan efteruddannes (finjusteres) på virksomhedens egne data. Det er et projekt for specialister, men muligheden findes.
 
 ## 3. Problemerne, du skal kende
 
@@ -82,7 +82,7 @@ De store åbne modelfamilier kommer i dag fra en håndfuld laboratorier: Google 
 
 **Hastighed.** På en computer uden grafikkort kan en lokal model være flere minutter om et langt svar.
 
-**Drift og ansvar.** En gratis model er ikke en gratis løsning. Nogen skal installere, opdatere, sikre og overvåge den. Hos Claude gør Anthropic det. Hos en lokal model gør kunden det selv.
+**Drift og ansvar.** En gratis model er ikke en gratis løsning. Nogen skal installere, opdatere, sikre og overvåge den. Hos Claude gør Anthropic det. Hos en lokal model gør virksomheden det selv.
 
 **Ingen værktøjer med i købet.** Lukkede tjenester har projekter, filer, skills, websøgning og integrationer. En lokal model er "bare" modellen. Resten skal bygges eller sættes op.
 
@@ -108,19 +108,19 @@ Flere af de bedste åbne modeller kommer fra Kina, fx Qwen fra Alibaba og DeepSe
 
 - **Holdninger og censur.** En model afspejler dem, der har trænet den. Den amerikanske myndighed CAISI (under NIST) vurderede i september 2025 tre DeepSeek-modeller og fandt, at de gentog vildledende fortællinger fra det kinesiske kommunistparti fire gange så ofte som de amerikanske modeller, de blev sammenlignet med, og at de var lettere at narre til skadelige svar. Uafhængige test viser til gengæld, at en del kinesiske modeller svarer frit på følsomme emner, når de køres uden for Kina. Billedet er blandet, og det er ikke det samme for alle modeller.
 - **Skjult adfærd.** Der er ikke fundet bevis for, at kinesiske modeller indeholder skjult, skadelig adfærd. Men det kan heller ikke udelukkes, og det gælder i princippet for alle modeller, hvis træning du ikke kan efterprøve.
-- **Kundens politik.** Mange virksomheder og myndigheder har en politik om ikke at bruge teknologi fra bestemte lande. Det er en forretningsbeslutning, ikke en teknisk. Spørg altid.
+- **Virksomhedens politik.** Mange virksomheder og myndigheder har en politik om ikke at bruge teknologi fra bestemte lande. Det er en forretningsbeslutning, ikke en teknisk. Spørg altid.
 
 **Kildekritik.** CAISI-rapporten er lavet af den amerikanske regering på opdrag fra en politisk handlingsplan om AI, og den sammenligner kinesiske modeller med amerikanske konkurrenter. Det gør den ikke forkert, men det er en part i sagen. Læs den som et input, ikke som en dom.
 
-**Konsulentens råd:** Til opgaver som opsummering, klassifikation, udtræk af data og kode er en kinesisk model, der kører lokalt, normalt ikke et større datasikkerhedsproblem end en amerikansk. Til opgaver, hvor holdninger, politik, historie eller samfundsforhold indgår, og hos kunder med en politik på området, vælger vi en model fra EU eller USA.
+**Mit råd:** Til opgaver som opsummering, klassifikation, udtræk af data og kode er en kinesisk model, der kører lokalt, normalt ikke et større datasikkerhedsproblem end en amerikansk. Til opgaver, hvor holdninger, politik, historie eller samfundsforhold indgår, og på arbejdspladser med en politik på området, vælger vi en model fra EU eller USA.
 
-### Din egen computer og kundens server
+### Din egen computer og virksomhedens server
 
-**Ollama lytter kun på din egen computer.** Som standard svarer Ollama kun på adressen `127.0.0.1:11434`, altså fra den computer, den kører på. Ændrer man indstillingen `OLLAMA_HOST` til `0.0.0.0`, kan alle på netværket, og måske hele internettet, bruge modellen uden adgangskode. Sikkerhedsforskere fra SentinelOne og Censys fandt i januar 2026 omkring 175.000 Ollama-servere, der var åbne mod internettet på den måde. Ændr aldrig den indstilling på en bærbar, og hos en kunde skal en server altid stå bag en firewall og en adgangskontrol.
+**Ollama lytter kun på din egen computer.** Som standard svarer Ollama kun på adressen `127.0.0.1:11434`, altså fra den computer, den kører på. Ændrer man indstillingen `OLLAMA_HOST` til `0.0.0.0`, kan alle på netværket, og måske hele internettet, bruge modellen uden adgangskode. Sikkerhedsforskere fra SentinelOne og Censys fandt i januar 2026 omkring 175.000 Ollama-servere, der var åbne mod internettet på den måde. Ændr aldrig den indstilling på en bærbar, og på en arbejdsplads skal en server altid stå bag en firewall og en adgangskontrol.
 
 **Hent kun modeller fra kendte kilder.** Brug Ollamas eget bibliotek ([ollama.com/library](https://ollama.com/library)) eller officielle udgivere på Hugging Face. En model fra et tilfældigt link kan være ændret.
 
-**Modeller uden sikkerhedsfiltre.** Der findes udgaver af åbne modeller, hvor sikkerhedsfiltrene er fjernet (ofte kaldet "uncensored" eller "abliterated"). De hører ikke hjemme hos en kunde.
+**Modeller uden sikkerhedsfiltre.** Der findes udgaver af åbne modeller, hvor sikkerhedsfiltrene er fjernet (ofte kaldet "uncensored" eller "abliterated"). De hører ikke hjemme på en arbejdsplads.
 
 **Prompt injection gælder også lokalt.** En lokal model kan narres af instrukser gemt i tekst på samme måde som en stor model, ofte lettere.
 
@@ -128,7 +128,7 @@ Flere af de bedste åbne modeller kommer fra Kina, fx Qwen fra Alibaba og DeepSe
 
 ### Licenser
 
-Tjek altid licensen, før en kunde bruger en model kommercielt. Licensen står på modelsiden og kan vises i Ollama med `ollama show <model> --license`.
+Tjek altid licensen, før din arbejdsplads bruger en model kommercielt. Licensen står på modelsiden og kan vises i Ollama med `ollama show <model> --license`.
 
 | Licens | Eksempler | Hvad betyder det? |
 |---|---|---|
@@ -140,7 +140,7 @@ Tjek altid licensen, før en kunde bruger en model kommercielt. Licensen står p
 ### EU's AI-forordning
 
 - **Den, der laver modellen**, har pligter efter forordningens artikel 53, fx dokumentation, en ophavsretspolitik og et resumé af træningsdata. Åbne modeller er fritaget for en del af dokumentationskravene, men ikke for ophavsretspolitikken og træningsresuméet, og fritagelsen falder helt bort for de største modeller med systemisk risiko.
-- **Kunden, der bruger modellen**, har de samme pligter, uanset om modellen er åben eller lukket. Bruges en åben model i et højrisikosystem, fx til at sortere jobansøgere, gælder reglerne for højrisiko fuldt ud.
+- **Virksomheden, der bruger modellen**, har de samme pligter, uanset om modellen er åben eller lukket. Bruges en åben model i et højrisikosystem, fx til at sortere jobansøgere, gælder reglerne for højrisiko fuldt ud.
 - **Persondata.** GDPR gælder stadig, også når data aldrig forlader huset. En lokal model løser problemet med overførsel til tredjelande, men ikke kravene om formål, adgangsstyring, logning og sletning.
 
 ## 6. Kvalitet: hvor gode er de?
@@ -162,7 +162,7 @@ De største åbne modeller er i 2026 kommet tæt på de lukkede modeller på man
 
 Dansk er et lille sprog i træningsdata. Små modeller skriver ofte dansk med engelsk ordstilling, forkerte bøjninger eller norske og svenske ord. Nyere modelfamilier som Gemma 4 og Qwen 3.5 er blevet markant bedre til europæiske sprog, men test altid selv.
 
-**EuroEval** ([euroeval.com](https://euroeval.com), tidligere ScandEval) er en uafhængig benchmark, der måler sprogmodeller på dansk og andre europæiske sprog. Den er det bedste sted at starte, når en kunde spørger "hvilken model er bedst til dansk?".
+**EuroEval** ([euroeval.com](https://euroeval.com), tidligere ScandEval) er en uafhængig benchmark, der måler sprogmodeller på dansk og andre europæiske sprog. Den er det bedste sted at starte, når nogen spørger "hvilken model er bedst til dansk?".
 
 **Munin** er Danish Foundation Models' modeller, eftertrænet specifikt til dansk oven på andre åbne modeller, fx Qwen 3.5. De ligger frit på Hugging Face under Apache 2.0. Se afsnit 7 om, hvornår de giver mening.
 
@@ -172,13 +172,13 @@ For at få en model til at fylde mindre gemmes tallene med lavere præcision. De
 
 ### Benchmarks og din egen test
 
-Benchmarks fortæller noget om modeller generelt, men ikke om kundens opgave. Det eneste, der virkelig tæller, er din egen test: samme opgave, samme prompt, et facit, og tæl fejlene. Mål altid mod den løsning, kunden har i dag, og mod en stor lukket model.
+Benchmarks fortæller noget om modeller generelt, men ikke om jeres opgave. Det eneste, der virkelig tæller, er din egen test: samme opgave, samme prompt, et facit, og tæl fejlene. Mål altid mod den løsning, I har i dag, og mod en stor lukket model.
 
 Benchmarks samles i ranglister, på engelsk **leaderboards**. De er gode til at finde to eller tre kandidater, før du tester. Afsnit 15 viser, hvilke ranglister der er værd at bruge, og hvordan du læser dem.
 
 ## 7. Danske modeller: giver de mening?
 
-Danish Foundation Models (DFM) er et nationalt samarbejde mellem Aarhus Universitet, Københavns Universitet, Syddansk Universitet og Alexandra Instituttet og en del af regeringens strategiske indsats for kunstig intelligens. Projektet udvikler åbne sprogmodeller til dansk og har to familier, der er relevante for konsulenter.
+Danish Foundation Models (DFM) er et nationalt samarbejde mellem Aarhus Universitet, Københavns Universitet, Syddansk Universitet og Alexandra Instituttet og en del af regeringens strategiske indsats for kunstig intelligens. Projektet udvikler åbne sprogmodeller til dansk og har to familier, der er relevante for danske virksomheder.
 
 ### Munin og Mimir
 
@@ -194,21 +194,21 @@ Danish Foundation Models (DFM) er et nationalt samarbejde mellem Aarhus Universi
 ### Argumenter for
 
 - **Dansk sprog.** Munin er eftertrænet til at skrive og forstå dansk bedre end de modeller, den bygger på. Det betyder noget i tekst, der sendes til kunder og borgere.
-- **Dokumenteret datagrundlag.** DFM lægger vægt på lovligt indhentede danske data og åben dokumentation. Mimir er trænet kun på data med et lovligt grundlag. Det er et stærkt argument over for kunder, der spørger til ophavsret og AI-forordningens krav.
-- **Dansk forankring.** Modellerne udvikles af danske universiteter og bakkes op af et konsortium med offentlige og private aktører, fx Aarhus Kommune, KL, KOMBIT og ATP. Det taler til offentlige kunder.
+- **Dokumenteret datagrundlag.** DFM lægger vægt på lovligt indhentede danske data og åben dokumentation. Mimir er trænet kun på data med et lovligt grundlag. Det er et stærkt argument over for ledelser og jurister, der spørger til ophavsret og AI-forordningens krav.
+- **Dansk forankring.** Modellerne udvikles af danske universiteter og bakkes op af et konsortium med offentlige og private aktører, fx Aarhus Kommune, KL, KOMBIT og ATP. Det taler til den offentlige sektor.
 - **Fri licens.** Apache 2.0 tillader kommerciel brug.
 
 ### Argumenter imod
 
-- **Bygget oven på udenlandske modeller.** Munin Qwen er stadig en Qwen-model fra Alibaba i bunden, og Munin Gemma er en Google-model. Eftertræningen ændrer sproget, ikke hele modellen. Har kunden en politik mod kinesiske modeller, gælder den også her.
-- **Udgivernes egne tal.** De resultater, der er offentliggjort, kommer fra DFM selv. Tjek EuroEval, og test på kundens egen opgave.
+- **Bygget oven på udenlandske modeller.** Munin Qwen er stadig en Qwen-model fra Alibaba i bunden, og Munin Gemma er en Google-model. Eftertræningen ændrer sproget, ikke hele modellen. Har din arbejdsplads en politik mod kinesiske modeller, gælder den også her.
+- **Udgivernes egne tal.** De resultater, der er offentliggjort, kommer fra DFM selv. Tjek EuroEval, og test på jeres egen opgave.
 - **Halter efter.** Når Google eller Alibaba udgiver en ny model, tager det tid, før der kommer en dansk udgave.
 - **Sværere at køre.** Munin ligger ikke i Ollamas bibliotek. Udgaverne til Ollama og LM Studio (GGUF) er lavet af privatpersoner, ikke af DFM. Det er en sikkerhedsovervejelse (se afsnit 4).
 - **Lille fællesskab.** Få brugere betyder færre erfaringer, færre guider og mindre hjælp, når noget går galt.
 
 ### Konklusion
 
-De danske modeller giver mening, når **dansk sprogkvalitet, et dokumenteret datagrundlag eller dansk forankring** vejer tungt, fx i den offentlige sektor eller hos kunder, der skal kunne forklare, hvad deres AI er trænet på. De er ikke automatisk bedre end den nyeste Gemma eller Qwen. Behandl dem som en kandidat i testen: samme opgave, samme facit, og lad tallene afgøre det.
+De danske modeller giver mening, når **dansk sprogkvalitet, et dokumenteret datagrundlag eller dansk forankring** vejer tungt, fx i den offentlige sektor eller i virksomheder, der skal kunne forklare, hvad deres AI er trænet på. De er ikke automatisk bedre end den nyeste Gemma eller Qwen. Behandl dem som en kandidat i testen: samme opgave, samme facit, og lad tallene afgøre det.
 
 ## 8. Økonomi: hvad koster det?
 
@@ -219,7 +219,7 @@ Modellerne og Ollama er gratis. Det, der koster, er alt det omkring dem.
 | **Hardware** | En computer eller server med nok hukommelse. Til de større modeller et grafikkort med meget hukommelse eller en Mac med meget samlet hukommelse |
 | **Strøm** | En server, der kører døgnet rundt, bruger strøm, også når ingen bruger den |
 | **Drift** | Installation, opdatering af modeller og software, sikkerhed, backup, overvågning |
-| **Udvikling** | Brugerflade, kobling til kundens systemer, test |
+| **Udvikling** | Brugerflade, kobling til virksomhedens systemer, test |
 | **Kvalitet** | Flere fejl betyder mere tid til kontrol. Den tid skal regnes med |
 
 ### Sådan regner du
@@ -242,23 +242,23 @@ Tallene er eksempler, ikke priser. Pointen er, at den lokale løsning ikke er gr
 
 **Ollamas sky** har en gratis plan til let brug og en Pro-plan til 20 dollar om måneden med væsentligt mere forbrug og op til tre skymodeller på én gang. Lokal brug er altid gratis og uden grænse.
 
-## 9. Brug i virksomheder: konsulentvinklen
+## 9. Brug i virksomheder: din arbejdsplads
 
-### Hvornår skal du anbefale en åben model?
+### Hvornår giver en åben model mening?
 
-**Anbefal en åben model, når**
+**Foreslå en åben model, når**
 
 - data ikke må forlade huset, fx persondata, sundhedsdata, klientdata eller forretningshemmeligheder
 - opgaven er afgrænset og gentages mange gange, så licenser pr. bruger bliver dyre
 - løsningen skal kunne køre uden internet
-- kunden har et krav om uafhængighed af amerikanske eller andre udenlandske udbydere
-- kunden har eller vil købe IT-ressourcer til drift
+- virksomheden har et krav om uafhængighed af amerikanske eller andre udenlandske udbydere
+- virksomheden har eller vil købe IT-ressourcer til drift
 
 **Vær forsigtig, når**
 
 - kvaliteten skal være høj, og fejl er dyre
 - opgaven kræver godt dansk i tekst, der sendes ud til kunder eller borgere
-- kunden ikke har nogen til at drive, opdatere og sikre løsningen
+- virksomheden ikke har nogen til at drive, opdatere og sikre løsningen
 - licensen ikke er tjekket
 - opgaven kan løses lige så godt med en EU-hostet lukket tjeneste og en databehandleraftale
 
@@ -271,15 +271,15 @@ Tallene er eksempler, ikke priser. Pointen er, at den lokale løsning ikke er gr
 - **Anonymisering** af tekst, før den sendes videre til en større model
 - **Første udkast**, som et menneske altid retter
 
-### Tre måder at køre en åben model på hos kunden
+### Tre måder at køre en åben model på i virksomheden
 
 | | Hvor | Godt til | Pas på |
 |---|---|---|---|
 | **På den enkeltes computer** | Ollama på medarbejderens bærbare | Pilot, test, enkeltpersoner med fortrolige data | Kræver kraftige computere. Svær at styre centralt |
-| **På kundens egen server** | En server i huset med Ollama eller et tilsvarende værktøj | Fælles løsning for afdelingen, data bliver i huset | Kræver drift, sikkerhed og en der kan det |
+| **På virksomhedens egen server** | En server i huset med Ollama eller et tilsvarende værktøj | Fælles løsning for afdelingen, data bliver i huset | Kræver drift, sikkerhed og en der kan det |
 | **Hos en europæisk hostingudbyder** | Leje af grafikkort i et europæisk datacenter | Større modeller uden at købe hardware | Data forlader huset, men bliver i EU. Kræver databehandleraftale |
 
-### Spørgsmål til kunden
+### Spørgsmål, I skal have svar på internt
 
 1. Hvilke data skal modellen arbejde med, og hvor følsomme er de?
 2. Har I en politik om, hvilke AI-tjenester og hvilke lande vi må bruge teknologi fra?
@@ -291,11 +291,11 @@ Tallene er eksempler, ikke priser. Pointen er, at den lokale løsning ikke er gr
 
 ### Sådan griber du en pilot an
 
-1. Vælg én afgrænset opgave med et facit, fx 50 eksempler, hvor kunden kender det rigtige svar.
+1. Vælg én afgrænset opgave med et facit, fx 50 eksempler, hvor dem, der kender opgaven, har sat det rigtige svar.
 2. Test 2-3 åbne modeller og en lukket model på de samme eksempler.
 3. Tæl fejl og farlige fejl, og mål tiden pr. svar.
 4. Regn de samlede omkostninger for begge løsninger.
-5. Anbefal med tal, ikke med mavefornemmelse.
+5. Fremlæg resultatet for ledelsen med tal, ikke med mavefornemmelse.
 
 ## 10. Specialiserede modeller
 
@@ -311,9 +311,9 @@ Ikke alle modeller er generelle chatmodeller. Til mange opgaver er en lille, spe
 | **Danske modeller** | Eftertrænet på dansk | Munin (Danish Foundation Models), Mimir (lille model til telefon og computer i appen DFM Mimir) | Når dansk sprog er det vigtigste |
 | **Meget små modeller** | Under 1-2B, kører næsten overalt | `qwen3.5:0.8b`, `gemma4:e2b` | Simpel sortering, ja/nej-spørgsmål, telefoner og små computere |
 
-### RAG: når modellen skal kende kundens dokumenter
+### RAG: når modellen skal kende jeres egne dokumenter
 
-RAG (retrieval-augmented generation) betyder, at man først finder de relevante afsnit i kundens egne dokumenter med en embedding-model og derefter giver dem til sprogmodellen sammen med spørgsmålet. Så kan en lille lokal model svare på spørgsmål om en håndbog, den aldrig er trænet på. Det er en af de mest efterspurgte løsninger med lokale modeller.
+RAG (retrieval-augmented generation) betyder, at man først finder de relevante afsnit i virksomhedens egne dokumenter med en embedding-model og derefter giver dem til sprogmodellen sammen med spørgsmålet. Så kan en lille lokal model svare på spørgsmål om en håndbog, den aldrig er trænet på. Det er en af de mest efterspurgte løsninger med lokale modeller.
 
 ## 11. Hardware: RAM og VRAM
 
@@ -371,7 +371,7 @@ Er modellen større end grafikkortets hukommelse, lægger Ollama og LM Studio en
 | 24 GB | op til ca. 30B |
 | 48-80 GB | 70B og de store MoE-modeller som gpt-oss:120b |
 
-Hos en kunde betyder det: en almindelig kontorcomputer kan køre små modeller til test. En løsning, flere skal bruge dagligt, kræver typisk en server eller arbejdsstation med et grafikkort med mindst 24 GB VRAM, eller en Mac med meget fælles hukommelse.
+På en arbejdsplads betyder det: en almindelig kontorcomputer kan køre små modeller til test. En løsning, flere skal bruge dagligt, kræver typisk en server eller arbejdsstation med et grafikkort med mindst 24 GB VRAM, eller en Mac med meget fælles hukommelse.
 
 ## 12. Ollama: sådan kører du modeller lokalt
 
@@ -472,7 +472,7 @@ Du kan vælge det ene, det andet eller begge. Modellerne er de samme.
 | **Brug på arbejdet** | Gratis | Gratis siden juli 2025, ingen licens eller formular |
 | **Sky** | Har en valgfri sky (`-cloud`-modeller) | Ingen sky. Kun lokal kørsel |
 
-**Konsulentens vinkel:** LM Studio er den letteste måde at vise en kunde en lokal model på en almindelig computer. Men programmet er ikke open source, så ingen udenfor kan efterprøve koden. Hos kunder med krav om open source, revision af kode eller digital suverænitet er Ollama (MIT) det sikre valg. Vil kunden have en grafisk brugerflade med åben kildekode, så se på **Jan** ([jan.ai](https://jan.ai), AGPL-3.0) eller **Open WebUI** oven på Ollama.
+**Valget i praksis:** LM Studio er den letteste måde at vise kolleger en lokal model på en almindelig computer. Men programmet er ikke open source, så ingen udenfor kan efterprøve koden. På arbejdspladser med krav om open source, revision af kode eller digital suverænitet er Ollama (MIT) det sikre valg. Vil I have en grafisk brugerflade med åben kildekode, så se på **Jan** ([jan.ai](https://jan.ai), AGPL-3.0) eller **Open WebUI** oven på Ollama.
 
 ### Hvad kræver det?
 
@@ -530,7 +530,7 @@ Modeller til LM Studio ligger som almindelige filer i mappen `.lmstudio/models` 
 
 ## 15. Leaderboards: sådan finder du den rigtige model
 
-På Hugging Face ligger der så mange modeller, at ingen kan overskue dem. Et **leaderboard** er en rangliste, hvor mange modeller er målt på de samme test. Brug ranglisterne til at finde to eller tre kandidater. Selve valget træffer du først, når du har testet dem på kundens opgave.
+På Hugging Face ligger der så mange modeller, at ingen kan overskue dem. Et **leaderboard** er en rangliste, hvor mange modeller er målt på de samme test. Brug ranglisterne til at finde to eller tre kandidater. Selve valget træffer du først, når du har testet dem på jeres opgave.
 
 *Tjekket 10. november 2026. Ranglisterne ændrer sig fra uge til uge, så vi nævner med vilje ikke, hvem der ligger nummer 1.*
 
@@ -540,7 +540,7 @@ Før du åbner en rangliste, skal du vide:
 
 1. **Hvad er opgaven?** Tekst og chat, dansk tekst, søgning i dokumenter, kode eller billeder. Der findes ikke én bedste model, kun en bedste model til en opgave.
 2. **Hvor meget hukommelse er der?** Det afgør, hvor stor en model du kan køre. Se afsnit 11.
-3. **Hvad må kunden bruge?** Licens og oprindelsesland sorterer ofte flere kandidater fra. Se afsnit 4 og 5.
+3. **Hvad må I bruge?** Licens og oprindelsesland sorterer ofte flere kandidater fra. Se afsnit 4 og 5.
 
 ### Hvilken rangliste til hvad?
 
@@ -560,8 +560,8 @@ Før du åbner en rangliste, skal du vide:
 1. **De måler den fulde model, ikke din udgave.** Testene køres typisk på udbyderens servere i fuld præcision. Den 4-bit-udgave, du kører i Ollama eller LM Studio, er lidt svagere, og udgaver under 4 bit er mærkbart svagere.
 2. **De måler næsten kun engelsk.** En model kan ligge højt og stadig skrive dårligt dansk. Tjek altid EuroEval, når opgaven er på dansk.
 3. **Toppen af listen kan ikke køre på en bærbar.** De modeller, der omtales som "den bedste åbne model", er server-modeller. Filtrér på størrelse, før du ser på placeringen.
-4. **Tallene kan ikke sammenlignes over tid.** Ranglisterne skifter test og vægtning. Artificial Analysis udgav version 5 af sit indeks i slutningen af oktober 2026, og tal fra før og efter kan ikke sammenlignes. Skriv altid datoen, når du viser en placering til en kunde.
-5. **De kender ikke kundens opgave.** En model, der er god til matematik og kode, er ikke nødvendigvis god til at sortere fejlmeldinger. Din egen test afgør det (afsnit 6 og 9).
+4. **Tallene kan ikke sammenlignes over tid.** Ranglisterne skifter test og vægtning. Artificial Analysis udgav version 5 af sit indeks i slutningen af oktober 2026, og tal fra før og efter kan ikke sammenlignes. Skriv altid datoen, når du viser en placering til kolleger eller ledelse.
+5. **De kender ikke jeres opgave.** En model, der er god til matematik og kode, er ikke nødvendigvis god til at sortere fejlmeldinger. Din egen test afgør det (afsnit 6 og 9).
 
 **Pas på forældede og købte lister.** Hugging Face havde tidligere sin egen rangliste, Open LLM Leaderboard. Den blev stoppet i marts 2025 og findes kun som arkiv, men mange artikler henviser stadig til den. Mange sider med titler som "de bedste modeller i 2026" er skrevet for at sælge et produkt. Gå til de ranglister, der står i tabellen, og tjek datoen.
 
@@ -571,13 +571,13 @@ Før du åbner en rangliste, skal du vide:
 2. Find computerens hukommelse, og vælg størrelsesklasse (afsnit 11).
 3. Åbn Artificial Analysis for den størrelsesklasse, og notér de fem øverste åbne modeller. Skal du bruge en embedding-model, så brug MTEB i stedet.
 4. Er opgaven på dansk, så slå de fem op i EuroEval, og stryg dem, der ligger lavt.
-5. Tjek licens og oprindelsesland (afsnit 4 og 5), og stryg dem, kunden ikke må bruge.
+5. Tjek licens og oprindelsesland (afsnit 4 og 5), og stryg dem, I ikke må bruge.
 6. Tjek, at modellen findes i Ollamas bibliotek eller som GGUF fra en kendt udgiver, og at den passer på computeren.
-7. Test de to eller tre, der er tilbage, på kundens egne eksempler med et facit (afsnit 9).
+7. Test de to eller tre, der er tilbage, på jeres egne eksempler med et facit (afsnit 9).
 
 ### Et eksempel
 
-En kunde vil sortere danske kundehenvendelser på medarbejdernes bærbare med 16 GB RAM og har en politik mod kinesisk teknologi.
+En virksomhed vil sortere danske kundehenvendelser på medarbejdernes bærbare med 16 GB RAM og har en politik mod kinesisk teknologi.
 
 - **Opgave og sprog:** klassifikation af dansk tekst.
 - **Størrelse:** 16 GB RAM giver modeller op til ca. 9B, altså den nederste del af Small.
@@ -590,7 +590,7 @@ Det tager under en time at nå fra spørgsmålet til en kort liste. Resten af ti
 
 ## 16. Oversigt over modeller
 
-Et udvalg af modeller, der kører i Ollama og er relevante for konsulentarbejde. Listen er et øjebliksbillede. Brug fremgangsmåden i afsnit 15 til at tjekke, om der er kommet bedre kandidater. Størrelser er Ollamas standardudgave (typisk 4-bit) og omtrentlige. Tjek altid modelsiden på [ollama.com/library](https://ollama.com/library).
+Et udvalg af modeller, der kører i Ollama og er relevante for arbejdet i en almindelig virksomhed. Listen er et øjebliksbillede. Brug fremgangsmåden i afsnit 15 til at tjekke, om der er kommet bedre kandidater. Størrelser er Ollamas standardudgave (typisk 4-bit) og omtrentlige. Tjek altid modelsiden på [ollama.com/library](https://ollama.com/library).
 
 | Model | Fra | Licens | Størrelser i Ollama | Kræver ca. | Billeder | Godt til |
 |---|---|---|---|---|---|---|
@@ -598,13 +598,13 @@ Et udvalg af modeller, der kører i Ollama og er relevante for konsulentarbejde.
 | **Gemma 3** | Google, USA | Gemma Terms | `4b` (3 GB), `12b`, `27b` | 8 GB og op | Ja | Let og velkendt |
 | **Qwen 3.5** | Alibaba, Kina | Apache 2.0 | `0.8b`, `2b` (3 GB), `4b`, `9b` | 4 / 8 / 8 / 16 GB | Ja | Stærk for sin størrelse, også til værktøjer og ræsonnement |
 | **gpt-oss** | OpenAI, USA | Apache 2.0 | `20b` (ca. 14 GB), `120b` | 16 GB / 80 GB | Nej | Ræsonnement og logik. Bedste "store" model til en 16 GB-maskine |
-| **Ministral 3** | Mistral, Frankrig | Apache 2.0 | `3b` (3 GB), `8b` (6 GB), `14b` (9 GB) | 6 / 10 / 14 GB | Ja | Europæisk alternativ. Godt valg, når kunden vil have en model fra EU |
+| **Ministral 3** | Mistral, Frankrig | Apache 2.0 | `3b` (3 GB), `8b` (6 GB), `14b` (9 GB) | 6 / 10 / 14 GB | Ja | Europæisk alternativ. Godt valg, når I vil have en model fra EU |
 | **Llama 3.2 / 3.1** | Meta, USA | Llama Community | `3.2:3b` (2 GB), `3.1:8b` (5 GB) | 8 / 16 GB | Nej | Velkendte, stabile tekstmodeller |
 | **DeepSeek R1** | DeepSeek, Kina | MIT | Små udgaver fra 1.5b og op | 8 GB og op | Nej | Ræsonnement. Se afsnit 4 om Kina |
 | **Munin** | Danish Foundation Models, Danmark | Apache 2.0 | Ikke i Ollamas bibliotek. På Hugging Face, GGUF fra privatpersoner. Lettest i LM Studio | 16 GB (9B-udgaven) | Nej | Dansk tekst |
 | **embeddinggemma** | Google, USA | Gemma Terms | ca. 0,6 GB | 4 GB | Nej | Embeddings til søgning og RAG |
 
-**Mistral Small 4** (Apache 2.0, 119B parametre) og de største modeller fra Qwen, DeepSeek, GLM og Kimi er server-modeller. De kører ikke på en bærbar, men er relevante, når en kunde vil have en stor åben model på egen server eller hos en europæisk hostingudbyder.
+**Mistral Small 4** (Apache 2.0, 119B parametre) og de største modeller fra Qwen, DeepSeek, GLM og Kimi er server-modeller. De kører ikke på en bærbar, men er relevante, når en virksomhed vil have en stor åben model på egen server eller hos en europæisk hostingudbyder.
 
 ### Vores anbefaling: hvor skal du starte?
 
@@ -667,7 +667,7 @@ ollama run qwen3.5:9b     # 16 GB RAM
 
 - **Godt til:** meget for sin størrelse, værktøjer, billeder, ræsonnement.
 - **Thinking:** Modellen kan tænke højt før svaret. Det giver bedre svar, men tager længere tid. I terminalen kan du slå det fra med `/set nothink` og til igen med `/set think`.
-- **Pas på:** kinesisk ophav. Se afsnit 4, og spørg kunden om deres politik.
+- **Pas på:** kinesisk ophav. Se afsnit 4, og tjek jeres egen politik.
 
 ### gpt-oss (OpenAI)
 
@@ -688,7 +688,7 @@ ollama run ministral-3:8b       # 16 GB RAM
 ollama run ministral-3:14b      # 16 GB RAM eller mere
 ```
 
-- **Godt til:** når kunden vil have en europæisk model. Kan læse billeder.
+- **Godt til:** når I vil have en europæisk model. Kan læse billeder.
 - **Tip:** Mistral anbefaler en lav temperatur til faktuelle opgaver. I terminalen: `/set parameter temperature 0.15`.
 
 ### Llama 3.2 og 3.1 (Meta)

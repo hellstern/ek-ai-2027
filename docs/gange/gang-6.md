@@ -4,7 +4,7 @@
 
 [Åbn slides](../slides/gang-6.html){ .md-button .md-button--primary } [Hent udfyldbart arbejdsark (PDF)](../pdf/gang-6-arbejdsark.pdf){ .md-button }
 
-I aften bygger du et lille værktøj ved at beskrive det. Du skriver testene, før du bygger, lader en anden teste din app og skriver et ærligt svar til kunden om, hvad der mangler, før den kan bruges. Efter pausen kobler du en AI-assistent til data og systemer med MCP.
+I aften bygger du et lille værktøj ved at beskrive det. Du skriver testene, før du bygger, lader en anden teste din app og skriver et ærligt svar til driftslederen om, hvad der mangler, før den kan bruges. Efter pausen kobler du en AI-assistent til data og systemer med MCP.
 
 ## *Mål* for aftenen
 
@@ -24,7 +24,7 @@ I aften bygger du et lille værktøj ved at beskrive det. Du skriver testene, f�
 | 17:40 | **Øvelse 2: Byg flyttesynet** | Par |
 | 18:15 | **Øvelse 3: Byt app, og test den** | To par sammen |
 | 18:35 | Pause med mad | |
-| 19:05 | **Øvelse 4: Svaret til kunden.** Fra prototype til drift | Par |
+| 19:05 | **Øvelse 4: Svaret til driftslederen.** Fra prototype til drift | Par |
 | 19:20 | **MCP.** Stikkontakten mellem AI og systemer | Oplæg og demo |
 | 19:40 | **Øvelse 5: Kobl en MCP-server på** | Individuelt |
 | 20:15 | **Projektværksted:** Kan dit projekt bruge en app eller MCP? | Individuelt |
@@ -47,7 +47,7 @@ Vibe coding betyder, at du laver software ved at beskrive, hvad du vil have, i a
 
 Læs mere i guiden [Vibe coding](../guider/vibe-coding.md).
 
-!!! note "Kundens ønske"
+!!! note "Driftslederens ønske til AI-arbejdsgruppen"
     "Mine varmemestre udfylder flyttesyn på papir, og jeg taster det ind bagefter. Kan I ikke lave en app til det? Med AI tager det vel en eftermiddag."
     **Ali Sørensen, driftsleder, Ravnsø Boligservice (fiktiv)**
 
@@ -115,7 +115,7 @@ Brug kun opdigtede navne og adresser i appen.
 3. Find én fejl mere, som ikke står i testarket. Tænk på en varmemester med kolde fingre og dårligt net.
 4. Giv det andet par tre linjer: hvad virker, hvad fejler, og hvad er uklart.
 
-### *Øvelse 4:* Svaret til kunden (15 min)
+### *Øvelse 4:* Svaret til driftslederen (15 min)
 
 Ali har set appen virke og vil give den til alle varmemestre på mandag. Skriv tre linjer til ham:
 
@@ -180,7 +180,7 @@ Bed derefter assistenten om at opsummere status i dit repository ud fra dine iss
 
 - Testen skrives, før appen bygges.
 - Den, der har bygget, er den dårligste til at teste.
-- En prototype er et godt spørgsmål til kunden. Den er ikke et svar.
+- En prototype er et godt spørgsmål til dem, der skal bruge den. Den er ikke et svar.
 - MCP er en standard. Hver server er en ny dør, og døren skal have en lås.
 
 ## *Guider* til aftenen

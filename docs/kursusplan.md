@@ -23,7 +23,7 @@ Bemærk, at gang 9 er en **tirsdag**.
 
 ## *Gennemgående* case
 
-Øvelserne bygger på den fiktive kunde [Ravnsø Boligservice A/S](materialer/ravnsoe.md), som går igen fra gang 1 til 8. Ved at arbejde med samme kunde ser du, hvordan forskellige AI-teknikker løser forskellige dele af samme virksomheds problemer. Dit eget projekt kører sideløbende.
+Øvelserne bygger på den fiktive virksomhed [Ravnsø Boligservice A/S](materialer/ravnsoe.md), som går igen fra gang 1 til 8. I øvelserne er du ansat hos Ravnsø og sidder i en lille arbejdsgruppe, der skal finde ud af, hvordan virksomheden kan bruge AI. Ved at arbejde med samme virksomhed ser du, hvordan forskellige AI-teknikker løser forskellige dele af samme virksomheds problemer. Dit eget projekt på din egen arbejdsplads kører sideløbende.
 
 ## *Den* agile ramme
 

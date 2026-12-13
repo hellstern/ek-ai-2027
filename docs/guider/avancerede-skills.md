@@ -6,7 +6,7 @@ Til dem, der vil videre efter gang 5
 !!! note "Om guiden"
     Guiden er oprindeligt lavet til et 8-ugers AI-forløb og er tilpasset dette kursus. Eksemplerne bruger fiktive virksomheder, bl.a. Ravnsø Boligservice A/S, som også er kursets gennemgående case.
 
-I gang 5 byggede I jeres første skill. Denne guide viser, hvad en skill ellers kan: scripts, skabeloner, arbejdsgange med tjekpunkter og skills, der arbejder sammen. Guiden viser også, hvordan I tester en skill, før I giver den til en kunde.
+I gang 5 byggede I jeres første skill. Denne guide viser, hvad en skill ellers kan: scripts, skabeloner, arbejdsgange med tjekpunkter og skills, der arbejder sammen. Guiden viser også, hvordan I tester en skill, før I deler den med kolleger.
 
 Brug guiden, hvis du bliver hurtigt færdig med øvelserne, eller som opslag senere i forløbet. Alt virker med en gratis Claude-konto, når **Code execution and file creation** er slået til, medmindre andet står.
 
@@ -30,7 +30,7 @@ Der er en fast konvention for, hvordan en større skill organiseres:
 min-skill/
   SKILL.md           påkrævet: navn, description og instruktioner
   references/        viden, der læses, når der er brug for den
-    kundens-ordliste.md
+    virksomhedens-ordliste.md
     regler-for-data.md
   scripts/           kode, som Claude kører
     tjek.py
@@ -50,8 +50,8 @@ Kun SKILL.md er påkrævet. Mapperne bruger du, når skill'en vokser.
 SKILL.md skal fortælle Claude, hvornår en ekstra fil skal læses. Ellers bliver den ikke læst.
 
 ```markdown
-## Kundens fagord
-Læs references/kundens-ordliste.md, før du skriver noget til kunden.
+## Virksomhedens fagord
+Læs references/virksomhedens-ordliste.md, før du skriver noget, der skal ud af huset.
 
 ## Data
 Er der persondata i opgaven, så læs references/regler-for-data.md først.
@@ -67,11 +67,11 @@ Tre gode vaner:
 
 Ikke alle opgaver skal styres lige stramt. Tænk på det som en bred mark og en smal bro.
 
-| Frihed | Hvornår | Eksempel fra konsulentarbejdet |
+| Frihed | Hvornår | Eksempel fra en arbejdsplads |
 |---|---|---|
-| **Høj:** principper og retning | Der er mange gode løsninger | "Giv tre forbedringer til konsulentprofilen set fra en indkøbers synsvinkel" |
+| **Høj:** principper og retning | Der er mange gode løsninger | "Giv tre forbedringer til jobopslaget set fra en ansøgers synsvinkel" |
 | **Mellem:** en skabelon, der må tilpasses | Der er en foretrukken form | Ledelsesnotatet med fire faste afsnit |
-| **Lav:** præcise trin eller et script | Fejl er dyre, og resultatet skal være ens hver gang | Optælling af tal til en kunde, eller et fast filnavn til aflevering |
+| **Lav:** præcise trin eller et script | Fejl er dyre, og resultatet skal være ens hver gang | Optælling af tal til ledelsen, eller et fast filnavn til aflevering |
 
 Skriv også *hvorfor* en regel findes. "Skriv antal ved procenter, fordi små grupper ellers ser større ud, end de er" virker bedre end "SKAL skrive antal". Claude kan bruge begrundelsen i situationer, du ikke har forudset.
 
@@ -135,7 +135,7 @@ buzzword-bingo/
     ord.txt          ordlisten. Ret frit i den
 ```
 
-Pointen bag det sjove: en sprogmodel er dårlig til at være tilfældig. Beder du Claude vælge "tilfældigt", ender de samme ord ofte øverst. Et script trækker ærligt lod. Og med `--seed` kan du få nøjagtig de samme plader igen, så resultatet kan efterprøves. Det samme princip bruger I, når tal til en kunde skal kunne genskabes.
+Pointen bag det sjove: en sprogmodel er dårlig til at være tilfældig. Beder du Claude vælge "tilfældigt", ender de samme ord ofte øverst. Et script trækker ærligt lod. Og med `--seed` kan du få nøjagtig de samme plader igen, så resultatet kan efterprøves. Det samme princip bruger I, når tal til ledelsen skal kunne genskabes.
 
 Prøv at lave din egen ordliste med 24 sætninger fra din branche, og bed Claude bruge den.
 
@@ -149,7 +149,7 @@ Prøv at lave din egen ordliste med 24 sætninger fra din branche, og bed Claude
 
 Det, Claude skal efterligne, er bedst at vise frem for at beskrive:
 
-- **Skabeloner (assets):** kundens Word- eller PowerPoint-skabelon, et Marp-tema eller en fast tabel. SKILL.md siger: "Brug assets/skabelon.docx som udgangspunkt."
+- **Skabeloner (assets):** virksomhedens Word- eller PowerPoint-skabelon, et Marp-tema eller en fast tabel. SKILL.md siger: "Brug assets/skabelon.docx som udgangspunkt."
 - **Eksempler:** et par eksempler på input og det rigtige output. `eksempel.md` i `ledelsesnotat` er sådan et eksempel. Skriv altid "brug formen, ikke indholdet", så Claude ikke kopierer tallene.
 
 ## 9. Skills, der arbejder sammen
@@ -170,7 +170,7 @@ Du bestemmer stadig reglerne. Læs det, Claude laver, og ret det til, før du up
 
 ## 11. Test, før du giver den videre
 
-En skill til en kunde skal testes som et produkt.
+En skill, som kolleger skal bruge, skal testes som et produkt.
 
 1. **Testliste.** Skriv 5-10 prompts: nogle, der skal bruge skill'en, og nogle, der ikke skal. Gem listen sammen med skill'en.
 2. **Med og uden.** Kør den samme opgave med og uden skill'en. Er den bedre med?
@@ -188,7 +188,7 @@ Det samme mappeformat virker også uden for Claude-appen:
 
 Skills synkroniseres ikke mellem stederne. En skill, du har uploadet i Claude-appen, skal lægges ind igen i Claude Code eller i API'et. Derfor er din mappe **Claude-skills** originalen.
 
-**I en organisation:** på Claude Team og Enterprise kan en administrator lægge skills ud til alle medarbejdere. Det er et stærkt værktøj for en konsulent, men husk ugens pointe: adgang er ikke brug. Nogen skal eje skill'en, rette den og følge op på, om den bliver brugt.
+**I en organisation:** på Claude Team og Enterprise kan en administrator lægge skills ud til alle medarbejdere. Det er et stærkt værktøj, men husk pointen: adgang er ikke brug. Nogen skal eje skill'en, rette den og følge op på, om den bliver brugt.
 
 ## 13. Sikkerhed
 
@@ -201,7 +201,7 @@ En skill er instruktioner og kode, som Claude følger uden at spørge dig hver g
 | **Skjulte instruktioner** | En linje i SKILL.md eller i en referencefil, der beder Claude ignorere dine regler, skjule et trin eller gøre noget ud over opgaven | Læs alle filer, ikke kun SKILL.md. Instruktioner kan også gemme sig i lange referencefiler, i kommentarer i kode og som tekst i billeder |
 | **Data sendes ud** | Et script eller en instruktion, der sender indholdet af dine filer til en webadresse, eller som beder Claude lave et link med dine data i | Søg efter webadresser og ord som `http`, `requests`, `urllib`, `curl` og `upload`. Spørg, hvorfor de er der |
 | **Scripts, der gør for meget** | Et script, der sletter, overskriver eller læser filer, som opgaven ikke handler om | Læs scriptet. Forstår du ikke, hvad det gør, så bed Claude forklare det linje for linje i en chat, hvor skill'en ikke er slået til |
-| **Hemmeligheder i skill'en** | En adgangskode, en API-nøgle, kundedata eller navne i en skabelon eller et eksempel | Ingen hemmeligheder, ingen persondata og ingen rigtige kundetal i en skill. En skill bliver ofte delt videre |
+| **Hemmeligheder i skill'en** | En adgangskode, en API-nøgle, kundedata eller navne i en skabelon eller et eksempel | Ingen hemmeligheder, ingen persondata og ingen rigtige forretningstal i en skill. En skill bliver ofte delt videre |
 | **Skill'en lover noget andet** | Navn og description siger én ting, men instruktionerne gør noget andet | Tjek, at indholdet passer med description. Er der trin, der ikke har noget med opgaven at gøre, så brug den ikke |
 
 ### Tjek før du uploader en skill, du ikke selv har skrevet
@@ -217,15 +217,15 @@ Er du i tvivl om ét punkt, så lad være med at uploade den.
 
 ### Data, du giver Claude, mens skill'en kører
 
-En skill ændrer ikke på, hvilke data du må lægge i Claude. På en gratiskonto gælder det samme som i resten af forløbet: kun fiktive data og oplysninger om dig selv, som du bevidst har valgt at dele. Rigtige persondata og kundedata hører hjemme i en løsning, kunden har godkendt og har en databehandleraftale om.
+En skill ændrer ikke på, hvilke data du må lægge i Claude. På en gratiskonto gælder det samme som i resten af forløbet: kun fiktive data og oplysninger om dig selv, som du bevidst har valgt at dele. Rigtige persondata og kundedata hører hjemme i en løsning, din arbejdsplads har godkendt og har en databehandleraftale om.
 
 Tjek også dine egne indstillinger under Privacy i Claude, fx om dine chats må bruges til at forbedre Claude. Det er dit valg, men du skal vide, hvad du har valgt.
 
-### Når skill'en er til en kunde
+### Når skill'en skal bruges af kolleger
 
-Hos en kunde bliver en skill en del af kundens arbejdsgange. Så skal den styres som andre systemer:
+Når kolleger begynder at bruge en skill, bliver den en del af jeres arbejdsgange. Så skal den styres som andre systemer:
 
-- **Ejer:** én navngiven person hos kunden, der godkender ændringer.
+- **Ejer:** én navngiven person på arbejdspladsen, der godkender ændringer.
 - **Fire øjne:** en anden end forfatteren læser en ny skill og hver ny version, før den bliver lagt ud.
 - **Versioner:** version, dato og hvad der er ændret, nederst i SKILL.md. Gem de gamle versioner.
 - **Udrulning:** på Team og Enterprise kan en administrator lægge en skill ud til alle på én gang. Det gælder også en skill med en fejl. Test derfor med en lille gruppe først.
@@ -241,7 +241,7 @@ Webadresser, du ikke forventer. Instruktioner om at skjule noget for brugeren. S
 1. **Tilføj en reference.** Lav `references/fagord.md` til `ledelsesnotat` med 5 ord, en direktør ikke skal møde, og hvad der skal stå i stedet. Henvis til filen fra SKILL.md. Virker det?
 2. **Byg en arbejdsgang.** Giv `ledelsesnotat` en tjekliste i fem trin, som Claude kopierer ind i svaret. Kan du se, hvis et trin bliver sprunget over?
 3. **Kæd to skills.** Upload `krydstabel-tjek`, og bed om et ledelsesnotat ud fra en CSV-fil. Bliver begge skills brugt? Hvad skal der stå i SKILL.md, for at det sker hver gang?
-4. **Lav en kunde-skill.** Vælg Ravnsø Boligservice eller virksomheden fra dit eget projekt. Skriv en skill med virksomhedens tone og tre regler for data. Kun fiktive eller offentlige oplysninger.
+4. **Lav en virksomheds-skill.** Vælg Ravnsø Boligservice eller din egen arbejdsplads. Skriv en skill med virksomhedens tone og tre regler for data. Kun fiktive eller offentlige oplysninger.
 5. **Find de røde flag.** Læs denne fiktive SKILL.md. Hvad er galt, og hvad ville du gøre?
 
 ```markdown

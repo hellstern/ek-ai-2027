@@ -86,7 +86,7 @@ Vi værdsætter ...
 - **Samarbejde med kunden** frem for kontraktforhandling
 - **At reagere på forandringer** frem for at følge en plan
 
-Kilde: agilemanifesto.org
+På din arbejdsplads er "kunden" dem, der skal bruge løsningen. Kilde: agilemanifesto.org
 
 ---
 
