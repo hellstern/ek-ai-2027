@@ -5,11 +5,23 @@ hide:
 
 # *Anvendelse af* kunstig intelligens
 
+<div class="ek-intro" markdown>
+
 <div class="ek-hero" markdown>
 
 **Akademiuddannelsen i informationsteknologi · Valgfrit modul Vf26 · 10 ECTS**
 
 11 aftener fra 25. januar til 12. april 2027, kl. 17:00-21:00. To af aftenerne er online kl. 17:00-20:00. Fokus er praksis: du bygger en AI-løsning til et konkret problem fra din egen arbejdsplads og forsvarer den til eksamen.
+
+</div>
+
+<figure class="ek-video">
+  <video controls preload="metadata" playsinline poster="assets/video/intro-poster.jpg">
+    <source src="assets/video/intro.mp4" type="video/mp4">
+    Din browser kan ikke afspille videoen.
+  </video>
+  <figcaption>Kort introduktion til kurset (41 sek.). Videoen er AI-genereret.</figcaption>
+</figure>
 
 </div>
 

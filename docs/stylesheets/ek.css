@@ -226,3 +226,23 @@ code, kbd, pre {
   height: 100%;
   border: 0;
 }
+
+/* Introvideo på forsiden */
+.ek-intro {
+  display: flex;
+  gap: 1.5em;
+  align-items: flex-start;
+  margin: 1em 0 2em;
+}
+.ek-intro .ek-hero { flex: 1; margin: 0; }
+.md-typeset .ek-video { flex: 0 0 260px; margin: 0; text-align: center; }
+.ek-video video {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.ek-video figcaption { font-size: 0.7rem; margin-top: 0.4em; }
+@media (max-width: 700px) {
+  .ek-intro { flex-direction: column; }
+  .md-typeset .ek-video { flex: none; width: 100%; max-width: 300px; align-self: center; }
+}
