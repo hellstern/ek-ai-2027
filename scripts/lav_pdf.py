@@ -476,9 +476,10 @@ def gang_9():
             faste=["Antal testtilfælde", "Træfsikkerhed (rigtige / antal)", "Farlige fejl", "Konsistens (ens i tre kørsler)",
                    "Den simple løsning til sammenligning"], raekkehoejde_mm=12, bredder=[2.4, 1.6, 3])
     a.overskrift("Øvelse 2: Spørg Ravnsøs data via MCP")
-    a.tabel(["#", "Mit facit", "Assistentens svar", "DAX eller fremgangsmåde", "Rigtigt?"],
+    a.tekstfelt("Spor: Microsoft (Power BI) eller open source (DuckDB). Værktøj og model", 8)
+    a.tabel(["#", "Mit facit", "Assistentens svar", "DAX eller SQL", "Rigtigt?"],
             faste=["1", "2", "3", "4", "5", "6"], raekkehoejde_mm=13, bredder=[0.4, 1.3, 1.6, 3, 0.8])
-    a.tekstfelt("Dataproblem i kolonnen kategori: hvad fandt assistenten, og hvad rettede jeg?", 14)
+    a.tekstfelt("Dataproblem i kolonnen kategori: hvad fandt assistenten, og hvad rettede jeg, eller hvad skrev jeg i min instruks?", 14)
     a.tekstfelt("Spørgsmål 3 igen efter rettelsen", 10)
     a.overskrift("Øvelse 3: Rettighedskort for en økonomiagent")
     a.tabel(["Felt", "Vores svar"],

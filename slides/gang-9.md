@@ -60,6 +60,7 @@ table { font-size: 0.74em; }
 
 - Gang 6: GitHub og filsystem
 - I aften: BI-løsningen og økonomisystemet
+- To spor: Microsoft og open source
 - Samme stikkontakt, andre apparater
 - Samme regel: hver server er en ny dør ind
 
@@ -86,25 +87,39 @@ Begge er i public preview
 table { font-size: 0.7em; }
 </style>
 
+## *Open source:* DuckDB, Metabase og Superset
+
+| | Kører | MCP |
+|---|---|---|
+| DuckDB | På din computer, én fil | Open source-server, kun læsning |
+| Metabase | Egen server eller cloud | Indbygget |
+| Superset | Egen server | Indbygget |
+
+Uden semantisk lag skal assistenten gætte definitionerne
+
+---
+
+<style scoped>
+table { font-size: 0.7em; }
+</style>
+
 ## *ERP* og økonomisystemer
 
 | System | MCP |
 |---|---|
 | Business Central | Indbygget. Læseadgang som standard |
 | Dynamics 365 Finance og Supply Chain | ERP MCP-server i preview. Agenten har brugerens rettigheder |
-| Odoo | Moduler og open source-servere |
+| Odoo | Community er open source. Moduler og open source-servere |
 | e-conomic, Dinero, Uniconta | Tredjeparter, eller via Power BI |
 
 ---
 
 ## *Øvelse 2:* Facit først
 
-1. Find selv svaret på spørgsmål 1, 2 og 5 i Power BI
-2. Kobl assistenten på datamodellen
+1. Find selv svaret på spørgsmål 1, 2 og 5
+2. Kobl assistenten på: Power BI eller DuckDB
 3. Stil seks spørgsmål, og skriv svar og DAX ned
-4. Find dataproblemet i `kategori`, ret det, og spørg igen
-
-Arbejd på en kopi af modellen
+4. Find dataproblemet i `kategori`, ret det eller skriv en instruks, og spørg igen
 
 ---
 

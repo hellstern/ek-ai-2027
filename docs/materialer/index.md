@@ -23,6 +23,7 @@ Datasæt, skabeloner og casemateriale til øvelserne. Alle virksomheder, persone
 | [ravnsoe-drift.zip](ravnsoe-drift.zip) | Skabelon til en agentfil i OpenCode (pak ud til `ravnsoe-drift.md`) | Gang 8 |
 | [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md) | Ravnsøs AI-brug, hændelser og fakta | Gang 7 |
 | [ravnsoe-fejlmeldinger-2026.csv](ravnsoe-fejlmeldinger-2026.csv) | Alle 10.350 fejlmeldinger fra 2026 med afdeling, kategori, hast, firma, pris og lukkedato. Til Power BI | Gang 9 |
+| [ravnsoe.duckdb](ravnsoe.duckdb) | De samme fejlmeldinger som DuckDB-database til open source-sporet | Gang 9 |
 | [ravnsoe-fakturaer.zip](ravnsoe-fakturaer.zip) | Fem håndværkerfakturaer, heraf én scanning | Gang 10 |
 
 Højreklik og vælg **Gem link som**, hvis en fil åbner i browseren i stedet for at blive hentet.
