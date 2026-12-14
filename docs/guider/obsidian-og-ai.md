@@ -46,12 +46,12 @@ Du behøver ikke huske navnene for at bruge løsningen.
 
 Du skal bruge:
 
-- En Windows-computer.
+- En Windows-computer. Bruger du Mac, så se boksen nedenfor.
 - Obsidian.
 - Python 3.12, 64-bit.
 - Ollama.
 - Claude Desktop og en konto, du kan bruge.
-- Projektet `obsidian-local-rag` som ZIP-fil. Den udleverer jeg.
+- Projektet `obsidian-local-rag` som ZIP-fil: [hent obsidian-local-rag.zip](../materialer/obsidian-local-rag.zip).
 - Internet under installationen og ved brug af Claude.
 
 Download programmerne fra deres officielle hjemmesider:
@@ -64,6 +64,19 @@ Download programmerne fra deres officielle hjemmesider:
 Vælg **Add Python to PATH**, hvis valgmuligheden vises under Python-installationen.
 
 Brug **Claude Desktop-programmet** til denne opsætning. Guiden beskriver ikke opsætning i en browser.
+
+!!! tip "Mac"
+    Projektet virker også på Mac. Brug Terminal i stedet for PowerShell, og kør scripts med `.sh` i stedet for `.ps1`:
+
+    | Windows | Mac |
+    |---|---|
+    | `.\scripts\Install.ps1` | `sh scripts/install.sh` |
+    | `notepad .env` | `open -e .env` |
+    | `.\scripts\Verify.ps1` | `sh scripts/verify.sh` |
+    | `.\scripts\Index.ps1` | `sh scripts/index.sh` |
+    | `.\scripts\Configure-Claude.ps1 -Apply` | `sh scripts/configure-claude.sh --apply` |
+
+    Stierne i `.env` skrives som fx `/Users/dit-navn/Documents/AI-kursus-noter`. Filen `.env` er skjult i Finder. Tryk Cmd+Shift+. for at se den.
 
 ### Hvis det er din første gang med PowerShell
 
@@ -113,7 +126,7 @@ Hvis du er i tvivl, så få mig til at hjælpe med netop dette trin.
 
 ## 4. Pak projektet ud
 
-1. Hent ZIP-filen fra kursets materiale.
+1. Hent [obsidian-local-rag.zip](../materialer/obsidian-local-rag.zip).
 2. Højreklik på filen, og vælg **Udpak alle**.
 3. Åbn den udpakkede mappe.
 4. Find projektmappen, der indeholder:
@@ -498,7 +511,7 @@ Semantisk søgning finder tekst med beslægtet betydning. Den er ikke en garanti
 
 ---
 
-## 15. Brug løsningen gennem de otte kursusuger
+## 15. Brug løsningen gennem kurset
 
 Nedenstående er en arbejdsrutine, der kan bruges uanset kursets konkrete emner.
 
@@ -536,7 +549,7 @@ Bed Claude sammenholde dine noter:
 
 ### Ved kursets afslutning
 
-> Brug mine noter fra de otte kursusuger til et udkast til min personlige AI-arbejdsguide. Beskriv mine anvendelser, erfaringer og næste skridt. Skeln mellem dokumenterede erfaringer og dine forslag.
+> Brug mine noter fra kursets 11 gange til et udkast til min personlige AI-arbejdsguide. Beskriv mine anvendelser, erfaringer og næste skridt. Skeln mellem dokumenterede erfaringer og dine forslag.
 
 Læs og ret altid udkastet selv. Dine noter kan være ufuldstændige, og Claude kan fortolke dem forkert.
 

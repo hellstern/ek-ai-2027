@@ -1,0 +1,4 @@
+.venv/
+.env
+claude_desktop_config.generated.json
+__pycache__/

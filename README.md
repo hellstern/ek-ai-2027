@@ -18,6 +18,7 @@ Kursusmaterialer til akademimodulet Anvendelse af kunstig intelligens på EK. Si
 ├── slides/                    # Marp-slides (bygges til docs/slides/)
 │   ├── ek-theme.css           # Marp-tema i EK-farver
 │   └── gang-1.md ... gang-11.md
+├── projekter/obsidian-local-rag/  # Kilden til obsidian-local-rag.zip i docs/materialer
 ├── scripts/lav_pdf.py         # Laver udfyldbare PDF-arbejdsark til docs/pdf/
 └── .github/workflows/deploy.yml
 ```
