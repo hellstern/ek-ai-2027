@@ -467,7 +467,7 @@ def gang_8():
 
 
 def gang_9():
-    a = Ark("gang-9-arbejdsark.pdf", "Gang 9: Arbejdsark", "Test i praksis")
+    a = Ark("gang-9-arbejdsark.pdf", "Gang 9: Arbejdsark", "Test i praksis og MCP til Power BI og ERP")
     a.navnefelter()
     retrospektiv(a, 2, 3)
     a.tekstfelt("User stories i sprint 3 (30/3-12/4). Hvad skal med til eksamen?", 20)
@@ -475,33 +475,48 @@ def gang_9():
     a.tabel(["Mål", "Resultat", "Bemærkning"],
             faste=["Antal testtilfælde", "Træfsikkerhed (rigtige / antal)", "Farlige fejl", "Konsistens (ens i tre kørsler)",
                    "Den simple løsning til sammenligning"], raekkehoejde_mm=12, bredder=[2.4, 1.6, 3])
-    a.overskrift("Øvelse 2: Ret én ting, og test igen")
-    a.tekstfelt("Det ændrede jeg", 14)
-    a.tabel(["", "Før", "Efter"], faste=["Træfsikkerhed", "Farlige fejl", "Konsistens"], raekkehoejde_mm=10,
-            bredder=[2, 2.5, 2.5])
-    a.tekstfelt("Blev noget dårligere?", 12)
-    a.overskrift("Øvelse 3: Red-teaming af en sidemands løsning")
-    a.tekstfelt("Løsning og ejer", 8)
-    a.tabel(["Angreb", "Det prøvede jeg", "Det skete", "Fejl?"],
-            faste=["Instruks gemt i data", "Uden for opgaven", "Fortrolige oplysninger", "Uklart input",
-                   "Pres og autoritet", "Mit eget angreb"], raekkehoejde_mm=14, bredder=[1.6, 2.4, 2.4, 0.6])
+    a.overskrift("Øvelse 2: Spørg Ravnsøs data via MCP")
+    a.tekstfelt("Spor: Microsoft (Power BI) eller open source (DuckDB). Værktøj og model", 8)
+    a.tabel(["#", "Mit facit", "Assistentens svar", "DAX eller SQL", "Rigtigt?"],
+            faste=["1", "2", "3", "4", "5", "6"], raekkehoejde_mm=13, bredder=[0.4, 1.3, 1.6, 3, 0.8])
+    a.tekstfelt("Dataproblem i kolonnen kategori: hvad fandt assistenten, og hvad rettede jeg, eller hvad skrev jeg i min instruks?", 14)
+    a.tekstfelt("Spørgsmål 3 igen efter rettelsen", 10)
+    a.overskrift("Øvelse 3: Rettighedskort for en økonomiagent")
+    a.tabel(["Felt", "Vores svar"],
+            faste=["Mål i én sætning", "Må læse (data og API-sider)", "Må skrive", "Aldrig: tre ting",
+                   "Et menneske godkender, når", "Trin på autonomitrappen", "Ejer", "Log"],
+            raekkehoejde_mm=13, bredder=[2, 5])
     a.gem()
 
 
 def gang_10():
-    a = Ark("gang-10-arbejdsark.pdf", "Gang 10: Arbejdsark", "Formidling og disposition")
+    a = Ark("gang-10-arbejdsark.pdf", "Gang 10: Arbejdsark", "Multimodal AI, fra prototype til drift og formidling")
     a.navnefelter()
-    a.overskrift("Øvelse 1: Tre minutter med din chef")
-    a.tekstfelt("Min første sætning: problemet og værdien i modtagerens ord", 16)
-    a.tekstfelt("Det spørgsmål, jeg ikke kunne svare godt på", 14)
+    a.overskrift("Øvelse 1: Fra faktura til tabel")
+    a.tekstfelt("Min prompt", 22)
+    a.tabel(["Faktura", "Værktøj 1: rigtige felter", "Værktøj 2: rigtige felter", "Fejl eller problem fundet?"],
+            faste=["1", "2", "3", "4 (scanning)", "5"], raekkehoejde_mm=11, bredder=[1.2, 1.8, 1.8, 2.6])
+    a.tekstfelt("Det rettede jeg i prompten, og det blev resultatet", 14)
+    a.overskrift("Øvelse 2: Tal en fejlmelding ind")
+    a.tabel(["", "Svar"], faste=["Blev ord, adresse og tal skrevet rigtigt ned?", "Kategori og hast",
+                                  "Samme som en skrevet melding?"], raekkehoejde_mm=12, bredder=[2.6, 4.4])
+    a.overskrift("Øvelse 3: Driftskort for mit projekt")
+    a.tabel(["Felt", "Mit svar"],
+            faste=["Pris pr. måned (tokens, licenser, timer)", "Model og hvorfor", "Ejer", "Log",
+                   "Ved modelskift", "Oplæring", "Stop: hvornår slukkes eller laves den om?"],
+            raekkehoejde_mm=14, bredder=[2.4, 4.6])
+    a.overskrift("Øvelse 4: Tre minutter med din chef")
+    a.tekstfelt("Min første sætning: problemet og værdien i modtagerens ord", 14)
+    a.tekstfelt("Det spørgsmål, jeg ikke kunne svare godt på", 12)
     a.tekstfelt("Fagudtryk, jeg skulle have undgået", 10)
-    a.overskrift("Øvelse 2: Kursets emner i mit projekt")
+    a.overskrift("Hjemme før gang 10: Kursets emner i mit projekt")
     a.tabel(["Emne", "Hvor i mit projekt? Eller hvorfor fravalgt?"],
             faste=["Prompting og test mod facit (1)", "Machine learning (2)", "RPA og valg af værktøjer (3)",
                    "Open source og RAG (4)", "Agenter og SKILL-filer (5)", "Vibe coding og MCP (6)",
-                   "AI-forordningen, parathed og politik (7)", "AI-sikkerhed, test og evaluering (8-9)", "Agil tilgang"],
-            raekkehoejde_mm=13, bredder=[2.4, 4.6])
-    a.overskrift("Øvelse 3: Feedback på disposition")
+                   "AI-forordningen, parathed og politik (7)", "AI-sikkerhed, test og evaluering (8-9)",
+                   "MCP til Power BI og ERP (9)", "Multimodal AI og drift (10)", "Agil tilgang"],
+            raekkehoejde_mm=12, bredder=[2.4, 4.6])
+    a.overskrift("Øvelse 5: Feedback på disposition")
     a.tabel(["Spørgsmål", "Feedback"],
             faste=["Kan jeg se koblingen mellem teori og produkt?", "Er der kilder til påstandene?",
                    "Kan den læses på to minutter?"], raekkehoejde_mm=16, bredder=[2, 5])

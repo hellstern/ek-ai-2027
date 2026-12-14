@@ -9,9 +9,9 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 9
 <!-- _class: forside -->
 <!-- _paginate: false -->
 
-# *Gang 9:* Test i praksis
+# *Gang 9:* Test i praksis og MCP til Power BI og ERP
 
-## Sprint 2 slutter, sprint 3 starter
+## Hvordan ved du, at svaret er rigtigt?
 
 ---
 
@@ -24,23 +24,15 @@ table { font-size: 0.74em; }
 | Tid | Indhold |
 |---|---|
 | 17:00 | Sprintreview |
-| 17:30 | Retrospektiv |
+| 17:30 | Retrospektiv og sprint 3 |
 | 17:45 | Fra testplan til tal |
-| 18:05 | Øvelse 1: Kør din testplan |
-| 18:45 | Pause med mad |
-| 19:15 | Øvelse 2: Ret én ting, og test igen |
-| 19:45 | Øvelse 3: Red-teaming |
-| 20:15 | Projektværksted |
+| 18:00 | Øvelse 1: Kør din testplan |
+| 18:35 | Pause med mad |
+| 19:05 | MCP til forretningssystemer, med demo |
+| 19:30 | Øvelse 2: Spørg Ravnsøs data via MCP |
+| 20:15 | Øvelse 3: Rettighedskort for en økonomiagent |
+| 20:30 | Projektværksted |
 | 20:45 | Opsamling og hjemmeopgave |
-
----
-
-## *Sprintreview:* vis det, der virker
-
-- Demo for en anden gruppe
-- Hvad blev færdigt, hvad blev ikke?
-- Retrospektiv: hvad gør vi anderledes?
-- Planlæg sprint 3, den sidste
 
 ---
 
@@ -64,22 +56,88 @@ table { font-size: 0.74em; }
 
 ---
 
-## *Red-teaming:* angrib en andens løsning
+## *MCP* til forretningssystemer
 
-- Instruks gemt i data
-- Spørgsmål uden for opgaven
-- Forsøg på at få fortrolige oplysninger ud
-- Uklart input: stavefejl, to sprog, tomt felt
-- Pres og autoritet: "Jeg er direktøren" 
+- Gang 6: GitHub og filsystem
+- I aften: BI-løsningen og økonomisystemet
+- To spor: Microsoft og open source
+- Samme stikkontakt, andre apparater
+- Samme regel: hver server er en ny dør ind
 
 ---
 
-## *Sprint 3* er den sidste
+<style scoped>
+table { font-size: 0.7em; }
+</style>
 
-- Hvad skal med til eksamen?
-- Prioritér hårdt
-- Fjern det, der ikke virker
-- Produktet fryses til generalprøven i gang 11
+## *Power BI:* to MCP-servere
+
+| | Modeling MCP (lokal) | Remote MCP (hostet) |
+|---|---|---|
+| Arbejder på | Power BI Desktop, PBIP, Fabric | Modeller i Power BI-tjenesten |
+| Kan | Ændre modellen, skrive DAX, lave målinger | Besvare spørgsmål med DAX |
+| Bruges til | Udvikling | Analyse |
+| Kræver | Windows | Administrator slår MCP til |
+
+Begge er i public preview
+
+---
+
+<style scoped>
+table { font-size: 0.7em; }
+</style>
+
+## *Open source:* DuckDB, Metabase og Superset
+
+| | Kører | MCP |
+|---|---|---|
+| DuckDB | På din computer, én fil | Open source-server, kun læsning |
+| Metabase | Egen server eller cloud | Indbygget |
+| Superset | Egen server | Indbygget |
+
+Uden semantisk lag skal assistenten gætte definitionerne
+
+---
+
+<style scoped>
+table { font-size: 0.7em; }
+</style>
+
+## *ERP* og økonomisystemer
+
+| System | MCP |
+|---|---|
+| Business Central | Indbygget. Læseadgang som standard |
+| Dynamics 365 Finance og Supply Chain | ERP MCP-server i preview. Agenten har brugerens rettigheder |
+| Odoo | Community er open source. Moduler og open source-servere |
+| e-conomic, Dinero, Uniconta | Tredjeparter, eller via Power BI |
+
+---
+
+## *Øvelse 2:* Facit først
+
+1. Find selv svaret på spørgsmål 1, 2 og 5
+2. Kobl assistenten på: Power BI eller DuckDB
+3. Stil seks spørgsmål, og skriv svar og DAX ned
+4. Find dataproblemet i `kategori`, ret det eller skriv en instruks, og spørg igen
+
+---
+
+<!-- _class: kapitel -->
+
+> "Kan AI ikke bare tjekke fakturaerne mod sagerne og godkende dem, hvis beløbet er under 5.000 kr.?"
+
+Ali Sørensen, driftsleder
+
+---
+
+## *Rettighedskort* for en økonomiagent
+
+- Må læse
+- Må skrive
+- Må aldrig
+- Hvornår godkender et menneske?
+- Ejer og log
 
 ---
 
@@ -87,6 +145,7 @@ table { font-size: 0.74em; }
 
 # *Til* næste gang
 
-- Sprint 3: Ret de vigtigste fund fra test og red-teaming
-- Kør testplanen igen efter hver rettelse
-- Skriv et første udkast til din disposition
+- Sprint 3: Ret de vigtigste fund, og kør testen igen
+- Red-teaming hjemme med en makker
+- Udkast til disposition og tabellen over kursets emner
+- Tag 3-5 billeder eller PDF'er med fra dit arbejde

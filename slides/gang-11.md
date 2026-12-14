@@ -24,7 +24,8 @@ table { font-size: 0.74em; }
 | Tid | Indhold |
 |---|---|
 | 17:00 | Afsluttende retrospektiv |
-| 17:25 | Klar til start |
+| 17:20 | Det gode oplæg |
+| 17:30 | Klar til start |
 | 17:40 | Generalprøve, runde 1 |
 | 18:40 | Pause med mad |
 | 19:10 | Generalprøve, runde 2 |
@@ -40,6 +41,18 @@ table { font-size: 0.74em; }
 Oplæg 7-8 min · samtale 15 min · votering og feedback 7-8 min
 
 Kilde: Studieordningen, bilag A, punkt A.7
+
+---
+
+## *Oplægget* på 7-8 minutter
+
+| Minut | Indhold |
+|---|---|
+| 0-1 | Problemet |
+| 1-2 | Løsningen og valg af teknik |
+| 2-5 | Demo |
+| 5-7 | Proces, test, risici og drift |
+| 7-8 | Læring og næste skridt |
 
 ---
 

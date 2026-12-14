@@ -4,7 +4,7 @@ Datasæt, skabeloner og casemateriale til øvelserne. Alle virksomheder, persone
 
 ## *Kursets* gennemgående case
 
-[Ravnsø Boligservice A/S](ravnsoe.md) er en fiktiv boligorganisation, som går igen i øvelserne fra gang 1 til 8. I øvelserne er du ansat hos Ravnsø. Ved at arbejde med samme virksomhed kan du se, hvordan prompting, machine learning, RAG, skills, agenter, vibe coding og AI-politik løser forskellige dele af samme virksomheds problemer.
+[Ravnsø Boligservice A/S](ravnsoe.md) er en fiktiv boligorganisation, som går igen i øvelserne fra gang 1 til 10. I øvelserne er du ansat hos Ravnsø. Ved at arbejde med samme virksomhed kan du se, hvordan prompting, machine learning, RAG, skills, agenter, vibe coding, AI-politik, MCP og multimodal AI løser forskellige dele af samme virksomheds problemer.
 
 ## *Filer*
 
@@ -22,6 +22,9 @@ Datasæt, skabeloner og casemateriale til øvelserne. Alle virksomheder, persone
 | [Ravnsøs beboerhåndbog](ravnsoe-beboerhaandbog.md) | Husorden, vaskeri, affald og fejlmeldinger. Til RAG | Gang 4 |
 | [ravnsoe-drift.zip](ravnsoe-drift.zip) | Skabelon til en agentfil i OpenCode (pak ud til `ravnsoe-drift.md`) | Gang 8 |
 | [Sådan bruger Ravnsø AI i dag](ravnsoe-ai-status.md) | Ravnsøs AI-brug, hændelser og fakta | Gang 7 |
+| [ravnsoe-fejlmeldinger-2026.csv](ravnsoe-fejlmeldinger-2026.csv) | Alle 10.350 fejlmeldinger fra 2026 med afdeling, kategori, hast, firma, pris og lukkedato. Til Power BI | Gang 9 |
+| [ravnsoe.duckdb](ravnsoe.duckdb) | De samme fejlmeldinger som DuckDB-database til open source-sporet | Gang 9 |
+| [ravnsoe-fakturaer.zip](ravnsoe-fakturaer.zip) | Fem håndværkerfakturaer, heraf én scanning | Gang 10 |
 
 Højreklik og vælg **Gem link som**, hvis en fil åbner i browseren i stedet for at blive hentet.
 

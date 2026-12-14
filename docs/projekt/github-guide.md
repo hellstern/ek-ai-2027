@@ -192,5 +192,6 @@ GitHub er en amerikansk tjeneste ejet af Microsoft. Til diskussion i gang 7:
 | 6 | Vibe-code med GitHub Desktop og commit undervejs. Kobl en AI-assistent til dit repository |
 | 7 | Læg risikoklassifikationen af dit projekt i `docs/` |
 | 8 | Sprintreview 1. Gennemgå dit repository for sikkerhed. Opret testplanen `docs/test.md` |
-| 9 | Sprintreview 2. Testresultater i `docs/test.md` og fund fra red-teaming som issues |
+| 9 | Sprintreview 2. Testresultater i `docs/test.md`. Fund fra red-teaming hjemme som issues |
+| 10 | Læg driftskortet i `docs/drift.md` |
 | 10-11 | Gør README og disposition færdige. Repositoryet er en del af dit produkt til eksamen |
