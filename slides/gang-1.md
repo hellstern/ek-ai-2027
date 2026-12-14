@@ -19,7 +19,6 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 1
 
 - Underviser i programmering og systemudvikling
 - Udvikler og underviser i Power BI og AI hos GoLearn
-- Medstifter af AI-konsulenthuset Azanta.ai
 - Skriver speciale om sokratisk AI-vejledning (Aalborg Universitet)
 - Fokus på open source og europæiske løsninger
 
