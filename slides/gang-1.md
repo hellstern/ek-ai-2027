@@ -19,7 +19,7 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 1
 
 - Underviser i programmering og systemudvikling
 - Udvikler og underviser i Power BI og AI hos GoLearn
-- Skriver speciale om sokratisk AI-vejledning (Aalborg Universitet)
+- Har skrevet speciale om sokratisk AI-vejledning (Aalborg Universitet)
 - Fokus på open source og europæiske løsninger
 
 ---
