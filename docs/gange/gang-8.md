@@ -126,9 +126,11 @@ Imens tager jeg individuel vejledning i et separat rum. Skriv dit navn i chatten
 
 - Anthropic: [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
 - Læs dine retrospektiver fra sprint 1 igen
+- Microsoft: [Power BI MCP-servere, oversigt](https://learn.microsoft.com/power-bi/developer/mcp/mcp-servers-overview)
 
 ## *Prøv* selv
 
 - [ ] **Sprint 2:** Arbejd på de user stories, du har planlagt
 - [ ] Kør din testplan mindst én gang, og skriv resultaterne i `docs/test.md`
 - [ ] Tilbagekald de GitHub-tokens, du ikke længere bruger
+- [ ] **Installér til gang 9:** Har du Windows, så installér Power BI Desktop, VS Code med GitHub Copilot og udvidelsen Power BI Modeling MCP, og indlæs Ravnsøs fejlmeldinger. Se [Før gangen i gang 9](gang-9.md#før-gangen)

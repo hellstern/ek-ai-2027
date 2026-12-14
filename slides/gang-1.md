@@ -32,8 +32,9 @@ footer: EK · Anvendelse af kunstig intelligens · Gang 1
 | 1-3 | Prompting, ML og RPA. Du finder og vælger dit problem |
 | 4-6 | Open source, RAG, agenter, skills, vibe coding og MCP |
 | 7-8 | Online: AI Act, AI-politik, sikkerhed og test |
-| 9 | Test i praksis (tirsdag efter påske) |
-| 10-11 | Formidling, disposition og generalprøve |
+| 9 | Test i praksis og MCP til Power BI og ERP (tirsdag efter påske) |
+| 10 | Multimodal AI, drift og formidling |
+| 11 | Generalprøve og opsamling |
 
 ---
 

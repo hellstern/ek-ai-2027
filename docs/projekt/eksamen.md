@@ -54,6 +54,6 @@ Se den fulde [modulbeskrivelse](../studieordning/modulbeskrivelse.md).
 | 4 | 15/2 | Problemformulering og MVP, start på sprint 1 |
 | 7 | 8/3 | Risikoklassifikation af dit projekt |
 | 8 | 15/3 | Sprintreview 1, testplan, start på sprint 2 |
-| 9 | 30/3 | Sprintreview 2, test og red-teaming, start på sprint 3 |
-| 10 | 5/4 | Feedback på disposition |
+| 9 | 30/3 | Sprintreview 2, testresultater, start på sprint 3 |
+| 10 | 5/4 | Driftskort og feedback på disposition |
 | 11 | 12/4 | Produktet er færdigt. Generalprøve på eksamen |

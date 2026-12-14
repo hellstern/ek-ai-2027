@@ -15,15 +15,15 @@ Kurset består af 11 aftener fra januar til april 2027. Ni aftener er med fremm�
 | [7](gange/gang-7.md) | Man 8/3 | Online, 3 t | AI Act, AI-parathed og AI-politik | Risikoklassifikation af eget projekt |
 | [8](gange/gang-8.md) | Man 15/3 | Online, 3 t | AI-sikkerhed og test af AI-løsninger | Sprintreview 1, testplan, sprint 2 starter |
 | | 16/3-29/3 | Påske | Ingen undervisning | Sprint 2 |
-| [9](gange/gang-9.md) | **Tir** 30/3 | Fremmøde | Test i praksis og red-teaming | Sprintreview 2, sprint 3 starter |
-| [10](gange/gang-10.md) | Man 5/4 | Fremmøde | Formidling og disposition | Feedback på disposition, produktet gøres færdigt |
+| [9](gange/gang-9.md) | **Tir** 30/3 | Fremmøde | Test i praksis og MCP til Power BI og ERP | Sprintreview 2, sprint 3 starter |
+| [10](gange/gang-10.md) | Man 5/4 | Fremmøde | Multimodal AI, fra prototype til drift og formidling | Driftskort og feedback på disposition |
 | [11](gange/gang-11.md) | Man 12/4 | Fremmøde | Generalprøve og opsamling | Afsluttende retrospektiv og generalprøve |
 
 Bemærk, at gang 9 er en **tirsdag**.
 
 ## *Gennemgående* case
 
-Øvelserne bygger på den fiktive virksomhed [Ravnsø Boligservice A/S](materialer/ravnsoe.md), som går igen fra gang 1 til 8. I øvelserne er du ansat hos Ravnsø og sidder i en lille arbejdsgruppe, der skal finde ud af, hvordan virksomheden kan bruge AI. Ved at arbejde med samme virksomhed ser du, hvordan forskellige AI-teknikker løser forskellige dele af samme virksomheds problemer. Dit eget projekt på din egen arbejdsplads kører sideløbende.
+Øvelserne bygger på den fiktive virksomhed [Ravnsø Boligservice A/S](materialer/ravnsoe.md), som går igen fra gang 1 til 10. I øvelserne er du ansat hos Ravnsø og sidder i en lille arbejdsgruppe, der skal finde ud af, hvordan virksomheden kan bruge AI. Ved at arbejde med samme virksomhed ser du, hvordan forskellige AI-teknikker løser forskellige dele af samme virksomheds problemer. Dit eget projekt på din egen arbejdsplads kører sideløbende.
 
 ## *Den* agile ramme
 

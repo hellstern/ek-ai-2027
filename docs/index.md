@@ -49,8 +49,8 @@ hide:
 <a class="ek-card c6" href="gange/gang-6/"><strong>Gang 6 · 1/3</strong>Vibe coding og MCP</a>
 <a class="ek-card c7" href="gange/gang-7/"><strong>Gang 7 · 8/3 · Online</strong>AI Act, AI-parathed og AI-politik</a>
 <a class="ek-card" href="gange/gang-8/"><strong>Gang 8 · 15/3 · Online</strong>Sprintreview, AI-sikkerhed og test</a>
-<a class="ek-card c2" href="gange/gang-9/"><strong>Gang 9 · tirsdag 30/3</strong>Test i praksis</a>
-<a class="ek-card c3" href="gange/gang-10/"><strong>Gang 10 · 5/4</strong>Formidling og disposition</a>
+<a class="ek-card c2" href="gange/gang-9/"><strong>Gang 9 · tirsdag 30/3</strong>Test i praksis og MCP til Power BI og ERP</a>
+<a class="ek-card c3" href="gange/gang-10/"><strong>Gang 10 · 5/4</strong>Multimodal AI, drift og formidling</a>
 <a class="ek-card c4" href="gange/gang-11/"><strong>Gang 11 · 12/4</strong>Generalprøve og opsamling</a>
 
 </div>

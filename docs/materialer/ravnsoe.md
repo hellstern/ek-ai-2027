@@ -28,12 +28,15 @@ Virksomheden, medarbejderne, beboerne og alle meldinger er opdigtede.
 | 6 | Varmemestrene vil have en app til flyttesyn | Vibe coding |
 | 7 | Hvad må vi, og hvor klar er vi? | AI-forordningen, parathed og AI-politik |
 | 8 | Kan en agent selv bestille håndværkere? | AI-sikkerhed, agentkort og prompt injection |
+| 9 | Kan Ali få svar fra fejlmeldingerne uden en ny rapport? Må AI godkende fakturaer? | MCP til Power BI og ERP |
+| 10 | Kan AI læse håndværkernes fakturaer? | Multimodal AI |
 
 ## *Fakta* om driften
 
 - Ca. 900 fejlmeldinger om måneden
 - Rammeaftaler med tre håndværkerfirmaer: VVS, el og tømrer
 - Elevatorer og vaskerier har egne serviceaftaler
+- Fejlmeldingerne analyseres i Power BI, og økonomien kører i Business Central
 - En varmemester har nøgle til alle lejligheder, men må kun låse sig ind efter aftale med beboeren
 - Tilkald uden for kl. 07-16 koster cirka det dobbelte
 
