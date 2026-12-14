@@ -18,7 +18,7 @@ Du kan eksempelvis bede Claude om at:
 
 - Finde dine noter om et bestemt emne.
 - Forklare et vanskeligt begreb med udgangspunkt i dine kursusnoter.
-- Sammenligne det, du skrev i forskellige kursusuger.
+- Sammenligne det, du skrev i forskellige kursusgange.
 - Lave repetitionsspørgsmål og små quizzer.
 - Finde mangler eller modstridende oplysninger i dine noter.
 - Udarbejde et udkast til en opsummering.
@@ -483,7 +483,7 @@ En god forespørgsel indeholder:
 
 > Find mine noter om RAG. Forklar begrebet for en nybegynder med et konkret eksempel. Skeln mellem det, der står i mine noter, og dine egne supplerende forklaringer.
 
-### Sammenlign kursusuger
+### Sammenlign kursusgange
 
 > Find mine noter fra gang 2 og gang 5 om brug af AI. Sammenlign mine overvejelser. Hvad er blevet mere konkret, og hvilke spørgsmål står stadig åbne? Angiv kilder.
 
