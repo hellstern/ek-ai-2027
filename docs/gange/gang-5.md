@@ -201,7 +201,7 @@ Vælg trinnet efter, hvad en fejl koster. Start lavt, og gå op, når testen vis
 
 ## *Del 3:* Agenter i OpenCode
 
-Vejledningen til øvelse 4, 5 og 7 står i kurset [Lær OpenCode](https://hellstern.github.io/laer-opencode/).
+Vejledningen til øvelse 4, 5 og 7 står i guiden [OpenCode til gang 5](../guider/opencode/index.md).
 
 !!! warning "Om data"
     De gratis modeller i OpenCode kører på servere uden for EU. Skriv aldrig personoplysninger eller fortrolige data ind. Ravnsø er en opdigtet virksomhed.
@@ -210,14 +210,14 @@ Vejledningen til øvelse 4, 5 og 7 står i kurset [Lær OpenCode](https://hellst
 
 OpenCode skal være installeret hjemme før gangen. Har du ikke nået det, så gør det nu sammen med en sidemand.
 
-1. [Installér OpenCode](https://hellstern.github.io/laer-opencode/start/installer/), hvis det ikke er gjort.
-2. Løs [din første opgave](https://hellstern.github.io/laer-opencode/start/foerste-opgave/): hent [case-lyngholt.zip](https://hellstern.github.io/laer-opencode/filer/case-lyngholt.zip), åbn mappen som projekt, vælg en gratis model, og lad agenten samle beslutningerne fra tre referater i filen `beslutninger.md`.
+1. [Installér OpenCode](../guider/opencode/installer.md), hvis det ikke er gjort.
+2. Løs [din første opgave](../guider/opencode/foerste-opgave.md): hent [case-lyngholt.zip](../guider/opencode/filer/case-lyngholt.zip), åbn mappen som projekt, vælg en gratis model, og lad agenten samle beslutningerne fra tre referater i filen `beslutninger.md`.
 3. Læg mærke til, at agenten spørger om lov, før den skriver. Vælg **Allow once**.
 4. Tjek én beslutning mod referatet.
 
 ### *Øvelse 5:* Se et agentteam arbejde (30 min)
 
-Hent [agent-eksempler.zip](https://hellstern.github.io/laer-opencode/filer/agent-eksempler.zip), pak den ud, og åbn mappen som projekt. Følg [Tre agenter, ét team](https://hellstern.github.io/laer-opencode/arbejdsgange/agentteam/).
+Hent [agent-eksempler.zip](../guider/opencode/filer/agent-eksempler.zip), pak den ud, og åbn mappen som projekt. Følg [Tre agenter, ét team](../guider/opencode/agentteam.md).
 
 Vælg agenten **projektleder**, start en ny samtale, og giv opgaven ord for ord:
 
@@ -247,8 +247,8 @@ For hvert ønske: niveau, begrundelse, værktøjer og viden, trin på autonomitr
 
 ### *Øvelse 7 (hjemme eller udvidet spor):* Skru på rettighederne og byg en faktatjekker (30 min)
 
-1. Følg [Skru på rettighederne](https://hellstern.github.io/laer-opencode/arbejdsgange/agentteam/#skru-pa-rettighederne). Skriv dit gæt, før du tester: Hvad sker der, hvis redaktøren får lov til at hente websider? Hvad sker der, hvis projektlederen mister retten til at redigere?
-2. Følg [Byg din egen hjælper: en faktatjekker](https://hellstern.github.io/laer-opencode/arbejdsgange/agentteam/#byg-din-egen-hjlper-en-faktatjekker). Kør opgaven fra øvelse 5 igen.
+1. Følg [Skru på rettighederne](../guider/opencode/agentteam.md#skru-på-rettighederne). Skriv dit gæt, før du tester: Hvad sker der, hvis redaktøren får lov til at hente websider? Hvad sker der, hvis projektlederen mister retten til at redigere?
+2. Følg [Byg din egen hjælper: en faktatjekker](../guider/opencode/agentteam.md#byg-din-egen-hjælper-en-faktatjekker). Kør opgaven fra øvelse 5 igen.
 
 **Diskutér:** Hvad er risikoen ved en agent, der både må hente websider og skrive filer?
 
@@ -265,7 +265,7 @@ For hvert ønske: niveau, begrundelse, værktøjer og viden, trin på autonomitr
 ## *Guider* til aftenen
 
 - [Avancerede skills](../guider/avancerede-skills.md)
-- [Lær OpenCode](https://hellstern.github.io/laer-opencode/)
+- [OpenCode til gang 5](../guider/opencode/index.md)
 - [Lær skills](https://hellstern.github.io/laer-skills/)
 - [Agent Skills](https://agentskills.io): den åbne standard
 - [skills.sh](https://skills.sh): katalog over skills

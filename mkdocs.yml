@@ -51,6 +51,8 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
   - pymdownx.tasklist:
       custom_checkbox: true
 
@@ -87,6 +89,14 @@ nav:
       - Open source-modeller og Ollama: guider/open-source-modeller.md
       - Lokale modeller uden GPU: guider/lokale-modeller-uden-gpu.md
       - Avancerede skills: guider/avancerede-skills.md
+      - OpenCode:
+          - guider/opencode/index.md
+          - Installér OpenCode: guider/opencode/installer.md
+          - Modeller og dine data: guider/opencode/modeller-og-data.md
+          - "Casen: Lyngholt Tæpper": guider/opencode/casen.md
+          - Din første opgave: guider/opencode/foerste-opgave.md
+          - Godkend, hvad agenten må: guider/opencode/godkendelser.md
+          - Tre agenter, ét team: guider/opencode/agentteam.md
       - Vibe coding: guider/vibe-coding.md
       - Claude Code via API-nøgle: guider/claude-code-api-noegle.md
       - Obsidian-noter med AI: guider/obsidian-og-ai.md

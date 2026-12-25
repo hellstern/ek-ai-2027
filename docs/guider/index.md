@@ -11,11 +11,11 @@ Guiderne er opslagsværk, som du kan bruge i undervisningen og derhjemme. Hver u
 | [Open source-modeller og Ollama](open-source-modeller.md) | Åbne modeller, licenser, sikkerhed, hardware, Ollama og LM Studio | Gang 4 |
 | [Lokale AI-modeller uden GPU](lokale-modeller-uden-gpu.md) | Små modeller, der kører på en almindelig bærbar | Gang 4 |
 | [Avancerede skills](avancerede-skills.md) | Scripts, skabeloner, arbejdsgange og skills, der arbejder sammen | Gang 5 |
+| [OpenCode til gang 5](opencode/index.md) | Installation, den første opgave, rettigheder og et team af tre agenter | Gang 5 |
 | [Vibe coding](vibe-coding.md) | Hvad vibe coding ændrer, værktøjer og en øvelse i Lovable | Gang 6 |
 | [Kom i gang med Claude Code via API-nøgle](claude-code-api-noegle.md) | Claude Code uden betalt abonnement | Gang 6 |
 | [Brug dine Obsidian-noter med AI](obsidian-og-ai.md) | Lokal RAG og MCP: Claude Desktop søger i dine egne noter | Gang 4 og 6 |
 
 ## *Mere* at lære
 
-- [Lær OpenCode](https://hellstern.github.io/laer-opencode/): kursus i OpenCode, agenter og agentteams
 - [Lær skills](https://hellstern.github.io/laer-skills/): kursus i at bygge skills

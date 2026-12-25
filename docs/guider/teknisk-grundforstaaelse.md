@@ -21,7 +21,7 @@ Du skal ikke være udvikler for at bruge AI til at løse opgaver på din arbejds
 | **Prompting** | Skrive en prompt med rolle, opgave, kontekst, eksempler, format og grænser. Rette den, når testen viser fejl | Gang 1 |
 | **Claude-projekter** | Oprette et projekt med instruktion og vidensfiler, så en hel afdeling kan bruge det samme | Gang 1 og 4 |
 | **Skills** | Pakke en arbejdsgang, så den bliver gjort ens hver gang. Se [Lær skills](https://hellstern.github.io/laer-skills/) | Gang 5 |
-| **Agenter i OpenCode** | Skrive en agentfil med mål, rettigheder og stopregler, og teste den. Se [Lær OpenCode](https://hellstern.github.io/laer-opencode/) | Gang 5 |
+| **Agenter i OpenCode** | Skrive en agentfil med mål, rettigheder og stopregler, og teste den. Se [OpenCode til gang 5](opencode/index.md) | Gang 5 |
 | **Vibe coding** | Bygge en klikbar prototype ud fra en beskrivelse, lade en kollega teste den kritisk og vise den frem | Gang 6 |
 | **Test af output** | Lave et testsæt med forventet udfald, før du bygger, og score resultatet bagefter | Gang 1, 2, 6, 8 og 9 |
 | **Regneark til business case** | Sætte minutter, antal og timepris op, skille kontant besparelse fra frigjort tid og vise tre scenarier | Gang 2 |
@@ -86,7 +86,7 @@ Har din arbejdsplads ingen IT-afdeling, er det typisk en ekstern IT-leverandør,
 ## Kilder og videre læsning
 
 - [Ordlisten til forløbet](https://hellstern.github.io/laer-ordliste/): alle begreber og forkortelser
-- [Lær OpenCode](https://hellstern.github.io/laer-opencode/) og [Lær skills](https://hellstern.github.io/laer-skills/): lag 1
+- [OpenCode til gang 5](opencode/index.md) og [Lær skills](https://hellstern.github.io/laer-skills/): lag 1
 - [Guide til vibe coding](vibe-coding.md): prototyper i Lovable
 - Anthropic: [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents): LLM-kald, workflow og agent
 - [Model Context Protocol](https://modelcontextprotocol.io): specifikationen for MCP

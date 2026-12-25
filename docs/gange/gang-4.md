@@ -160,12 +160,12 @@ Sprint 1 er den længste. I gang 5 og 6 er der projekttid, så brug den til at k
 - Valgfri: Nick Babich: ["Anthropic Just Killed AI Agents"](https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8), UX Planet. Kan kræve Medium-medlemskab
 - [Agent Skills](https://agentskills.io/): hvad er en skill, og hvordan er SKILL.md bygget op
 - Anthropic: [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
-- [Lær OpenCode](https://hellstern.github.io/laer-opencode/): forsiden og "Installér OpenCode"
+- [OpenCode til gang 5](../guider/opencode/index.md): "Installér OpenCode" og "Modeller og dine data"
 
 ## *Prøv* selv
 
 - [ ] **Sprint 1:** Skriv problemformuleringen færdig, og arbejd på de user stories, du har planlagt
-- [ ] **Installér [OpenCode](https://opencode.ai) og [VS Code](https://code.visualstudio.com) hjemme.** Løs [din første opgave](https://hellstern.github.io/laer-opencode/start/foerste-opgave/), så du er klar til agenterne i gang 5
+- [ ] **Installér [OpenCode](https://opencode.ai) og [VS Code](https://code.visualstudio.com) hjemme.** Løs [din første opgave](../guider/opencode/foerste-opgave.md), så du er klar til agenterne i gang 5
 - [ ] Se videoen om skills, og notér svar på de fire spørgsmål på siden for gang 5
 - [ ] Find en opgave, du løser på samme måde hver gang. Den bliver til din første skill
 - [ ] Gem din arbejdsinstruks fra gang 1. Den bliver til en skill i gang 5
